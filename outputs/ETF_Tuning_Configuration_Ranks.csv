@@ -1,0 +1,193 @@
+Fold,Validation_Year,Validation_Rows,Validation_Events,Model,Parameters,Validation_PR_AUC,Validation_Brier,Validation_PR_AUC_Rank,PR_AUC_Difference_from_Best,Within_0_01_of_Best,Selected,Reference_Configuration
+Fold 1,2023,243,2,Logistic Regression,C=0.01,0.041150990099009903,0.091682718200897906,1,0,True,True,False
+Fold 1,2023,243,2,Logistic Regression,C=10.0,0.026950117174422399,0.0087445006267358998,2,0.014200872924587504,False,False,False
+Fold 1,2023,243,2,Logistic Regression,C=0.1,0.026013309134906199,0.014783508610721099,3,0.015137680964103704,False,False,False
+Fold 1,2023,243,2,Logistic Regression,C=1.0,0.020913770913770901,0.0087506100412112001,4,0.020237219185239002,False,False,True
+Fold 1,2023,243,2,Decision Tree,depth=3; leaf=10; weight=balanced,0.075543797766019896,0.057843845819896801,1,0,True,True,False
+Fold 1,2023,243,2,Decision Tree,depth=2; leaf=10; weight=balanced,0.066615226337448499,0.050177639429164603,2,0.0089285714285713969,True,False,False
+Fold 1,2023,243,2,Decision Tree,depth=4; leaf=10; weight=balanced,0.066615226337448499,0.059307039236871598,3,0.0089285714285713969,True,False,False
+Fold 1,2023,243,2,Decision Tree,depth=5; leaf=10; weight=balanced,0.066615226337448499,0.059307039236871598,4,0.0089285714285713969,True,False,False
+Fold 1,2023,243,2,Decision Tree,depth=2; leaf=25; weight=balanced,0.035752688172043003,0.14087285980974831,5,0.039791109593976894,False,False,False
+Fold 1,2023,243,2,Decision Tree,depth=2; leaf=50; weight=None,0.028609831029185798,0.0102963253278753,6,0.046933966736834101,False,False,False
+Fold 1,2023,243,2,Decision Tree,depth=3; leaf=50; weight=None,0.028609831029185798,0.0102963253278753,7,0.046933966736834101,False,False,False
+Fold 1,2023,243,2,Decision Tree,depth=4; leaf=50; weight=None,0.028609831029185798,0.0102963253278753,8,0.046933966736834101,False,False,False
+Fold 1,2023,243,2,Decision Tree,depth=5; leaf=50; weight=None,0.028609831029185798,0.0102963253278753,9,0.046933966736834101,False,False,False
+Fold 1,2023,243,2,Decision Tree,depth=2; leaf=50; weight=balanced,0.028609831029185798,0.1388368068577111,10,0.046933966736834101,False,False,False
+Fold 1,2023,243,2,Decision Tree,depth=3; leaf=50; weight=balanced,0.028609831029185798,0.1388368068577111,11,0.046933966736834101,False,False,False
+Fold 1,2023,243,2,Decision Tree,depth=4; leaf=50; weight=balanced,0.028609831029185798,0.1388368068577111,12,0.046933966736834101,False,False,False
+Fold 1,2023,243,2,Decision Tree,depth=5; leaf=50; weight=balanced,0.028609831029185798,0.1388368068577111,13,0.046933966736834101,False,False,False
+Fold 1,2023,243,2,Decision Tree,depth=3; leaf=25; weight=balanced,0.028609831029185798,0.14156021878879771,14,0.046933966736834101,False,False,False
+Fold 1,2023,243,2,Decision Tree,depth=4; leaf=25; weight=balanced,0.028609831029185798,0.14156021878879771,15,0.046933966736834101,False,False,False
+Fold 1,2023,243,2,Decision Tree,depth=5; leaf=25; weight=balanced,0.028609831029185798,0.14156021878879771,16,0.046933966736834101,False,False,False
+Fold 1,2023,243,2,Decision Tree,depth=2; leaf=10; weight=None,0.021972369194591401,0.0085880017889850002,17,0.053571428571428492,False,False,False
+Fold 1,2023,243,2,Decision Tree,depth=2; leaf=25; weight=None,0.021972369194591401,0.0085880017889850002,18,0.053571428571428492,False,False,False
+Fold 1,2023,243,2,Decision Tree,depth=3; leaf=25; weight=None,0.021972369194591401,0.0092707818930041,19,0.053571428571428492,False,False,True
+Fold 1,2023,243,2,Decision Tree,depth=4; leaf=25; weight=None,0.021972369194591401,0.0092707818930041,20,0.053571428571428492,False,False,False
+Fold 1,2023,243,2,Decision Tree,depth=5; leaf=25; weight=None,0.021972369194591401,0.0092707818930041,21,0.053571428571428492,False,False,False
+Fold 1,2023,243,2,Decision Tree,depth=3; leaf=10; weight=None,0.0082304526748970992,0.0130331816822589,22,0.0673133450911228,False,False,False
+Fold 1,2023,243,2,Decision Tree,depth=4; leaf=10; weight=None,0.0082304526748970992,0.0130331816822589,23,0.0673133450911228,False,False,False
+Fold 1,2023,243,2,Decision Tree,depth=5; leaf=10; weight=None,0.0082304526748970992,0.0130331816822589,24,0.0673133450911228,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.079428571428571404,0.0086255173186358999,1,0,True,True,False
+Fold 1,2023,243,2,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=None,0.079428571428571404,0.0086255173186358999,2,0,True,False,False
+Fold 1,2023,243,2,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.079428571428571404,0.0086381546102021999,3,0,True,False,False
+Fold 1,2023,243,2,Random Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.0781399808245445,0.0089330955842219003,4,0.0012885906040269041,True,False,False
+Fold 1,2023,243,2,Random Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.078007518796992401,0.0089479292231234003,5,0.0014210526315790034,True,False,False
+Fold 1,2023,243,2,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.076863354037267004,0.0086021442894758,6,0.0025652173913044002,True,False,True
+Fold 1,2023,243,2,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.076833976833976803,0.0086334482676925992,7,0.0025945945945946014,True,False,False
+Fold 1,2023,243,2,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=None,0.076719576719576701,0.0086033357678762003,8,0.0027089947089947025,True,False,False
+Fold 1,2023,243,2,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.076636904761904698,0.0085493405343485002,9,0.0027916666666667062,True,False,False
+Fold 1,2023,243,2,Random Forest,depth=3; leaf=20; max_features=0.5; weight=None,0.0733695652173912,0.0085696180976463001,10,0.006059006211180204,True,False,False
+Fold 1,2023,243,2,Random Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.073252688172043001,0.0085702475486062,11,0.0061758832565284028,True,False,False
+Fold 1,2023,243,2,Random Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.073252688172043001,0.0085702475486062,12,0.0061758832565284028,True,False,False
+Fold 1,2023,243,2,Random Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.067602040816326495,0.0086882953443032998,13,0.011826530612244909,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.067602040816326495,0.0086882953443032998,14,0.011826530612244909,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=None,0.061924982307147901,0.0086848051620059992,15,0.017503589121423503,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.061579651941097699,0.0088449026664384998,16,0.017848919487473705,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.061507936507936498,0.0088457548752959997,17,0.017920634920634906,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=3; leaf=5; max_features=0.5; weight=None,0.061472715318869102,0.0087847746100265002,18,0.017955856109702302,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.0565656565656565,0.036810286662727197,19,0.022862914862914904,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.0565656565656565,0.036810286662727197,20,0.022862914862914904,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.0565656565656565,0.0371259304235192,21,0.022862914862914904,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.052083333333333301,0.0424602429585519,22,0.027345238095238103,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.052083333333333301,0.0424602429585519,23,0.027345238095238103,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.051975945017182099,0.0431635932012931,24,0.027452626411389305,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.049796747967479599,0.0274075137859193,25,0.029631823461091805,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.049214226633581402,0.022751571856258399,26,0.030214344794990002,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.048659673659673601,0.0147320571337257,27,0.030768897768897803,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.046936114732724903,0.019749691293762701,28,0.032492456695846501,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.046274038461538401,0.023052048707854701,29,0.033154532967033003,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=balanced_subsample,0.046037296037295998,0.0228624326646019,30,0.033391275391275406,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.045423023578363302,0.019349741133888401,31,0.034005547850208102,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=5; leaf=10; max_features=0.5; weight=balanced_subsample,0.045423023578363302,0.019492807840127802,32,0.034005547850208102,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample,0.042182890855457199,0.023477065968793401,33,0.037245680573114205,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.039544513457556899,0.0139220766088516,34,0.039884057971014505,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.037422839506172798,0.015609852894082401,35,0.042005731922398606,False,False,False
+Fold 1,2023,243,2,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.034730913642052497,0.014434585674229301,36,0.044697657786518907,False,False,False
+Fold 2,2024,242,26,Logistic Regression,C=10.0,0.26670236337456271,0.099803373562672895,1,0,True,True,False
+Fold 2,2024,242,26,Logistic Regression,C=0.01,0.21153656361785461,0.11857723416911289,2,0.0551657997567081,False,False,False
+Fold 2,2024,242,26,Logistic Regression,C=1.0,0.19770318900154729,0.1043474336665975,3,0.068999174373015421,False,False,True
+Fold 2,2024,242,26,Logistic Regression,C=0.1,0.19432329833021031,0.099157864213409094,4,0.072379065044352403,False,False,False
+Fold 2,2024,242,26,Decision Tree,depth=3; leaf=50; weight=balanced,0.20115518921815831,0.2168439149954528,1,0,True,True,False
+Fold 2,2024,242,26,Decision Tree,depth=4; leaf=50; weight=balanced,0.20115518921815831,0.2168439149954528,2,0,True,False,False
+Fold 2,2024,242,26,Decision Tree,depth=5; leaf=50; weight=balanced,0.20115518921815831,0.2168439149954528,3,0,True,False,False
+Fold 2,2024,242,26,Decision Tree,depth=2; leaf=50; weight=balanced,0.20034521937149119,0.2189991402198555,4,0.00080996984666711902,True,False,False
+Fold 2,2024,242,26,Decision Tree,depth=2; leaf=50; weight=None,0.195130500812319,0.094385715295624006,5,0.0060246884058393069,True,False,False
+Fold 2,2024,242,26,Decision Tree,depth=3; leaf=50; weight=None,0.195130500812319,0.094590730348572502,6,0.0060246884058393069,True,False,False
+Fold 2,2024,242,26,Decision Tree,depth=4; leaf=50; weight=None,0.195130500812319,0.094590730348572502,7,0.0060246884058393069,True,False,False
+Fold 2,2024,242,26,Decision Tree,depth=5; leaf=50; weight=None,0.195130500812319,0.094590730348572502,8,0.0060246884058393069,True,False,False
+Fold 2,2024,242,26,Decision Tree,depth=3; leaf=25; weight=balanced,0.19365715251461499,0.1927390891156136,9,0.0074980367035433204,True,False,False
+Fold 2,2024,242,26,Decision Tree,depth=4; leaf=25; weight=balanced,0.19365715251461499,0.1927390891156136,10,0.0074980367035433204,True,False,False
+Fold 2,2024,242,26,Decision Tree,depth=5; leaf=25; weight=balanced,0.19365715251461499,0.1927390891156136,11,0.0074980367035433204,True,False,False
+Fold 2,2024,242,26,Decision Tree,depth=2; leaf=25; weight=balanced,0.19355455150909689,0.161607422625173,12,0.0076006377090614141,True,False,False
+Fold 2,2024,242,26,Decision Tree,depth=4; leaf=25; weight=None,0.17106504606504599,0.099952971800940205,13,0.030090143153112314,False,False,False
+Fold 2,2024,242,26,Decision Tree,depth=5; leaf=25; weight=None,0.17106504606504599,0.099952971800940205,14,0.030090143153112314,False,False,False
+Fold 2,2024,242,26,Decision Tree,depth=3; leaf=10; weight=balanced,0.15715621790796611,0.1639188714407499,15,0.043998971310192203,False,False,False
+Fold 2,2024,242,26,Decision Tree,depth=3; leaf=10; weight=None,0.1556462385353613,0.1036669393945141,16,0.045508950682797006,False,False,False
+Fold 2,2024,242,26,Decision Tree,depth=2; leaf=25; weight=None,0.15102753225920379,0.10115956044495,17,0.05012765695895452,False,False,False
+Fold 2,2024,242,26,Decision Tree,depth=3; leaf=25; weight=None,0.14938878480127971,0.1013259411766876,18,0.051766404416878603,False,False,True
+Fold 2,2024,242,26,Decision Tree,depth=2; leaf=10; weight=None,0.1443749951771342,0.1028931825934823,19,0.056780194041024107,False,False,False
+Fold 2,2024,242,26,Decision Tree,depth=4; leaf=10; weight=balanced,0.14156713042202551,0.15900361732550961,20,0.059588058796132798,False,False,False
+Fold 2,2024,242,26,Decision Tree,depth=2; leaf=10; weight=balanced,0.13476109395175581,0.19947976103967421,21,0.066394095266402497,False,False,False
+Fold 2,2024,242,26,Decision Tree,depth=5; leaf=10; weight=balanced,0.12760367974271711,0.1607305931176839,22,0.073551509475441201,False,False,False
+Fold 2,2024,242,26,Decision Tree,depth=4; leaf=10; weight=None,0.11806110556110549,0.1054562268431732,23,0.083094083657052814,False,False,False
+Fold 2,2024,242,26,Decision Tree,depth=5; leaf=10; weight=None,0.11806110556110549,0.1054562268431732,24,0.083094083657052814,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample,0.28011644546223091,0.093312572138746303,1,0,True,True,False
+Fold 2,2024,242,26,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.27825479705687678,0.095373918754040804,2,0.0018616484053541327,True,False,False
+Fold 2,2024,242,26,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=None,0.27603291285707798,0.095426625847728999,3,0.0040835326051529286,True,False,False
+Fold 2,2024,242,26,Random Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.26721085293942087,0.093907006205502602,4,0.012905592522810039,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.26253221934557719,0.091246803847650604,5,0.017584226116653723,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.26070041774036251,0.093248753055188593,6,0.019416027721868401,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.2604574255763909,0.095299848969248105,7,0.019659019885840012,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.26009491105735638,0.1006002667482889,8,0.02002153440487453,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.25961540697955432,0.094869635479047407,9,0.020501038482676592,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.25942056574329342,0.091324366574457805,10,0.020695879718937493,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.25793027467536211,0.096075598770565498,11,0.022186170786868797,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.2569003495845909,0.099097272678174003,12,0.023216095877640008,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.25666941323292519,0.098722274697456203,13,0.02344703222930572,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.25633271877152858,0.090985856857488001,14,0.023783726690702334,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=3; leaf=20; max_features=0.5; weight=None,0.25591176902218538,0.096437816348487998,15,0.024204676440045536,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.25557908600184481,0.096416240640894005,16,0.024537359460386099,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.25557908600184481,0.096416240640894005,17,0.024537359460386099,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.25523878886952328,0.098781355975267895,18,0.024877656592707631,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.25484298313526998,0.095801865323641794,19,0.025273462326960927,False,False,True
+Fold 2,2024,242,26,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.25466564996404178,0.099756677012451403,20,0.025450795498189127,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=None,0.25460065619210021,0.0964081529259323,21,0.025515789270130707,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.25460065619210021,0.096412485753193194,22,0.025515789270130707,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.25369522137946271,0.099065857962251799,23,0.026421224082768202,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=None,0.25335959520153412,0.095756195717398199,24,0.026756850260696796,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.2531269411149254,0.096399249338584903,25,0.026989504347305515,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.25203128383924828,0.095982989822947298,26,0.028085161622982635,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=5; leaf=10; max_features=0.5; weight=balanced_subsample,0.2500319865718631,0.092784183050447097,27,0.030084458890367816,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=3; leaf=5; max_features=0.5; weight=None,0.24541059409880681,0.096524307132441395,28,0.034705851363424106,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.24505293243139009,0.093662137448297905,29,0.03506351303084082,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.2441574730981477,0.092341535186427001,30,0.035958972364083214,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=balanced_subsample,0.244073326622778,0.093595286122668805,31,0.036043118839452909,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.24287837862508799,0.092716244067667694,32,0.037238066837142925,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.2415547462336923,0.095956088407359502,33,0.03856169922853861,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.24017240631657219,0.095966656220046007,34,0.039944039145658722,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.23403451256145691,0.095987986203605893,35,0.046081932900774003,False,False,False
+Fold 2,2024,242,26,Random Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.2316938900498228,0.096191331011654196,36,0.048422555412408114,False,False,False
+Fold 3,2025,246,5,Logistic Regression,C=0.1,0.1338112049527011,0.0282869210169036,1,0,True,True,False
+Fold 3,2025,246,5,Logistic Regression,C=1.0,0.12724089635854341,0.024181823618814199,2,0.0065703085941576922,True,False,True
+Fold 3,2025,246,5,Logistic Regression,C=0.01,0.1270809376382131,0.070044893909990594,3,0.0067302673144880032,True,False,False
+Fold 3,2025,246,5,Logistic Regression,C=10.0,0.10538891326605231,0.022833277129117702,4,0.028422291686648796,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=5; leaf=25; weight=None,0.1341540507551329,0.019110859852103399,1,0,True,True,False
+Fold 3,2025,246,5,Decision Tree,depth=5; leaf=25; weight=balanced,0.1233062330623306,0.089827218050118202,2,0.010847817692802297,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=4; leaf=25; weight=None,0.12195121951219511,0.0190050104368562,3,0.012202831242937792,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=5; leaf=10; weight=balanced,0.12195121951219511,0.0968348798453256,4,0.012202831242937792,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=4; leaf=10; weight=balanced,0.12149744753261479,0.089712902733667901,5,0.012656603222518104,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=4; leaf=25; weight=balanced,0.12128603104212859,0.083233977321729796,6,0.012868019713004303,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=3; leaf=25; weight=balanced,0.11760052735662491,0.080249894217652704,7,0.016553523398507991,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=2; leaf=10; weight=None,0.116260162601626,0.018824677375365199,8,0.017893888153506898,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=2; leaf=25; weight=None,0.116260162601626,0.018837921935630199,9,0.017893888153506898,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=3; leaf=25; weight=None,0.116260162601626,0.019036856985174998,10,0.017893888153506898,False,False,True
+Fold 3,2025,246,5,Decision Tree,depth=3; leaf=10; weight=None,0.116260162601626,0.0206331784044721,11,0.017893888153506898,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=4; leaf=10; weight=None,0.116260162601626,0.022533031348098798,12,0.017893888153506898,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=5; leaf=10; weight=None,0.116260162601626,0.023614689761421,13,0.017893888153506898,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=4; leaf=50; weight=balanced,0.084064271129515394,0.083309475539155298,14,0.050089779625617503,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=2; leaf=10; weight=balanced,0.078911564625850306,0.095328396611659497,15,0.055242486129282592,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=2; leaf=50; weight=balanced,0.077195121951219497,0.070687690842907394,16,0.0569589288039134,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=5; leaf=50; weight=balanced,0.077018506937206105,0.093301750501613906,17,0.057135543817926793,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=3; leaf=10; weight=balanced,0.074004207174938802,0.0912037278022019,18,0.060149843580194096,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=2; leaf=25; weight=balanced,0.069586426299045601,0.092810870868972203,19,0.064567624456087297,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=5; leaf=50; weight=None,0.065868102253245603,0.021086833362443099,20,0.068285948501887295,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=3; leaf=50; weight=balanced,0.065239357386271402,0.076590439782362102,21,0.068914693368861496,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=4; leaf=50; weight=None,0.065171238141747301,0.0211636071335378,22,0.068982812613385597,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=3; leaf=50; weight=None,0.065098347757671093,0.019936568914274599,23,0.069055702997461804,False,False,False
+Fold 3,2025,246,5,Decision Tree,depth=2; leaf=50; weight=None,0.056260162601626001,0.019775481026237898,24,0.077893888153506896,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.27613814756671901,0.037311104076727698,1,0,True,True,False
+Fold 3,2025,246,5,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.27605386416861821,0.028933386815622401,2,8.4283398100792883e-05,True,False,False
+Fold 3,2025,246,5,Random Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.26445550482406222,0.0267668230361486,3,0.01168264274265679,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample,0.2013619240799768,0.080717468559888497,4,0.074776223486742205,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.2003043973570289,0.074081460883217307,5,0.075833750209690104,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.19961511843368379,0.042816440522108999,6,0.076523029133035214,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.1838167933467886,0.078209879965624299,7,0.092321354219930402,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.18266266931585429,0.069547614286734102,8,0.093475478250864719,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.1809709850956874,0.053242413332119397,9,0.095167162471031602,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.1780771885119711,0.059938579010343801,10,0.098060959054747904,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.17787499322383041,0.061169600936631402,11,0.098263154342888598,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=5; leaf=10; max_features=0.5; weight=balanced_subsample,0.1754200735624884,0.044661411163911598,12,0.10071807400423061,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=balanced_subsample,0.17444611801711879,0.046509654836245598,13,0.10169202954960022,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=3; leaf=20; max_features=0.5; weight=None,0.17219687035580031,0.0208320242560424,14,0.1039412772109187,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.16990665068468269,0.0393671096575096,15,0.10623149688203631,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.168298017771702,0.020337608914304899,16,0.107840129795017,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.16795482295482289,0.075149118448712901,17,0.10818332461189611,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.16639017916390181,0.021051269583265801,18,0.1097479684028172,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.1661946968883509,0.021016819091679701,19,0.10994345067836811,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.16220925988244861,0.021231470917692799,20,0.1139288876842704,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.162001554001554,0.0208464921020514,21,0.11413659356516501,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.16190463308625941,0.0936231632972397,22,0.1142335144804596,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.1617944481163251,0.020671626482612299,23,0.11434369945039391,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.16175369458128069,0.0218635836849972,24,0.11438445298543831,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.16152315998863309,0.086410360318414897,25,0.11461498757808591,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.1599311541172006,0.020870109094300999,26,0.1162069934495184,False,False,True
+Fold 3,2025,246,5,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=None,0.1548690684615571,0.021315582354352599,27,0.12126907910516191,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.15260269865067461,0.021102040549555001,28,0.1235354489160444,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=None,0.150158081082304,0.021195850470630599,29,0.12598006648441501,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.1465597147950089,0.066883974323328793,30,0.12957843277171011,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.14640759584058549,0.0208991534333683,31,0.12973055172613351,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.1385065012765247,0.022314683122903401,32,0.13763164629019431,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.13774101921470339,0.020616376568495898,33,0.13839712835201562,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=3; leaf=5; max_features=0.5; weight=None,0.13583629971434841,0.021432514035228199,34,0.1403018478523706,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.13296402482843159,0.021577533475495798,35,0.14317412273828742,False,False,False
+Fold 3,2025,246,5,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=None,0.1179142113924722,0.0214731849615898,36,0.15822393617424679,False,False,False

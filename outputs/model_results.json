@@ -152,11 +152,11 @@
       "ROC_AUC": 0.829045643153527,
       "Brier_Score": 0.03731110407672777,
       "Log_Loss": 0.17087445806287999,
-      "Mean_Predicted_Probability": 0.13172836550868228,
+      "Mean_Predicted_Probability": 0.13172836550868225,
       "Actual_Event_Rate": 0.02032520325203252,
-      "Calibration_Intercept": -1.7097893766381005,
-      "Calibration_Slope": 1.361062396448384,
-      "ECE_5_Bins": 0.11140316225664972
+      "Calibration_Intercept": -1.7097893766381007,
+      "Calibration_Slope": 1.3610623964483841,
+      "ECE_5_Bins": 0.11140316225664973
     },
     {
       "Model": "Random Forest",
@@ -171,7 +171,7 @@
       "Mean_Predicted_Probability": 0.24777029962746566,
       "Actual_Event_Rate": 0.1588785046728972,
       "Calibration_Intercept": -1.3750753427783176,
-      "Calibration_Slope": 0.23472641844185235,
+      "Calibration_Slope": 0.23472641844185227,
       "ECE_5_Bins": 0.11820048163860618
     }
   ],
@@ -693,7 +693,7 @@
       "Actual_Event_Rate": 0.0,
       "Mean_Predicted_Probability": 0.10072320121529152,
       "Min_Probability": 0.08220321328029767,
-      "Max_Probability": 0.1189058175528436
+      "Max_Probability": 0.11890581755284359
     },
     {
       "Model": "Random Forest",
@@ -713,9 +713,9 @@
       "Observations": 49,
       "Actual_Events": 3,
       "Actual_Event_Rate": 0.061224489795918366,
-      "Mean_Predicted_Probability": 0.31528524121274304,
+      "Mean_Predicted_Probability": 0.3152852412127431,
       "Min_Probability": 0.1975121965718943,
-      "Max_Probability": 0.6793646568352005
+      "Max_Probability": 0.6793646568352006
     },
     {
       "Model": "Random Forest",
@@ -737,7 +737,7 @@
       "Actual_Event_Rate": 0.09302325581395349,
       "Mean_Predicted_Probability": 0.13362368501767938,
       "Min_Probability": 0.10598098103675664,
-      "Max_Probability": 0.15531581522372573
+      "Max_Probability": 0.1553158152237257
     },
     {
       "Model": "Random Forest",
@@ -747,7 +747,7 @@
       "Actual_Events": 11,
       "Actual_Event_Rate": 0.2619047619047619,
       "Mean_Predicted_Probability": 0.1872373934478087,
-      "Min_Probability": 0.15546869748823952,
+      "Min_Probability": 0.15546869748823955,
       "Max_Probability": 0.22116950103961494
     },
     {
@@ -769,7 +769,7 @@
       "Actual_Events": 8,
       "Actual_Event_Rate": 0.18604651162790697,
       "Mean_Predicted_Probability": 0.545622341124486,
-      "Min_Probability": 0.4064753866301146,
+      "Min_Probability": 0.4064753866301145,
       "Max_Probability": 0.7841648932607737
     }
   ],
@@ -946,7 +946,7 @@
       "Model": "Random Forest",
       "Parameters": "depth=5; leaf=5; max_features=0.5; weight=balanced_subsample",
       "Validation_PR_AUC": 0.276138147566719,
-      "Validation_Brier": 0.03731110407672777
+      "Validation_Brier": 0.03731110407672776
     },
     {
       "Model": "Random Forest",
@@ -994,7 +994,7 @@
       "Model": "Random Forest",
       "Parameters": "depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample",
       "Validation_PR_AUC": 0.18097098509568746,
-      "Validation_Brier": 0.053242413332119445
+      "Validation_Brier": 0.05324241333211945
     },
     {
       "Model": "Random Forest",
@@ -1012,7 +1012,7 @@
       "Model": "Random Forest",
       "Parameters": "depth=5; leaf=10; max_features=0.5; weight=balanced_subsample",
       "Validation_PR_AUC": 0.17542007356248843,
-      "Validation_Brier": 0.044661411163911695
+      "Validation_Brier": 0.04466141116391168
     },
     {
       "Model": "Random Forest",
@@ -1024,19 +1024,19 @@
       "Model": "Random Forest",
       "Parameters": "depth=3; leaf=20; max_features=0.5; weight=None",
       "Validation_PR_AUC": 0.1721968703558003,
-      "Validation_Brier": 0.020832024256042473
+      "Validation_Brier": 0.020832024256042476
     },
     {
       "Model": "Random Forest",
       "Parameters": "depth=None; leaf=10; max_features=0.5; weight=balanced_subsample",
       "Validation_PR_AUC": 0.16990665068468272,
-      "Validation_Brier": 0.039367109657509614
+      "Validation_Brier": 0.03936710965750962
     },
     {
       "Model": "Random Forest",
       "Parameters": "depth=3; leaf=10; max_features=0.5; weight=None",
       "Validation_PR_AUC": 0.168298017771702,
-      "Validation_Brier": 0.0203376089143049
+      "Validation_Brier": 0.020337608914304903
     },
     {
       "Model": "Random Forest",
@@ -1084,7 +1084,7 @@
       "Model": "Random Forest",
       "Parameters": "depth=None; leaf=5; max_features=sqrt; weight=None",
       "Validation_PR_AUC": 0.16175369458128078,
-      "Validation_Brier": 0.021863583684997266
+      "Validation_Brier": 0.02186358368499727
     },
     {
       "Model": "Random Forest",
@@ -1132,7 +1132,7 @@
       "Model": "Random Forest",
       "Parameters": "depth=None; leaf=5; max_features=0.5; weight=None",
       "Validation_PR_AUC": 0.1385065012765247,
-      "Validation_Brier": 0.02231468312290346
+      "Validation_Brier": 0.022314683122903457
     },
     {
       "Model": "Random Forest",
@@ -1144,7 +1144,7 @@
       "Model": "Random Forest",
       "Parameters": "depth=3; leaf=5; max_features=0.5; weight=None",
       "Validation_PR_AUC": 0.1358362997143485,
-      "Validation_Brier": 0.021432514035228303
+      "Validation_Brier": 0.0214325140352283
     },
     {
       "Model": "Random Forest",
@@ -1156,7 +1156,7 @@
       "Model": "Random Forest",
       "Parameters": "depth=3; leaf=5; max_features=sqrt; weight=None",
       "Validation_PR_AUC": 0.11791421139247227,
-      "Validation_Brier": 0.02147318496158987
+      "Validation_Brier": 0.021473184961589873
     }
   ],
   "logistic_coefficients": [

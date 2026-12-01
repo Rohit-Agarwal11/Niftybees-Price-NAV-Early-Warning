@@ -19,6 +19,8 @@ steps = [
     "16_nav_timing_stress_test.py",
     "17_operational_timeline_figure.py",
     "18_gradient_boosting_comparison.py",
+    "20_online_alert_policy.py",
+    "21_tuning_sensitivity.py",
     "04_make_report_figures.py",
     "05_verify_reported_results.py",
     "06_build_second_review_report.py",

@@ -246,7 +246,7 @@
       "PR_AUC": 0.07684269522060722,
       "ROC_AUC": 0.7742738589211617,
       "Mean_Score": 0.10384396784580985,
-      "Score_SD": 0.0907136323841547,
+      "Score_SD": 0.09071363238415468,
       "PR_AUC_Rank": 4
     },
     {
@@ -337,7 +337,7 @@
       "PR_AUC": 0.20198635849779667,
       "ROC_AUC": 0.5990196078431372,
       "Mean_Score": 0.24777029962746566,
-      "Score_SD": 0.17511489341716022,
+      "Score_SD": 0.17511489341716024,
       "PR_AUC_Rank": 5
     }
   ],
@@ -385,8 +385,8 @@
       "Mean_Predicted_Probability": 0.0451836695592982,
       "Observed_Event_Rate": 0.10743801652892562,
       "Calibration_in_the_Large": 0.9336013995552372,
-      "Calibration_Intercept": 1.2732229775454675,
-      "Calibration_Slope": 1.1016431058132206,
+      "Calibration_Intercept": 1.2732229775454682,
+      "Calibration_Slope": 1.1016431058132208,
       "Five_Bin_ECE": 0.062254346969627415,
       "Brier_Score": 0.09407196757432981
     },
@@ -433,8 +433,8 @@
       "Mean_Predicted_Probability": 0.10384396784580985,
       "Observed_Event_Rate": 0.02032520325203252,
       "Calibration_in_the_Large": -1.7201339435892247,
-      "Calibration_Intercept": -1.8388341949590492,
-      "Calibration_Slope": 0.9873405924348012,
+      "Calibration_Intercept": -1.8388341949590477,
+      "Calibration_Slope": 0.9873405924348018,
       "Five_Bin_ECE": 0.08351876459377733,
       "Brier_Score": 0.03169275091340174
     },
@@ -571,7 +571,7 @@
       "Validation_Year": 2023,
       "Test_Year": 2024,
       "Model": "Random Forest",
-      "Validation_Locked_Cutoff": 0.05381189627230194,
+      "Validation_Locked_Cutoff": 0.05381189627230195,
       "Test_Alerts": 66,
       "Test_Alert_Rate": 0.2727272727272727,
       "Alert_Rate_Deviation_from_10Pct": 0.1727272727272727,
@@ -753,7 +753,7 @@
       "Validation_Year": 2025,
       "Test_Year": 2026,
       "Model": "Random Forest",
-      "Validation_Locked_Cutoff": 0.2725747789883036,
+      "Validation_Locked_Cutoff": 0.27257477898830357,
       "Test_Alerts": 72,
       "Test_Alert_Rate": 0.3364485981308411,
       "Alert_Rate_Deviation_from_10Pct": 0.2364485981308411,

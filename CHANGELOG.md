@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-11-30 — Ex-ante alert policy and sparse-tuning audit
+
+- Separated the retrospective fixed-capacity ranking diagnostic from the
+  deployable daily alert policy.
+- Added validation-locked and adaptive rolling-252 cutoffs that use no future
+  test scores or labels.
+- Reported realized alert workload drift, precision and recall by test year.
+- Added a tuning-sensitivity audit for the two- and five-event validation
+  periods, including near-best configurations and prespecified references.
+- Added a documented NAV-availability fallback and prospective timestamp-log
+  template without inventing historical release records.
+- Strengthened the basis-point interpretation to exclude return or profit
+  claims and extended automated verification to the new results.
+
 ## 2026-11-20 — Operational value and timing robustness
 
 - Added a next-session dislocation-size comparison for alerted and non-alerted

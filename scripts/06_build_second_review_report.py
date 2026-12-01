@@ -325,7 +325,7 @@ add_table(
         ['Random forest','22','4','18.2%','11.8%'],
     ], widths=[1.9,0.8,1.5,1.0,1.0], font_size=8.8
 )
-add_body('The current gap rule identifies eight of the 34 abnormal test events while issuing 22 alerts. Its alert precision of 36.4 percent is more than twice the unconditional test event rate. Logistic regression identifies seven events with 31.8 percent precision. The result supports an operational design that ranks dates and limits review capacity instead of using a universal probability cutoff.')
+add_body('The current gap rule identifies eight of the 34 abnormal test events while issuing 22 alerts. Its alert precision of 36.4 percent is more than twice the unconditional test event rate. Logistic regression identifies seven events with 31.8 percent precision. These completed test period results compare ranking quality at a common capacity; the final deployment analysis must set each daily cutoff from validation or previously observed scores rather than future test period ranks.')
 add_caption('Figure 2  Precision when only 10 percent of test dates can be flagged')
 p=doc.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.CENTER
 p.add_run().add_picture(str(FIG2), width=Inches(6.7))

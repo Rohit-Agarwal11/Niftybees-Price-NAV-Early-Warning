@@ -26,7 +26,31 @@ The exact PR-AUC winner changes with the rolling event threshold: random forest 
 
 ### Alert-budget finding
 
-The current gap ratio has the highest pooled precision at every prespecified review capacity. Precision is **29.7%**, **26.4%** and **19.0%** at 5%, 10% and 20% budgets, while recall rises from **16.9%** to **29.2%** and **41.5%**. Expanding from 10% to 20% adds 70 alerts but only 8 additional identified events, supporting 10% as a practical workload–coverage balance. Tied cutoff scores are handled through expected selection within the tie rather than arbitrary row order. Complete results are in `docs/ALERT_BUDGET_RESULTS.md`.
+The current gap ratio has the highest pooled precision at every prespecified
+retrospective review capacity. Precision is **29.7%**, **26.4%** and **19.0%**
+at 5%, 10% and 20% budgets, while recall rises from **16.9%** to **29.2%**
+and **41.5%**. This completed-fold ranking remains a common-capacity diagnostic;
+it is not the deployed daily alert policy. Tied scores are handled through
+expected selection within the tie rather than arbitrary row order. Complete
+results are in `docs/ALERT_BUDGET_RESULTS.md`.
+
+### Ex-ante online-policy finding
+
+Two deployable policies use no future test scores or labels. A
+validation-locked gap-ratio cutoff produces 156 alerts and detects 35 of 65
+events, but its annual workload ranges from 1.6% to 39.3%. An adaptive cutoff
+based on the most recent 252 past scores reduces the maximum absolute annual
+workload drift from 29.3 to 12.9 percentage points. It issues 108 alerts
+(15.4% of held-out dates), detects 29 events, and records 26.9% precision and
+44.6% recall. Complete results are in `docs/ONLINE_ALERT_POLICY.md`.
+
+### Tuning-sensitivity finding
+
+Hyperparameter selection is fragile when validation contains only two or five
+events. In the two-event fold, 12 of 36 random-forest configurations lie within
+0.01 PR-AUC of the selected configuration and three tie for the best value. In
+the five-event fold, three of four logistic specifications lie within 0.01 of
+the best. Complete results are in `docs/TUNING_SENSITIVITY_RESULTS.md`.
 
 ### Feature-ablation finding
 
@@ -125,15 +149,17 @@ The final command executes these steps:
 4. Recreate the report figures.
 5. Run the prespecified walk-forward and paired block-bootstrap analyses.
 6. Test label sensitivity, alert budgets, feature groups and temporal shift.
-7. Test operational dislocation magnitude, delayed-NAV timing and gradient boosting.
-8. Verify the reported counts and metrics and rebuild both report drafts.
+7. Test dislocation magnitude, delayed-NAV timing and gradient boosting.
+8. Evaluate validation-locked and rolling past-score online alert policies.
+9. Quantify tuning sensitivity under sparse validation events.
+10. Verify the reported counts and metrics and rebuild the final paper.
 
 The same workflow is available as `notebooks/ETF_Project_Complete_Steps_1_to_8.ipynb`. Its cells reproduce all numbered scripts in execution order and rebuild the final reports.
 
 A successful run ends with:
 
 ```text
-PASS: all data counts, split counts, reported metrics and added robustness results match the final paper.
+PASS: all data counts, split counts, reported metrics, ex-ante alert policies and robustness results match the final paper.
 ```
 
 ## Prediction and label design
@@ -178,7 +204,13 @@ The exact files, fields, identifiers and download instructions are recorded in `
 
 ## Interpretation
 
-The strongest test ranking came from the simple current-gap rule. Logistic regression produced the best probability estimates among the classifiers. The result supports a transparent risk-screening workflow with drift and calibration monitoring. It does not support automated trading or automatic generalisation to other ETFs.
+The strongest retrospective test ranking came from the simple current-gap
+rule. Logistic regression produced the best probability estimates among the
+classifiers. The ex-ante analysis shows that a real alert policy must tolerate
+and report workload drift rather than fixing capacity by ranking a completed
+future period. The result supports a transparent risk-screening workflow with
+drift and calibration monitoring. It does not support automated trading or
+automatic generalisation to other ETFs.
 
 ## Paper and supporting evidence
 
@@ -200,6 +232,9 @@ The strongest test ranking came from the simple current-gap rule. Logistic regre
 - [`outputs/ETF_Dislocation_Size_by_Alert.csv`](outputs/ETF_Dislocation_Size_by_Alert.csv): next-session gap magnitude on alerted and non-alerted dates.
 - [`outputs/ETF_NAV_Timing_Stress_Summary.csv`](outputs/ETF_NAV_Timing_Stress_Summary.csv): walk-forward results when only the preceding trading date's NAV is available.
 - [`outputs/ETF_Gradient_Boosting_Metrics.csv`](outputs/ETF_Gradient_Boosting_Metrics.csv): validation-tuned histogram gradient-boosting results.
+- [`outputs/ETF_Online_Alert_Daily.csv`](outputs/ETF_Online_Alert_Daily.csv): date-level locked and adaptive ex-ante decisions and cutoffs.
+- [`outputs/ETF_Online_Alert_Fold_Summary.csv`](outputs/ETF_Online_Alert_Fold_Summary.csv): realized workload drift, precision and recall by fold.
+- [`outputs/ETF_Tuning_Sensitivity.csv`](outputs/ETF_Tuning_Sensitivity.csv): validation event counts, near-best configurations and reference comparisons.
 - [`outputs/model_results.json`](outputs/model_results.json): machine-readable metrics, tuning results, calibration and feature explanations.
 
 ### Paper-table reproduction map
@@ -213,6 +248,8 @@ The strongest test ranking came from the simple current-gap rule. Logistic regre
 | Table V — standardized logistic coefficients | `outputs/ETF_Logistic_Standardized_Coefficients.csv` |
 | Table VI — dislocation magnitude | `outputs/ETF_Dislocation_Size_by_Alert.csv` and `outputs/dislocation_size_results.json` |
 | Table VII — delayed-NAV and boosting robustness | `outputs/ETF_NAV_Timing_Stress_Summary.csv` and `outputs/ETF_Gradient_Boosting_Metrics.csv` |
+| Table VIII — ex-ante online alert policy | `outputs/ETF_Online_Alert_Fold_Summary.csv` and `outputs/ETF_Online_Alert_Model_Summary.csv` |
+| Table IX — sparse-event tuning sensitivity | `outputs/ETF_Tuning_Sensitivity.csv` |
 
 Table II is a walk-forward split audit. It is not sourced from the feature-ablation outputs.
 

@@ -34,13 +34,13 @@ Gap Only,Fold 1,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced
 Gap Only,Fold 1,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.024115226337448559,0.0089599800108387442
 Gap Only,Fold 1,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.033526991043330914,0.035264317907400637
 Gap Only,Fold 1,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.022667896111879512,0.0090747965679971905
-Gap Only,Fold 1,Random Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.030465167067045204,0.032512426776848055
+Gap Only,Fold 1,Random Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.030465167067045204,0.032512426776848048
 Gap Only,Fold 1,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.024132231404958678,0.0089779878153669959
 Gap Only,Fold 1,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.025871361839741286,0.047866554460150902
 Gap Only,Fold 1,Random Forest,depth=3; leaf=20; max_features=0.5; weight=None,0.022773837667454687,0.0090423747201792554
 Gap Only,Fold 1,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.026859504132231406,0.044983218173948882
 Gap Only,Fold 1,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.026893939393939394,0.0091485079809524566
-Gap Only,Fold 1,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.025871361839741286,0.023170884564015587
+Gap Only,Fold 1,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.025871361839741286,0.023170884564015597
 Gap Only,Fold 1,Random Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.021356605647793389,0.0094497977638033671
 Gap Only,Fold 1,Random Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.031944444444444442,0.021681983778260638
 Gap Only,Fold 1,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.024273504273504276,0.0090295306879444037
@@ -50,7 +50,7 @@ Gap Only,Fold 1,Random Forest,depth=5; leaf=10; max_features=0.5; weight=balance
 Gap Only,Fold 1,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.024149377593360995,0.008983513936818649
 Gap Only,Fold 1,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.025871361839741286,0.046687099394939577
 Gap Only,Fold 1,Random Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.02279202279202279,0.0090495239480484352
-Gap Only,Fold 1,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.026859504132231406,0.044720738130198737
+Gap Only,Fold 1,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.026859504132231406,0.04472073813019873
 Gap Only,Fold 1,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.02585435677223117,0.0092143467809309709
 Gap Only,Fold 1,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.02585435677223117,0.021521287611256303
 Gap Only,Fold 1,Random Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.019740226337448562,0.0094986924580341015
@@ -94,7 +94,7 @@ Gap Only,Fold 2,Decision Tree,depth=5; leaf=50; weight=balanced,0.16590947854805
 Gap Only,Fold 2,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=None,0.22877357049831726,0.099514478131555881
 Gap Only,Fold 2,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample,0.21112045383298883,0.10671400151755467
 Gap Only,Fold 2,Random Forest,depth=3; leaf=5; max_features=0.5; weight=None,0.24586215675827666,0.099243965922312619
-Gap Only,Fold 2,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.18512962812841186,0.10714694940775925
+Gap Only,Fold 2,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.18512962812841186,0.10714694940775923
 Gap Only,Fold 2,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.24023080178816641,0.099412893326299157
 Gap Only,Fold 2,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.22867724341556761,0.10845911631906033
 Gap Only,Fold 2,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.24177159677381424,0.099323975566735598
@@ -114,7 +114,7 @@ Gap Only,Fold 2,Random Forest,depth=5; leaf=10; max_features=0.5; weight=balance
 Gap Only,Fold 2,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.22383905257073,0.099358471433412282
 Gap Only,Fold 2,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.24449291052012939,0.11214066397161718
 Gap Only,Fold 2,Random Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.23776637452377175,0.099415857327269971
-Gap Only,Fold 2,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.2258297592393885,0.11379654271305704
+Gap Only,Fold 2,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.2258297592393885,0.11379654271305707
 Gap Only,Fold 2,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.2175225143233582,0.099836341789414196
 Gap Only,Fold 2,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.20860973979619368,0.10005176125893453
 Gap Only,Fold 2,Random Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.22417773632829263,0.099909944613650575
@@ -126,7 +126,7 @@ Gap Only,Fold 2,Random Forest,depth=None; leaf=10; max_features=0.5; weight=bala
 Gap Only,Fold 2,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=None,0.22078199199168413,0.099345073308725662
 Gap Only,Fold 2,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.24491056928462643,0.11214741476507716
 Gap Only,Fold 2,Random Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.23741094771480378,0.099426647166557636
-Gap Only,Fold 2,Random Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.22613749269625297,0.1137283821625108
+Gap Only,Fold 2,Random Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.22613749269625297,0.11372838216251081
 Gap Only,Fold 3,Logistic Regression,C=0.01,0.056443539207514361,0.060714921046935398
 Gap Only,Fold 3,Logistic Regression,C=0.1,0.054797625979921549,0.023990114079097822
 Gap Only,Fold 3,Logistic Regression,C=1.0,0.048832869341206536,0.02118439083215732
@@ -155,20 +155,20 @@ Gap Only,Fold 3,Decision Tree,depth=5; leaf=25; weight=None,0.031160742840791317
 Gap Only,Fold 3,Decision Tree,depth=5; leaf=25; weight=balanced,0.029763884117714419,0.11401709114938506
 Gap Only,Fold 3,Decision Tree,depth=5; leaf=50; weight=None,0.045031489751517238,0.022462598693563839
 Gap Only,Fold 3,Decision Tree,depth=5; leaf=50; weight=balanced,0.043503862449242037,0.14009736128270375
-Gap Only,Fold 3,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=None,0.091024848765592303,0.020212493861850391
+Gap Only,Fold 3,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=None,0.091024848765592303,0.020212493861850388
 Gap Only,Fold 3,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample,0.068846401449226546,0.085306472711058207
 Gap Only,Fold 3,Random Forest,depth=3; leaf=5; max_features=0.5; weight=None,0.094494286201603273,0.020193655191767718
-Gap Only,Fold 3,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.064958137070329672,0.078713363758485158
+Gap Only,Fold 3,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.064958137070329672,0.078713363758485172
 Gap Only,Fold 3,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.1059388308168796,0.019923137205508604
-Gap Only,Fold 3,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.068053221288515403,0.086667512737805125
-Gap Only,Fold 3,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.10633504492939666,0.019899286138127758
+Gap Only,Fold 3,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.068053221288515403,0.086667512737805139
+Gap Only,Fold 3,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.10633504492939666,0.019899286138127754
 Gap Only,Fold 3,Random Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.060010700800174489,0.078654018503075823
 Gap Only,Fold 3,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.10978410876545741,0.019835543114339153
-Gap Only,Fold 3,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.069153971658508867,0.090802457233624609
+Gap Only,Fold 3,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.069153971658508867,0.090802457233624595
 Gap Only,Fold 3,Random Forest,depth=3; leaf=20; max_features=0.5; weight=None,0.092811905413107937,0.019993704363475931
-Gap Only,Fold 3,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.074544798237355089,0.082264653218904707
+Gap Only,Fold 3,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.074544798237355089,0.082264653218904721
 Gap Only,Fold 3,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.076802136108448577,0.020782507280786969
-Gap Only,Fold 3,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.049481638310637559,0.050644500585167326
+Gap Only,Fold 3,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.049481638310637559,0.050644500585167333
 Gap Only,Fold 3,Random Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.081762009596815038,0.020839532592325249
 Gap Only,Fold 3,Random Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.04621637841502018,0.047516056598270823
 Gap Only,Fold 3,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.10233459780177027,0.020032155509802405
@@ -179,10 +179,10 @@ Gap Only,Fold 3,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0
 Gap Only,Fold 3,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.072579494058367319,0.073944425014164539
 Gap Only,Fold 3,Random Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.10306001490212018,0.020152989785073579
 Gap Only,Fold 3,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.069425212591596286,0.068893842693426549
-Gap Only,Fold 3,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.064627353392433182,0.021397789318512148
-Gap Only,Fold 3,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.044106607871774707,0.036694279061918057
+Gap Only,Fold 3,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.064627353392433182,0.021397789318512151
+Gap Only,Fold 3,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.044106607871774707,0.036694279061918064
 Gap Only,Fold 3,Random Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.077563901189519668,0.021423751475832444
-Gap Only,Fold 3,Random Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.042953667953667951,0.03590816135170919
+Gap Only,Fold 3,Random Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.042953667953667951,0.035908161351709204
 Gap Only,Fold 3,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=None,0.090377484327064161,0.02041076295574545
 Gap Only,Fold 3,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=balanced_subsample,0.054150390854398586,0.050764745081268992
 Gap Only,Fold 3,Random Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.07964795849014103,0.02065177258764353
@@ -225,35 +225,35 @@ Gap History,Fold 1,Random Forest,depth=3; leaf=5; max_features=0.5; weight=None,
 Gap History,Fold 1,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.033856209150326798,0.019698357582557169
 Gap History,Fold 1,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.033977974751544453,0.0085456591588118601
 Gap History,Fold 1,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.037984496124031007,0.025429867311854183
-Gap History,Fold 1,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.030050505050505053,0.0086176680061894936
-Gap History,Fold 1,Random Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.040259740259740259,0.022844477678453795
+Gap History,Fold 1,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.030050505050505053,0.0086176680061894953
+Gap History,Fold 1,Random Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.040259740259740259,0.022844477678453792
 Gap History,Fold 1,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.032033096926713946,0.0086276991100515624
 Gap History,Fold 1,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.030571108622620378,0.036980222962350096
 Gap History,Fold 1,Random Forest,depth=3; leaf=20; max_features=0.5; weight=None,0.029405286343612336,0.008629845742097254
 Gap History,Fold 1,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.03066361556064073,0.034499083976007421
 Gap History,Fold 1,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.043269230769230768,0.0086472400567267765
-Gap History,Fold 1,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.034289813486370155,0.015599971471160486
+Gap History,Fold 1,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.034289813486370155,0.015599971471160488
 Gap History,Fold 1,Random Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.03783783783783784,0.0088618502835116179
 Gap History,Fold 1,Random Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.031055125966575205,0.014386800707309815
 Gap History,Fold 1,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.032472613458528948,0.0085857973607880635
-Gap History,Fold 1,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.037984496124031007,0.022979173138483064
+Gap History,Fold 1,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.037984496124031007,0.022979173138483071
 Gap History,Fold 1,Random Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.031524122807017545,0.0086131220701129302
 Gap History,Fold 1,Random Forest,depth=5; leaf=10; max_features=0.5; weight=balanced_subsample,0.040343915343915342,0.02094715483626363
-Gap History,Fold 1,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.032033096926713946,0.0086311049499807786
+Gap History,Fold 1,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.032033096926713946,0.0086311049499807804
 Gap History,Fold 1,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.030571108622620378,0.036650130275942314
-Gap History,Fold 1,Random Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.029405286343612336,0.0086316213677664205
+Gap History,Fold 1,Random Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.029405286343612336,0.0086316213677664223
 Gap History,Fold 1,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.03066361556064073,0.034321177685757251
 Gap History,Fold 1,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.040498974709501021,0.0086722751018749114
 Gap History,Fold 1,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.032853919909757473,0.015134918018732645
 Gap History,Fold 1,Random Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.042966042966042971,0.0088444678019243533
 Gap History,Fold 1,Random Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.029739336492890997,0.013813822560276152
-Gap History,Fold 1,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=None,0.032472613458528948,0.0085839424133294356
+Gap History,Fold 1,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=None,0.032472613458528948,0.0085839424133294373
 Gap History,Fold 1,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=balanced_subsample,0.037984496124031007,0.022978230451146171
 Gap History,Fold 1,Random Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.031524122807017545,0.0086131220701129302
 Gap History,Fold 1,Random Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.040343915343915342,0.02089788274850227
 Gap History,Fold 1,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=None,0.032033096926713946,0.0086311049499807786
 Gap History,Fold 1,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.030571108622620378,0.036650130275942314
-Gap History,Fold 1,Random Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.029405286343612336,0.0086316213677664223
+Gap History,Fold 1,Random Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.029405286343612336,0.0086316213677664205
 Gap History,Fold 1,Random Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.03066361556064073,0.034321177685757251
 Gap History,Fold 2,Logistic Regression,C=0.01,0.19269620671957338,0.1211635682880738
 Gap History,Fold 2,Logistic Regression,C=0.1,0.18011932226874941,0.10072603183143508
@@ -283,13 +283,13 @@ Gap History,Fold 2,Decision Tree,depth=5; leaf=25; weight=None,0.200444608867068
 Gap History,Fold 2,Decision Tree,depth=5; leaf=25; weight=balanced,0.20879548674232803,0.18158036407998634
 Gap History,Fold 2,Decision Tree,depth=5; leaf=50; weight=None,0.2076755315391679,0.093734568949753738
 Gap History,Fold 2,Decision Tree,depth=5; leaf=50; weight=balanced,0.20977144698735609,0.22348293028132146
-Gap History,Fold 2,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=None,0.21602767380385335,0.096680994750551377
+Gap History,Fold 2,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=None,0.21602767380385335,0.096680994750551363
 Gap History,Fold 2,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample,0.18759268640657764,0.11347492367237848
 Gap History,Fold 2,Random Forest,depth=3; leaf=5; max_features=0.5; weight=None,0.23517484275097089,0.095861606792232171
 Gap History,Fold 2,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.17861724424425662,0.11498979128734606
 Gap History,Fold 2,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.24017970585367293,0.096544661255712788
-Gap History,Fold 2,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.20883599687443039,0.1184171945535141
-Gap History,Fold 2,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.2481945669857846,0.095652088107054209
+Gap History,Fold 2,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.20883599687443039,0.11841719455351409
+Gap History,Fold 2,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.2481945669857846,0.095652088107054195
 Gap History,Fold 2,Random Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.19212936757228402,0.1199095542692678
 Gap History,Fold 2,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.22785772917542926,0.09622335780325468
 Gap History,Fold 2,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.21618942729832924,0.1259077866924472
@@ -297,28 +297,28 @@ Gap History,Fold 2,Random Forest,depth=3; leaf=20; max_features=0.5; weight=None
 Gap History,Fold 2,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.20885985786202627,0.12687325095380977
 Gap History,Fold 2,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.23768384305282866,0.095362546618610891
 Gap History,Fold 2,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.19539145718773276,0.10356088821799068
-Gap History,Fold 2,Random Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.20993166688629022,0.095297030536996327
+Gap History,Fold 2,Random Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.20993166688629022,0.095297030536996341
 Gap History,Fold 2,Random Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.17936967987864516,0.10454496790700513
 Gap History,Fold 2,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.2367270385110247,0.096189817058559307
 Gap History,Fold 2,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.19552414627698531,0.11075246983261483
 Gap History,Fold 2,Random Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.24642754246532195,0.095288927397030182
 Gap History,Fold 2,Random Forest,depth=5; leaf=10; max_features=0.5; weight=balanced_subsample,0.18591703326259384,0.1136560461840222
-Gap History,Fold 2,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.22457809012182151,0.096218508958659466
-Gap History,Fold 2,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.21987795624578657,0.1229492834920575
+Gap History,Fold 2,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.22457809012182151,0.096218508958659452
+Gap History,Fold 2,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.21987795624578657,0.12294928349205753
 Gap History,Fold 2,Random Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.22291247989192986,0.096091636855570789
 Gap History,Fold 2,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.20659079261791968,0.12483324302343014
 Gap History,Fold 2,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.24099776244686172,0.095025765741068427
 Gap History,Fold 2,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.18225260850801095,0.10138827829092389
 Gap History,Fold 2,Random Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.21139360028554843,0.095202496203774967
-Gap History,Fold 2,Random Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.17247771277713334,0.10312286927037428
+Gap History,Fold 2,Random Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.17247771277713334,0.1031228692703743
 Gap History,Fold 2,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=None,0.23560403852890463,0.096157458120463779
 Gap History,Fold 2,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=balanced_subsample,0.19424601896748253,0.11065671217816099
 Gap History,Fold 2,Random Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.24648581263787428,0.095339072517137274
 Gap History,Fold 2,Random Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.18575923391654786,0.11299256246302969
 Gap History,Fold 2,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=None,0.22403793517833853,0.096230702391507328
-Gap History,Fold 2,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.21557011218554495,0.12302808002544068
+Gap History,Fold 2,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.21557011218554495,0.12302808002544065
 Gap History,Fold 2,Random Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.2220702694968843,0.096078976983649853
-Gap History,Fold 2,Random Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.20614812780660247,0.12483905216064255
+Gap History,Fold 2,Random Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.20614812780660247,0.12483905216064257
 Gap History,Fold 3,Logistic Regression,C=0.01,0.050410256410256413,0.059014366689257268
 Gap History,Fold 3,Logistic Regression,C=0.1,0.046519814096746694,0.023750707719280024
 Gap History,Fold 3,Logistic Regression,C=1.0,0.037952737940026078,0.021155399635390579
@@ -348,18 +348,18 @@ Gap History,Fold 3,Decision Tree,depth=5; leaf=25; weight=balanced,0.11626016260
 Gap History,Fold 3,Decision Tree,depth=5; leaf=50; weight=None,0.060528455284552848,0.021232125455170118
 Gap History,Fold 3,Decision Tree,depth=5; leaf=50; weight=balanced,0.06737250554323726,0.10679686789996408
 Gap History,Fold 3,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=None,0.15161679429373792,0.019577367164531526
-Gap History,Fold 3,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample,0.11783463264824001,0.056778670088969883
-Gap History,Fold 3,Random Forest,depth=3; leaf=5; max_features=0.5; weight=None,0.15223353223353223,0.019447741630573338
-Gap History,Fold 3,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.10576916029610176,0.049096438495085923
+Gap History,Fold 3,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample,0.11783463264824001,0.05677867008896989
+Gap History,Fold 3,Random Forest,depth=3; leaf=5; max_features=0.5; weight=None,0.15223353223353223,0.019447741630573341
+Gap History,Fold 3,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.10576916029610176,0.04909643849508593
 Gap History,Fold 3,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.15238059938578841,0.019315105486798909
-Gap History,Fold 3,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.1149504450550741,0.057720389132127764
+Gap History,Fold 3,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.1149504450550741,0.057720389132127757
 Gap History,Fold 3,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.14803912987370041,0.019069702627828724
-Gap History,Fold 3,Random Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.10442116954734114,0.049997864802611078
+Gap History,Fold 3,Random Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.10442116954734114,0.049997864802611085
 Gap History,Fold 3,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.15053710471952961,0.01942984981992929
 Gap History,Fold 3,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.11565892570565468,0.059857380570430933
 Gap History,Fold 3,Random Forest,depth=3; leaf=20; max_features=0.5; weight=None,0.14458528619099539,0.019284857701666259
 Gap History,Fold 3,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.10805088780821845,0.052655611278430298
-Gap History,Fold 3,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.11170056358735604,0.019955198387563832
+Gap History,Fold 3,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.11170056358735604,0.019955198387563829
 Gap History,Fold 3,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.14060230372342175,0.032382918431148093
 Gap History,Fold 3,Random Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.13709217380113212,0.020113530061472738
 Gap History,Fold 3,Random Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.10478832111568991,0.028847392534976712
@@ -368,17 +368,17 @@ Gap History,Fold 3,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=bal
 Gap History,Fold 3,Random Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.13467499268049316,0.019373088135548559
 Gap History,Fold 3,Random Forest,depth=5; leaf=10; max_features=0.5; weight=balanced_subsample,0.13163851074298835,0.03272736682059034
 Gap History,Fold 3,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.15132997198879553,0.019502333085196607
-Gap History,Fold 3,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.11668379663933839,0.046120702025532333
+Gap History,Fold 3,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.11668379663933839,0.04612070202553234
 Gap History,Fold 3,Random Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.1327510646535037,0.01950588924111539
 Gap History,Fold 3,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.10424931437697919,0.042174967336717439
 Gap History,Fold 3,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.099176829268292688,0.020369523257893127
 Gap History,Fold 3,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.13241137991107033,0.025554707848412881
 Gap History,Fold 3,Random Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.092683709630113006,0.020518938270591307
-Gap History,Fold 3,Random Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.1339169186296196,0.024271039483506118
+Gap History,Fold 3,Random Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.1339169186296196,0.024271039483506122
 Gap History,Fold 3,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=None,0.14629989927005285,0.019407585586345276
 Gap History,Fold 3,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=balanced_subsample,0.13894179894179895,0.031871690123634729
 Gap History,Fold 3,Random Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.12623766577528034,0.019508414042283918
-Gap History,Fold 3,Random Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.12921949103929542,0.030326416079765117
+Gap History,Fold 3,Random Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.12921949103929542,0.030326416079765123
 Gap History,Fold 3,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=None,0.14921451832464672,0.019514089534775167
 Gap History,Fold 3,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.11398491605806008,0.044404368032220559
 Gap History,Fold 3,Random Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.13119690234072068,0.019555469345217059
@@ -422,26 +422,26 @@ Gap + Market Stress,Fold 1,Random Forest,depth=3; leaf=10; max_features=0.5; wei
 Gap + Market Stress,Fold 1,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.045655783065855007,0.0085384756117040106
 Gap + Market Stress,Fold 1,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.044888597640891217,0.037136848338069572
 Gap + Market Stress,Fold 1,Random Forest,depth=3; leaf=20; max_features=0.5; weight=None,0.040740740740740744,0.0085729440061599171
-Gap + Market Stress,Fold 1,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.045815295815295816,0.035398064377392083
+Gap + Market Stress,Fold 1,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.045815295815295816,0.03539806437739209
 Gap + Market Stress,Fold 1,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.050690147548786292,0.0087242832120196217
 Gap + Market Stress,Fold 1,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.04177489177489177,0.013647786489727236
 Gap + Market Stress,Fold 1,Random Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.054878048780487805,0.0089897323766418812
 Gap + Market Stress,Fold 1,Random Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.032565789473684208,0.014999141496337326
 Gap + Market Stress,Fold 1,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.062134502923976605,0.0084968082913059462
 Gap + Market Stress,Fold 1,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.045655783065855007,0.022162047041686603
-Gap + Market Stress,Fold 1,Random Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.055,0.0086350917776371848
+Gap + Market Stress,Fold 1,Random Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.055,0.0086350917776371831
 Gap + Market Stress,Fold 1,Random Forest,depth=5; leaf=10; max_features=0.5; weight=balanced_subsample,0.044955044955044959,0.020386374580713754
 Gap + Market Stress,Fold 1,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.045310853530031614,0.0085394389861544115
 Gap + Market Stress,Fold 1,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.042507645259938838,0.036454568283859831
 Gap + Market Stress,Fold 1,Random Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.040740740740740744,0.0085733281534908258
-Gap + Market Stress,Fold 1,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.045815295815295816,0.034937370660428117
-Gap + Market Stress,Fold 1,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.046929824561403509,0.0087495436953992992
+Gap + Market Stress,Fold 1,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.045815295815295816,0.034937370660428103
+Gap + Market Stress,Fold 1,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.046929824561403509,0.0087495436953993009
 Gap + Market Stress,Fold 1,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.047348484848484848,0.01304377825346918
 Gap + Market Stress,Fold 1,Random Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.054716981132075473,0.0089874968550250761
 Gap + Market Stress,Fold 1,Random Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.036261079774375503,0.014207477107611863
 Gap + Market Stress,Fold 1,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=None,0.062007168458781362,0.0084970111515383622
 Gap + Market Stress,Fold 1,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=balanced_subsample,0.045814479638009054,0.021931911777313455
-Gap + Market Stress,Fold 1,Random Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.055,0.0086350917776371831
+Gap + Market Stress,Fold 1,Random Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.055,0.0086350917776371848
 Gap + Market Stress,Fold 1,Random Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.044955044955044959,0.02033226342248378
 Gap + Market Stress,Fold 1,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=None,0.045310853530031614,0.0085394389861544115
 Gap + Market Stress,Fold 1,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.042507645259938838,0.036454568283859831
@@ -476,9 +476,9 @@ Gap + Market Stress,Fold 2,Decision Tree,depth=5; leaf=25; weight=balanced,0.202
 Gap + Market Stress,Fold 2,Decision Tree,depth=5; leaf=50; weight=None,0.20098036404333319,0.094335105025741939
 Gap + Market Stress,Fold 2,Decision Tree,depth=5; leaf=50; weight=balanced,0.20363016072982715,0.20857262098544649
 Gap + Market Stress,Fold 2,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=None,0.22026935729799488,0.097155296599601856
-Gap + Market Stress,Fold 2,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample,0.27004801344805707,0.096358326221896537
+Gap + Market Stress,Fold 2,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample,0.27004801344805707,0.096358326221896551
 Gap + Market Stress,Fold 2,Random Forest,depth=3; leaf=5; max_features=0.5; weight=None,0.21133795971869146,0.096984460150169816
-Gap + Market Stress,Fold 2,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.25097092469413623,0.097769460144283615
+Gap + Market Stress,Fold 2,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.25097092469413623,0.097769460144283601
 Gap + Market Stress,Fold 2,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.22596681927735307,0.097063528232005203
 Gap + Market Stress,Fold 2,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.24921272867632485,0.099540284244277605
 Gap + Market Stress,Fold 2,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.23083792786642188,0.09687040829674877
@@ -492,7 +492,7 @@ Gap + Market Stress,Fold 2,Random Forest,depth=5; leaf=5; max_features=sqrt; wei
 Gap + Market Stress,Fold 2,Random Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.19684304961470611,0.097122024166796231
 Gap + Market Stress,Fold 2,Random Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.20695435372174792,0.095568342583110213
 Gap + Market Stress,Fold 2,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.23249145507760577,0.096979970722337397
-Gap + Market Stress,Fold 2,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.25810215023025729,0.095552054624942123
+Gap + Market Stress,Fold 2,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.25810215023025729,0.095552054624942137
 Gap + Market Stress,Fold 2,Random Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.22565347709783432,0.096497561242302618
 Gap + Market Stress,Fold 2,Random Forest,depth=5; leaf=10; max_features=0.5; weight=balanced_subsample,0.22148381169981501,0.096778623962300747
 Gap + Market Stress,Fold 2,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.23996255566145894,0.096579314062889263
@@ -509,8 +509,8 @@ Gap + Market Stress,Fold 2,Random Forest,depth=None; leaf=10; max_features=0.5; 
 Gap + Market Stress,Fold 2,Random Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.21699975815887285,0.096586009107014703
 Gap + Market Stress,Fold 2,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=None,0.24062228390732887,0.096563079511711142
 Gap + Market Stress,Fold 2,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.24465011483874766,0.10293765908949945
-Gap + Market Stress,Fold 2,Random Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.23139934579258686,0.095872554793129935
-Gap + Market Stress,Fold 2,Random Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.24147413145378949,0.10390374138754255
+Gap + Market Stress,Fold 2,Random Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.23139934579258686,0.095872554793129922
+Gap + Market Stress,Fold 2,Random Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.24147413145378949,0.10390374138754258
 Gap + Market Stress,Fold 3,Logistic Regression,C=0.01,0.093461866351891923,0.058183931076953278
 Gap + Market Stress,Fold 3,Logistic Regression,C=0.1,0.095286297445336746,0.023064249260731199
 Gap + Market Stress,Fold 3,Logistic Regression,C=1.0,0.098142292490118577,0.020354334918118507
@@ -547,32 +547,32 @@ Gap + Market Stress,Fold 3,Random Forest,depth=3; leaf=10; max_features=sqrt; we
 Gap + Market Stress,Fold 3,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.13740483969506201,0.061773122899939852
 Gap + Market Stress,Fold 3,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.14481736281736282,0.019176364949343824
 Gap + Market Stress,Fold 3,Random Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.16444152996907174,0.050046277692948463
-Gap + Market Stress,Fold 3,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.17483321831147919,0.019147896830041172
+Gap + Market Stress,Fold 3,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.17483321831147919,0.019147896830041176
 Gap + Market Stress,Fold 3,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.17498716712481233,0.065802160223502631
 Gap + Market Stress,Fold 3,Random Forest,depth=3; leaf=20; max_features=0.5; weight=None,0.15501465288866861,0.019225694184122032
 Gap + Market Stress,Fold 3,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.17002882459698943,0.052654284514678025
-Gap + Market Stress,Fold 3,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.15733328872084854,0.019432643041399029
+Gap + Market Stress,Fold 3,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.15733328872084854,0.019432643041399026
 Gap + Market Stress,Fold 3,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.17662349105648076,0.033688471817943641
-Gap + Market Stress,Fold 3,Random Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.14432661290322582,0.019782282705225047
+Gap + Market Stress,Fold 3,Random Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.14432661290322582,0.019782282705225043
 Gap + Market Stress,Fold 3,Random Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.15797802853520015,0.028113718965588234
 Gap + Market Stress,Fold 3,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.16413976736272851,0.019251593538046126
 Gap + Market Stress,Fold 3,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.17439480691907877,0.037916964794357869
-Gap + Market Stress,Fold 3,Random Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.14536694219519219,0.019146247200664081
+Gap + Market Stress,Fold 3,Random Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.14536694219519219,0.019146247200664084
 Gap + Market Stress,Fold 3,Random Forest,depth=5; leaf=10; max_features=0.5; weight=balanced_subsample,0.15935621656292887,0.032122339753810278
 Gap + Market Stress,Fold 3,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.17091588262319973,0.019192514264587807
-Gap + Market Stress,Fold 3,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.18196657973534242,0.049318291478018299
+Gap + Market Stress,Fold 3,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.18196657973534242,0.049318291478018306
 Gap + Market Stress,Fold 3,Random Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.15484742958288439,0.019353126678316755
-Gap + Market Stress,Fold 3,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.17203247391158447,0.041472030009767992
+Gap + Market Stress,Fold 3,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.17203247391158447,0.041472030009768006
 Gap + Market Stress,Fold 3,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.15080340694511316,0.019493713812140691
 Gap + Market Stress,Fold 3,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.17043341173262436,0.024549201488790098
-Gap + Market Stress,Fold 3,Random Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.13944894286999548,0.0197889504139841
+Gap + Market Stress,Fold 3,Random Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.13944894286999548,0.019788950413984104
 Gap + Market Stress,Fold 3,Random Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.15296018718724541,0.022869421916968221
 Gap + Market Stress,Fold 3,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=None,0.15291666666666667,0.019352991863972949
 Gap + Market Stress,Fold 3,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=balanced_subsample,0.17279301360183713,0.032760872969547251
-Gap + Market Stress,Fold 3,Random Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.14903872540555194,0.01925333463148389
+Gap + Market Stress,Fold 3,Random Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.14903872540555194,0.019253334631483893
 Gap + Market Stress,Fold 3,Random Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.16323927280449022,0.029031485192241566
 Gap + Market Stress,Fold 3,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=None,0.16943258719416973,0.019196948283194997
-Gap + Market Stress,Fold 3,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.18052935323383085,0.047548085425909103
+Gap + Market Stress,Fold 3,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.18052935323383085,0.047548085425909097
 Gap + Market Stress,Fold 3,Random Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.1569848205615996,0.019293253905890494
 Gap + Market Stress,Fold 3,Random Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.17218337218337221,0.040888712361142165
 Gap + Liquidity,Fold 1,Logistic Regression,C=0.01,0.042960662525879913,0.096939708113642192
@@ -606,12 +606,12 @@ Gap + Liquidity,Fold 1,Decision Tree,depth=5; leaf=50; weight=balanced,0.0219723
 Gap + Liquidity,Fold 1,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=None,0.035382231404958678,0.0087589661271974782
 Gap + Liquidity,Fold 1,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample,0.03354399611084103,0.024771672726768133
 Gap + Liquidity,Fold 1,Random Forest,depth=3; leaf=5; max_features=0.5; weight=None,0.049621212121212122,0.0087046312048928397
-Gap + Liquidity,Fold 1,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.029366812227074237,0.020435798565173056
+Gap + Liquidity,Fold 1,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.029366812227074237,0.020435798565173049
 Gap + Liquidity,Fold 1,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.039880952380952378,0.0086849391473612838
 Gap + Liquidity,Fold 1,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.030465167067045204,0.028450210377403994
 Gap + Liquidity,Fold 1,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.04266321913380737,0.0085043723012228241
 Gap + Liquidity,Fold 1,Random Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.035505319148936169,0.023124454701954629
-Gap + Liquidity,Fold 1,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.035382231404958678,0.0087856086177316266
+Gap + Liquidity,Fold 1,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.035382231404958678,0.0087856086177316248
 Gap + Liquidity,Fold 1,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.030431015811132771,0.042680819291141675
 Gap + Liquidity,Fold 1,Random Forest,depth=3; leaf=20; max_features=0.5; weight=None,0.028046811945117028,0.0087252490800412644
 Gap + Liquidity,Fold 1,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.030517470145953116,0.038210069137326684
@@ -620,25 +620,25 @@ Gap + Liquidity,Fold 1,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=
 Gap + Liquidity,Fold 1,Random Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.042628205128205129,0.0088657549660096369
 Gap + Liquidity,Fold 1,Random Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.018294175232501222,0.015329624849899855
 Gap + Liquidity,Fold 1,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.033561142299243348,0.0087528078464190716
-Gap + Liquidity,Fold 1,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.029201680672268908,0.025048002996504504
+Gap + Liquidity,Fold 1,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.029201680672268908,0.025048002996504511
 Gap + Liquidity,Fold 1,Random Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.037535014005602239,0.0085750888541285143
 Gap + Liquidity,Fold 1,Random Forest,depth=5; leaf=10; max_features=0.5; weight=balanced_subsample,0.032033096926713946,0.02142582839422516
 Gap + Liquidity,Fold 1,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.03354399611084103,0.0088019465276683046
-Gap + Liquidity,Fold 1,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.030431015811132771,0.042621488669884189
+Gap + Liquidity,Fold 1,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.030431015811132771,0.042621488669884196
 Gap + Liquidity,Fold 1,Random Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.028046811945117028,0.0087289530751083668
 Gap + Liquidity,Fold 1,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.030517470145953116,0.038162512863199619
 Gap + Liquidity,Fold 1,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.031961878196187815,0.0089297487049797234
 Gap + Liquidity,Fold 1,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.018435091879075282,0.016086177179959815
-Gap + Liquidity,Fold 1,Random Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.045850767085076703,0.008866985740107771
+Gap + Liquidity,Fold 1,Random Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.045850767085076703,0.0088669857401077728
 Gap + Liquidity,Fold 1,Random Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.014900971599402093,0.014608073120139285
 Gap + Liquidity,Fold 1,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=None,0.033561142299243348,0.0087523116895582009
-Gap + Liquidity,Fold 1,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=balanced_subsample,0.029201680672268908,0.02494777742258596
+Gap + Liquidity,Fold 1,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=balanced_subsample,0.029201680672268908,0.024947777422585964
 Gap + Liquidity,Fold 1,Random Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.037535014005602239,0.0085749680324112097
-Gap + Liquidity,Fold 1,Random Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.032033096926713946,0.021413338627731423
+Gap + Liquidity,Fold 1,Random Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.032033096926713946,0.021413338627731426
 Gap + Liquidity,Fold 1,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=None,0.03354399611084103,0.0088019465276683046
-Gap + Liquidity,Fold 1,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.030431015811132771,0.042621488669884196
+Gap + Liquidity,Fold 1,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.030431015811132771,0.042621488669884189
 Gap + Liquidity,Fold 1,Random Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.028046811945117028,0.0087289530751083668
-Gap + Liquidity,Fold 1,Random Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.030517470145953116,0.038162512863199605
+Gap + Liquidity,Fold 1,Random Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.030517470145953116,0.038162512863199612
 Gap + Liquidity,Fold 2,Logistic Regression,C=0.01,0.203008008109824,0.12018261020782837
 Gap + Liquidity,Fold 2,Logistic Regression,C=0.1,0.17780104040463943,0.10082738318320834
 Gap + Liquidity,Fold 2,Logistic Regression,C=1.0,0.17011654412350524,0.11133066580056032
@@ -670,7 +670,7 @@ Gap + Liquidity,Fold 2,Decision Tree,depth=5; leaf=50; weight=balanced,0.2088133
 Gap + Liquidity,Fold 2,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=None,0.24150147756949322,0.093978943326383624
 Gap + Liquidity,Fold 2,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample,0.23147941573708158,0.10867274530888003
 Gap + Liquidity,Fold 2,Random Forest,depth=3; leaf=5; max_features=0.5; weight=None,0.27372851221015432,0.093663463368777247
-Gap + Liquidity,Fold 2,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.19647890486059921,0.10816706888534178
+Gap + Liquidity,Fold 2,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.19647890486059921,0.10816706888534179
 Gap + Liquidity,Fold 2,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.26785883916604003,0.094033930434088892
 Gap + Liquidity,Fold 2,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.23772013309442433,0.11224685785400335
 Gap + Liquidity,Fold 2,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.28294204793537042,0.094091360591038148
@@ -678,7 +678,7 @@ Gap + Liquidity,Fold 2,Random Forest,depth=3; leaf=10; max_features=0.5; weight=
 Gap + Liquidity,Fold 2,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.23512880445451684,0.095699314633318919
 Gap + Liquidity,Fold 2,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.24168226928671518,0.11932053077252074
 Gap + Liquidity,Fold 2,Random Forest,depth=3; leaf=20; max_features=0.5; weight=None,0.23175714424855531,0.095709168600231959
-Gap + Liquidity,Fold 2,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.22314348802193201,0.11896719325847994
+Gap + Liquidity,Fold 2,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.22314348802193201,0.11896719325847997
 Gap + Liquidity,Fold 2,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.25032851443777937,0.094216653637091266
 Gap + Liquidity,Fold 2,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.19637608269184859,0.098476086176723474
 Gap + Liquidity,Fold 2,Random Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.25766668193942882,0.093397820518958327
@@ -686,9 +686,9 @@ Gap + Liquidity,Fold 2,Random Forest,depth=5; leaf=5; max_features=0.5; weight=b
 Gap + Liquidity,Fold 2,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.25621306636056085,0.094289572422782131
 Gap + Liquidity,Fold 2,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.22544133903468677,0.10441005967799015
 Gap + Liquidity,Fold 2,Random Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.26122450769037686,0.094030189248876392
-Gap + Liquidity,Fold 2,Random Forest,depth=5; leaf=10; max_features=0.5; weight=balanced_subsample,0.20957587319093074,0.10679972021404747
+Gap + Liquidity,Fold 2,Random Forest,depth=5; leaf=10; max_features=0.5; weight=balanced_subsample,0.20957587319093074,0.10679972021404749
 Gap + Liquidity,Fold 2,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.23766598655895252,0.095599037194343706
-Gap + Liquidity,Fold 2,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.23608537625250794,0.11559824298932697
+Gap + Liquidity,Fold 2,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.23608537625250794,0.11559824298932699
 Gap + Liquidity,Fold 2,Random Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.23260750296765501,0.095665009752965741
 Gap + Liquidity,Fold 2,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.22194371943913391,0.11717244411742342
 Gap + Liquidity,Fold 2,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.256531990528854,0.093999529663539055
@@ -732,41 +732,41 @@ Gap + Liquidity,Fold 3,Decision Tree,depth=5; leaf=25; weight=balanced,0.1209634
 Gap + Liquidity,Fold 3,Decision Tree,depth=5; leaf=50; weight=None,0.060528455284552848,0.021244364947240711
 Gap + Liquidity,Fold 3,Decision Tree,depth=5; leaf=50; weight=balanced,0.06737250554323726,0.1037101045695667
 Gap + Liquidity,Fold 3,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=None,0.1063851392124637,0.022097182203028708
-Gap + Liquidity,Fold 3,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample,0.1192858877917311,0.081696773415831814
+Gap + Liquidity,Fold 3,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample,0.1192858877917311,0.081696773415831828
 Gap + Liquidity,Fold 3,Random Forest,depth=3; leaf=5; max_features=0.5; weight=None,0.14238718225083102,0.021813296449295017
-Gap + Liquidity,Fold 3,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.10240579891731359,0.070436690271820687
+Gap + Liquidity,Fold 3,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.10240579891731359,0.070436690271820701
 Gap + Liquidity,Fold 3,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.1566308713113323,0.021835286594088062
 Gap + Liquidity,Fold 3,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.16716328331862312,0.089604869637789394
-Gap + Liquidity,Fold 3,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.14677042522694697,0.021276290214578469
+Gap + Liquidity,Fold 3,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.14677042522694697,0.021276290214578466
 Gap + Liquidity,Fold 3,Random Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.11978947368421053,0.07211339438238705
 Gap + Liquidity,Fold 3,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.16173801003775923,0.022004152173925148
 Gap + Liquidity,Fold 3,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.1654127817668703,0.095934920148073269
 Gap + Liquidity,Fold 3,Random Forest,depth=3; leaf=20; max_features=0.5; weight=None,0.15664324515824279,0.021712213651562916
-Gap + Liquidity,Fold 3,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.094993104645003379,0.079689578518760171
+Gap + Liquidity,Fold 3,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.094993104645003379,0.079689578518760185
 Gap + Liquidity,Fold 3,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.13707167919799498,0.022695524510047044
-Gap + Liquidity,Fold 3,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.15402509828425631,0.044166982292561933
+Gap + Liquidity,Fold 3,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.15402509828425631,0.044166982292561947
 Gap + Liquidity,Fold 3,Random Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.13767688410360235,0.022059300890497496
-Gap + Liquidity,Fold 3,Random Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.14482285834349048,0.03898083631425267
+Gap + Liquidity,Fold 3,Random Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.14482285834349048,0.038980836314252663
 Gap + Liquidity,Fold 3,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.15694355521819961,0.022211979229887401
 Gap + Liquidity,Fold 3,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.1543365231259968,0.057091880209218279
-Gap + Liquidity,Fold 3,Random Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.15681208096081756,0.021495277599173215
+Gap + Liquidity,Fold 3,Random Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.15681208096081756,0.021495277599173218
 Gap + Liquidity,Fold 3,Random Forest,depth=5; leaf=10; max_features=0.5; weight=balanced_subsample,0.14230574701244608,0.047057636369242768
 Gap + Liquidity,Fold 3,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.17247128308687815,0.021992390175413573
-Gap + Liquidity,Fold 3,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.16457875457875459,0.077521574579049304
+Gap + Liquidity,Fold 3,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.16457875457875459,0.07752157457904929
 Gap + Liquidity,Fold 3,Random Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.16465598096171347,0.021670722368061252
-Gap + Liquidity,Fold 3,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.14514705882352943,0.062223562921472117
-Gap + Liquidity,Fold 3,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.13807170709474859,0.023580629528676261
+Gap + Liquidity,Fold 3,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.14514705882352943,0.062223562921472124
+Gap + Liquidity,Fold 3,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.13807170709474859,0.023580629528676265
 Gap + Liquidity,Fold 3,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.14697648562131971,0.031730627082111142
 Gap + Liquidity,Fold 3,Random Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.13677949940952935,0.022781897929968958
-Gap + Liquidity,Fold 3,Random Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.14310954952865759,0.029266339958015027
+Gap + Liquidity,Fold 3,Random Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.14310954952865759,0.029266339958015024
 Gap + Liquidity,Fold 3,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=None,0.1621419149112967,0.022011605260106381
 Gap + Liquidity,Fold 3,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=balanced_subsample,0.1594949494949495,0.049083850544666609
 Gap + Liquidity,Fold 3,Random Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.16071177120984498,0.021752516194434697
 Gap + Liquidity,Fold 3,Random Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.14669599723947549,0.041332601770075042
 Gap + Liquidity,Fold 3,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=None,0.16605145604582966,0.021988124445768531
 Gap + Liquidity,Fold 3,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.16515399494122898,0.075011226300772324
-Gap + Liquidity,Fold 3,Random Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.17076903755335279,0.022094701832421404
-Gap + Liquidity,Fold 3,Random Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.14620230218435604,0.061722771499464313
+Gap + Liquidity,Fold 3,Random Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.17076903755335279,0.022094701832421407
+Gap + Liquidity,Fold 3,Random Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.14620230218435604,0.06172277149946432
 Full 25 Predictors,Fold 1,Logistic Regression,C=0.01,0.041150990099009903,0.091682718200897989
 Full 25 Predictors,Fold 1,Logistic Regression,C=0.1,0.02601330913490623,0.014783508610721197
 Full 25 Predictors,Fold 1,Logistic Regression,C=1.0,0.020913770913770911,0.0087506100412112417
@@ -800,7 +800,7 @@ Full 25 Predictors,Fold 1,Random Forest,depth=3; leaf=5; max_features=sqrt; weig
 Full 25 Predictors,Fold 1,Random Forest,depth=3; leaf=5; max_features=0.5; weight=None,0.061472715318869164,0.0087847746100265418
 Full 25 Predictors,Fold 1,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.046936114732724903,0.019749691293762771
 Full 25 Predictors,Fold 1,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.076636904761904753,0.008549340534348587
-Full 25 Predictors,Fold 1,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.049796747967479675,0.02740751378591931
+Full 25 Predictors,Fold 1,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.049796747967479675,0.027407513785919307
 Full 25 Predictors,Fold 1,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.07683397683397683,0.00863344826769262
 Full 25 Predictors,Fold 1,Random Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.049214226633581479,0.022751571856258489
 Full 25 Predictors,Fold 1,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.079428571428571432,0.0086381546102022207
@@ -810,7 +810,7 @@ Full 25 Predictors,Fold 1,Random Forest,depth=3; leaf=20; max_features=0.5; weig
 Full 25 Predictors,Fold 1,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.06157965194109772,0.0088449026664385866
 Full 25 Predictors,Fold 1,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.037422839506172839,0.015609852894082406
 Full 25 Predictors,Fold 1,Random Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.078139980824544583,0.0089330955842219454
-Full 25 Predictors,Fold 1,Random Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.048659673659673656,0.014732057133725763
+Full 25 Predictors,Fold 1,Random Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.048659673659673656,0.014732057133725761
 Full 25 Predictors,Fold 1,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.076863354037267073,0.0086021442894758972
 Full 25 Predictors,Fold 1,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.046274038461538464,0.023052048707854763
 Full 25 Predictors,Fold 1,Random Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.067602040816326536,0.0086882953443033258
@@ -818,11 +818,11 @@ Full 25 Predictors,Fold 1,Random Forest,depth=5; leaf=10; max_features=0.5; weig
 Full 25 Predictors,Fold 1,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.079428571428571432,0.0086255173186359155
 Full 25 Predictors,Fold 1,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.052083333333333329,0.042460242958551983
 Full 25 Predictors,Fold 1,Random Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.073252688172043015,0.0085702475486062087
-Full 25 Predictors,Fold 1,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.056565656565656569,0.036810286662727273
+Full 25 Predictors,Fold 1,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.056565656565656569,0.03681028666272728
 Full 25 Predictors,Fold 1,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.061507936507936505,0.0088457548752960986
-Full 25 Predictors,Fold 1,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.034730913642052566,0.014434585674229334
+Full 25 Predictors,Fold 1,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.034730913642052566,0.014434585674229332
 Full 25 Predictors,Fold 1,Random Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.07800751879699247,0.0089479292231234384
-Full 25 Predictors,Fold 1,Random Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.039544513457556933,0.013922076608851681
+Full 25 Predictors,Fold 1,Random Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.039544513457556933,0.013922076608851683
 Full 25 Predictors,Fold 1,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=None,0.076719576719576715,0.008603335767876235
 Full 25 Predictors,Fold 1,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=balanced_subsample,0.04603729603729604,0.022862432664601938
 Full 25 Predictors,Fold 1,Random Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.067602040816326536,0.0086882953443033258
@@ -830,7 +830,7 @@ Full 25 Predictors,Fold 1,Random Forest,depth=None; leaf=10; max_features=0.5; w
 Full 25 Predictors,Fold 1,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=None,0.079428571428571432,0.0086255173186359155
 Full 25 Predictors,Fold 1,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.052083333333333329,0.042460242958551983
 Full 25 Predictors,Fold 1,Random Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.073252688172043015,0.0085702475486062087
-Full 25 Predictors,Fold 1,Random Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.056565656565656569,0.03681028666272728
+Full 25 Predictors,Fold 1,Random Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.056565656565656569,0.036810286662727273
 Full 25 Predictors,Fold 2,Logistic Regression,C=0.01,0.21153656361785461,0.11857723416911296
 Full 25 Predictors,Fold 2,Logistic Regression,C=0.1,0.19432329833021034,0.099157864213409164
 Full 25 Predictors,Fold 2,Logistic Regression,C=1.0,0.19770318900154737,0.10434743366659752
@@ -866,9 +866,9 @@ Full 25 Predictors,Fold 2,Random Forest,depth=3; leaf=5; max_features=0.5; weigh
 Full 25 Predictors,Fold 2,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.25793027467536217,0.096075598770565512
 Full 25 Predictors,Fold 2,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.27825479705687683,0.095373918754040846
 Full 25 Predictors,Fold 2,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.25203128383924839,0.095982989822947382
-Full 25 Predictors,Fold 2,Random Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.26721085293942098,0.093907006205502644
+Full 25 Predictors,Fold 2,Random Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.26721085293942098,0.093907006205502658
 Full 25 Predictors,Fold 2,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.2531269411149254,0.096399249338584958
-Full 25 Predictors,Fold 2,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.26009491105735649,0.10060026674828898
+Full 25 Predictors,Fold 2,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.26009491105735649,0.10060026674828897
 Full 25 Predictors,Fold 2,Random Forest,depth=3; leaf=20; max_features=0.5; weight=None,0.25591176902218549,0.096437816348488012
 Full 25 Predictors,Fold 2,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.25466564996404184,0.099756677012451403
 Full 25 Predictors,Fold 2,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.25961540697955432,0.094869635479047421
@@ -880,17 +880,17 @@ Full 25 Predictors,Fold 2,Random Forest,depth=5; leaf=10; max_features=sqrt; wei
 Full 25 Predictors,Fold 2,Random Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.24017240631657222,0.09596665622004602
 Full 25 Predictors,Fold 2,Random Forest,depth=5; leaf=10; max_features=0.5; weight=balanced_subsample,0.2500319865718631,0.092784183050447139
 Full 25 Predictors,Fold 2,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.25460065619210026,0.096412485753193208
-Full 25 Predictors,Fold 2,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.25523878886952339,0.098781355975267951
+Full 25 Predictors,Fold 2,Random Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.25523878886952339,0.098781355975267965
 Full 25 Predictors,Fold 2,Random Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.25557908600184481,0.096416240640894033
 Full 25 Predictors,Fold 2,Random Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.2569003495845909,0.099097272678174073
 Full 25 Predictors,Fold 2,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.26045742557639096,0.095299848969248119
-Full 25 Predictors,Fold 2,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.26253221934557724,0.091246803847650645
-Full 25 Predictors,Fold 2,Random Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.23169389004982285,0.096191331011654238
+Full 25 Predictors,Fold 2,Random Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.26253221934557724,0.091246803847650632
+Full 25 Predictors,Fold 2,Random Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.23169389004982285,0.096191331011654252
 Full 25 Predictors,Fold 2,Random Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.24415747309814775,0.092341535186427057
 Full 25 Predictors,Fold 2,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=None,0.25335959520153417,0.095756195717398268
 Full 25 Predictors,Fold 2,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=balanced_subsample,0.24407332662277806,0.093595286122668847
 Full 25 Predictors,Fold 2,Random Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.24155474623369236,0.095956088407359572
-Full 25 Predictors,Fold 2,Random Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.24287837862508807,0.092716244067667805
+Full 25 Predictors,Fold 2,Random Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.24287837862508807,0.092716244067667791
 Full 25 Predictors,Fold 2,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=None,0.25460065619210026,0.096408152925932397
 Full 25 Predictors,Fold 2,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.25666941323292525,0.098722274697456217
 Full 25 Predictors,Fold 2,Random Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.25557908600184481,0.096416240640894033
@@ -925,21 +925,21 @@ Full 25 Predictors,Fold 3,Decision Tree,depth=5; leaf=50; weight=None,0.06586810
 Full 25 Predictors,Fold 3,Decision Tree,depth=5; leaf=50; weight=balanced,0.077018506937206133,0.09330175050161392
 Full 25 Predictors,Fold 3,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=None,0.11791421139247227,0.02147318496158987
 Full 25 Predictors,Fold 3,Random Forest,depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample,0.20136192407997683,0.08071746855988858
-Full 25 Predictors,Fold 3,Random Forest,depth=3; leaf=5; max_features=0.5; weight=None,0.13583629971434849,0.021432514035228303
+Full 25 Predictors,Fold 3,Random Forest,depth=3; leaf=5; max_features=0.5; weight=None,0.13583629971434849,0.021432514035228299
 Full 25 Predictors,Fold 3,Random Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.1465597147950089,0.06688397432332889
 Full 25 Predictors,Fold 3,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.13774101921470344,0.020616376568495947
 Full 25 Predictors,Fold 3,Random Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.16152315998863315,0.086410360318414925
-Full 25 Predictors,Fold 3,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.168298017771702,0.020337608914304899
+Full 25 Predictors,Fold 3,Random Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.168298017771702,0.020337608914304903
 Full 25 Predictors,Fold 3,Random Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.18266266931585434,0.069547614286734144
 Full 25 Predictors,Fold 3,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.14640759584058555,0.020899153433368369
-Full 25 Predictors,Fold 3,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.16190463308625946,0.093623163297239714
-Full 25 Predictors,Fold 3,Random Forest,depth=3; leaf=20; max_features=0.5; weight=None,0.17219687035580031,0.020832024256042476
+Full 25 Predictors,Fold 3,Random Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.16190463308625946,0.0936231632972397
+Full 25 Predictors,Fold 3,Random Forest,depth=3; leaf=20; max_features=0.5; weight=None,0.17219687035580031,0.020832024256042473
 Full 25 Predictors,Fold 3,Random Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.18381679334678863,0.078209879965624368
 Full 25 Predictors,Fold 3,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.16220925988244869,0.021231470917692848
 Full 25 Predictors,Fold 3,Random Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.19961511843368385,0.042816440522109082
 Full 25 Predictors,Fold 3,Random Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.13296402482843162,0.021577533475495868
-Full 25 Predictors,Fold 3,Random Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.27613814756671901,0.037311104076727768
-Full 25 Predictors,Fold 3,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.15993115411720063,0.020870109094301009
+Full 25 Predictors,Fold 3,Random Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.27613814756671901,0.037311104076727761
+Full 25 Predictors,Fold 3,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.15993115411720063,0.020870109094301013
 Full 25 Predictors,Fold 3,Random Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.18097098509568746,0.053242413332119445
 Full 25 Predictors,Fold 3,Random Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.16179444811632518,0.020671626482612348
 Full 25 Predictors,Fold 3,Random Forest,depth=5; leaf=10; max_features=0.5; weight=balanced_subsample,0.17542007356248843,0.044661411163911695
@@ -954,7 +954,7 @@ Full 25 Predictors,Fold 3,Random Forest,depth=None; leaf=5; max_features=0.5; we
 Full 25 Predictors,Fold 3,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=None,0.15486906846155718,0.021315582354352616
 Full 25 Predictors,Fold 3,Random Forest,depth=None; leaf=10; max_features=sqrt; weight=balanced_subsample,0.17444611801711885,0.046509654836245667
 Full 25 Predictors,Fold 3,Random Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.162001554001554,0.020846492102051407
-Full 25 Predictors,Fold 3,Random Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.16990665068468272,0.03936710965750962
+Full 25 Predictors,Fold 3,Random Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.16990665068468272,0.039367109657509614
 Full 25 Predictors,Fold 3,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=None,0.150158081082304,0.021195850470630665
 Full 25 Predictors,Fold 3,Random Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.20030439735702893,0.074081460883217404
 Full 25 Predictors,Fold 3,Random Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.16639017916390181,0.021051269583265815

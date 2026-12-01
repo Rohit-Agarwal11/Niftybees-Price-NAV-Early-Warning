@@ -68,7 +68,13 @@ The largest changes repeatedly occur in 20-day dislocation variability, turnover
 
 H4 is **supported**. Event prevalence, predictor distributions and model-score distributions change materially across test years. These changes coincide with unstable rankings, probability miscalibration and large deviations from the intended alert volume.
 
-The operational implication is that the system should rank a fixed review capacity, such as the highest-scored 10% of dates, rather than use a permanent probability or score cutoff. Probability models require periodic calibration checks, and PSI, event prevalence, Brier score and alert rate should be monitored after deployment.
+The completed-fold highest-scored 10% remains a common-capacity ranking
+diagnostic, not a deployable daily rule. `scripts/20_online_alert_policy.py`
+therefore reports validation-locked and adaptive rolling-252 cutoffs using no
+future test scores or labels. Their realized workloads must be reported rather
+than assumed to equal 10%. Probability models also require periodic calibration
+checks, and PSI, event prevalence, Brier score and alert rate should be
+monitored after deployment.
 
 ## Recommended report wording
 

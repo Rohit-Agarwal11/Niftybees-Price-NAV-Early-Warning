@@ -1,4 +1,4 @@
-# Additional robustness and operational-value results
+# Additional robustness and monitoring evidence
 
 These analyses were added after the primary design and therefore supplement,
 rather than replace, the frozen walk-forward results. The event definition,
@@ -6,9 +6,10 @@ fold boundaries, purging rule and random seed remain unchanged.
 
 ## Size of next-session dislocations
 
-The primary gap-ratio score flags the highest-ranked 10% of dates separately
-within each untouched test fold. The table measures the next-session absolute
-price–NAV dislocation in basis points.
+The retrospective primary gap-ratio diagnostic flags the highest-ranked 10% of
+dates separately within each completed untouched test fold. This holds review
+capacity constant for comparison but is not the deployed daily alert rule. The
+table measures the next-session absolute price–NAV dislocation in basis points.
 
 | Group | Dates | Events | Mean | Median | 90th percentile | 95th percentile |
 |---|---:|---:|---:|---:|---:|---:|
@@ -19,7 +20,10 @@ The mean difference is **6.00 bps**. A 5,000-resample stratified
 nonparametric bootstrap gives a 95% interval of **2.84 to 9.45 bps**. The
 median difference is **5.87 bps**, with a 95% interval of **1.83 to 8.06 bps**.
 This shows that the screen identifies larger dislocations, not merely a higher
-share of binary events.
+share of binary events. The 6.00-bps estimate is a difference in the absolute
+price–NAV gap. It is not a return, alpha estimate or executable profit. The
+analysis does not model direction, spreads, execution prices, market impact,
+taxes or creation/redemption costs.
 
 ## One-trading-day delayed-NAV stress test
 
@@ -63,12 +67,16 @@ without changing the central conclusion.
 - `scripts/16_nav_timing_stress_test.py`
 - `scripts/17_operational_timeline_figure.py`
 - `scripts/18_gradient_boosting_comparison.py`
+- `scripts/20_online_alert_policy.py`
+- `scripts/21_tuning_sensitivity.py`
 - `outputs/ETF_Dislocation_Size_by_Alert.csv`
 - `outputs/ETF_Dislocation_Size_Bootstrap.csv`
 - `outputs/ETF_NAV_Timing_Stress_Metrics.csv`
 - `outputs/ETF_NAV_Timing_Stress_Summary.csv`
 - `outputs/ETF_Gradient_Boosting_Metrics.csv`
 - `outputs/ETF_Gradient_Boosting_Tuning.csv`
+- `outputs/ETF_Online_Alert_Fold_Summary.csv`
+- `outputs/ETF_Tuning_Sensitivity.csv`
 - `figures/ETF_Dislocation_Size_by_Alert.png`
 - `figures/ETF_NAV_Timing_Stress_PR_AUC.png`
 - `figures/ETF_Operational_Timeline.png`

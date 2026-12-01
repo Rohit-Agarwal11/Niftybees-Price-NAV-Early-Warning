@@ -342,7 +342,7 @@
       "Minimum_PR_AUC": 0.07684269522060722,
       "Maximum_PR_AUC": 0.27402105198575005,
       "Mean_ROC_AUC": 0.710494783318394,
-      "Mean_Brier": 0.09587330351254048,
+      "Mean_Brier": 0.09587330351254049,
       "Mean_Precision_at_10Pct": 0.18060606060606063,
       "Mean_Recall_at_10Pct": 0.2622926093514329,
       "Mean_Lift_at_10Pct": 2.5621796242972716,
@@ -522,7 +522,7 @@
       "Minimum_PR_AUC": 0.08316161057168252,
       "Maximum_PR_AUC": 0.2177596822158958,
       "Mean_ROC_AUC": 0.6889953585198073,
-      "Mean_Brier": 0.08722327469679257,
+      "Mean_Brier": 0.08722327469679254,
       "Mean_Precision_at_10Pct": 0.15393939393939393,
       "Mean_Recall_at_10Pct": 0.1828054298642534,
       "Mean_Lift_at_10Pct": 1.7820770601947074,
@@ -581,7 +581,7 @@
       "Minimum_PR_AUC": 0.07684269522060722,
       "Maximum_PR_AUC": 0.27402105198575005,
       "Mean_ROC_AUC": 0.710494783318394,
-      "Mean_Brier": 0.09587330351254048,
+      "Mean_Brier": 0.09587330351254049,
       "Mean_Precision_at_10Pct": 0.18060606060606063,
       "Mean_Recall_at_10Pct": 0.2622926093514329,
       "Mean_Lift_at_10Pct": 2.5621796242972716,
@@ -590,7 +590,7 @@
       "Gap_History_Brier": 0.08420226748247106,
       "Gap_History_Precision_at_10Pct": 0.15575757575757576,
       "PR_AUC_Delta_vs_Gap_History": 0.006769255776144428,
-      "Brier_Improvement_vs_Gap_History": -0.011671036030069415,
+      "Brier_Improvement_vs_Gap_History": -0.011671036030069429,
       "Precision_Delta_vs_Gap_History": 0.02484848484848487
     },
     {
@@ -833,7 +833,7 @@
       "Minimum_PR_AUC": 0.08316161057168252,
       "Maximum_PR_AUC": 0.2177596822158958,
       "Mean_ROC_AUC": 0.6889953585198073,
-      "Mean_Brier": 0.08722327469679257,
+      "Mean_Brier": 0.08722327469679254,
       "Mean_Precision_at_10Pct": 0.15393939393939393,
       "Mean_Recall_at_10Pct": 0.1828054298642534,
       "Mean_Lift_at_10Pct": 1.7820770601947074,
@@ -842,7 +842,7 @@
       "Gap_History_Brier": 0.08420226748247106,
       "Gap_History_Precision_at_10Pct": 0.15575757575757576,
       "PR_AUC_Delta_vs_Gap_History": -0.008948463042093402,
-      "Brier_Improvement_vs_Gap_History": -0.003021007214321511,
+      "Brier_Improvement_vs_Gap_History": -0.0030210072143214833,
       "Precision_Delta_vs_Gap_History": -0.0018181818181818299
     }
   ]

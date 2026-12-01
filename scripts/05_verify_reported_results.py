@@ -68,4 +68,34 @@ assert round(nav_stress.loc["Random Forest", "Mean_PR_AUC"], 3) == 0.161
 boost = json.loads((OUT / "gradient_boosting_results.json").read_text(encoding="utf-8"))
 assert round(boost["summary"]["Mean_PR_AUC"], 3) == 0.145
 
-print("PASS: all data counts, split counts, reported metrics and added robustness results match the final paper.")
+# Deployable ex-ante alert policies added after the second review.
+online = pd.read_csv(OUT / "ETF_Online_Alert_Model_Summary.csv")
+adaptive_gap = online[(online["Model"] == "Current Gap Ratio") &
+                      (online["Policy"] == "Adaptive rolling-252")].iloc[0]
+locked_gap = online[(online["Model"] == "Current Gap Ratio") &
+                    (online["Policy"] == "Validation-locked")].iloc[0]
+assert int(adaptive_gap["Alerts"]) == 108
+assert int(adaptive_gap["True_Positives"]) == 29
+assert abs(adaptive_gap["Precision"] - 29 / 108) < 1e-12
+assert abs(adaptive_gap["Recall"] - 29 / 65) < 1e-12
+assert int(locked_gap["Alerts"]) == 156
+assert int(locked_gap["True_Positives"]) == 35
+
+online_folds = pd.read_csv(OUT / "ETF_Online_Alert_Fold_Summary.csv")
+gap_adaptive_folds = online_folds[(online_folds["Model"] == "Current Gap Ratio") &
+                                  (online_folds["Policy"] == "Adaptive rolling-252")]
+assert dict(zip(gap_adaptive_folds["Test_Year"], gap_adaptive_folds["Alerts"])) == {
+    2024: 50, 2025: 9, 2026: 49
+}
+
+# Sparse-validation tuning sensitivity.
+tuning_sensitivity = pd.read_csv(OUT / "ETF_Tuning_Sensitivity.csv")
+assert dict(tuning_sensitivity.groupby("Fold")["Validation_Events"].first()) == {
+    "Fold 1": 2, "Fold 2": 26, "Fold 3": 5
+}
+f1_rf = tuning_sensitivity[(tuning_sensitivity["Fold"] == "Fold 1") &
+                           (tuning_sensitivity["Model"] == "Random Forest")].iloc[0]
+assert int(f1_rf["Configurations_Tied_for_Best"]) == 3
+assert int(f1_rf["Configurations_Within_0_01_of_Best"]) == 12
+
+print("PASS: all data counts, split counts, reported metrics, ex-ante alert policies and robustness results match the final paper.")
