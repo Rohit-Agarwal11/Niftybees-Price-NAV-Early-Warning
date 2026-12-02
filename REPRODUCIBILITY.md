@@ -1,3 +1,5 @@
+> **Phase 2 staging:** See [corrected evidence and commands](docs/PHASE2_STAGING.md). Run `python run_all.py --supplement-only` first on this branch to generate missing row-level files, then `python run_all.py --verify-only`. The full runner does not overwrite the paper.
+
 # Reproducibility
 
 ## Fast verification
@@ -19,7 +21,7 @@ boosting, validation-locked and rolling-252 online alert policies, sparse-event
 tuning sensitivity, and regenerates report figures.
 It then normalizes the independently downloaded SBI ETF market and AMFI NAV
 records, applies the frozen design, evaluates its past-only alert policy, builds
-the contemporaneous one-review-per-day queue, and regenerates `paper/main.pdf`.
+the contemporaneous one-review-per-day queue and supplementary evidence. The PDF is built separately.
 
 ## Notebook route
 
@@ -35,7 +37,7 @@ Open `notebooks/ETF_Project_Complete_Steps_1_to_8.ipynb` from the repository roo
 - Frozen 2026 test events: 34
 - 2026 PR-AUC: current gap ratio 0.290; logistic regression 0.267; decision tree 0.206; random forest 0.202; historical prevalence 0.159
 - Alerted versus non-alerted mean next-session gap: 18.49 versus 12.49 bps
-- Delayed-NAV mean PR-AUC: gap ratio 0.160; random forest 0.161
+- Corrected delay mean PR-AUC: NIFTYBEES 0.1600 / 0.1463 / 0.1102 / 0.1535; SBI 0.1159 / 0.1306 / 0.0978 / 0.1225 (gap ratio / logistic / tree / forest).
 - Gradient-boosting mean PR-AUC: 0.145
 - Adaptive rolling-252 gap-ratio policy: 108 alerts, 29 events found, 26.9% precision and 44.6% recall
 - Validation-locked gap-ratio policy: 156 alerts and 35 events found

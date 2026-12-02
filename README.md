@@ -1,3 +1,5 @@
+> **Phase 2 staging (not final submission).** See [corrected evidence and reproduction commands](docs/PHASE2_STAGING.md). The original PDF and notebook are pre-supplement snapshots. Script 31 supersedes the legacy delay scenario. Run the supplement before fast verification on this branch.
+
 # An Explainable Early-Warning System for ETF Price–NAV Dislocations
 
 ## A Leakage-Controlled Two-ETF Study
@@ -93,10 +95,7 @@ Abnormal-event prevalence changes from **10.7% in 2024 to 2.0% in 2025 and 15.9%
 At the primary 10% gap-ratio budget, alerted dates have a mean next-session
 absolute dislocation of **18.49 bps**, compared with **12.49 bps** on
 non-alerted dates. The difference is **6.00 bps** with a stratified-bootstrap
-95% interval of **2.84–9.45 bps**. Under a deliberately adverse one-trading-day
-NAV delay, performance falls and the gap ratio (**0.160 mean PR-AUC**) is
-effectively tied with random forest (**0.161**), showing that timely official
-NAV availability is material. A validation-tuned histogram gradient-boosting
+95% interval of **2.84–9.45 bps**. The corrected two-fund delay experiment is reported in docs/PHASE2_STAGING.md; the prior classifier comparison is superseded. A validation-tuned histogram gradient-boosting
 model reaches only **0.145 mean PR-AUC**, below the original gap ratio's
 **0.233**. Complete results are in `docs/ROBUSTNESS_AND_OPERATIONAL_RESULTS.md`.
 
@@ -187,7 +186,7 @@ The final command executes these steps:
 9. Quantify tuning sensitivity under sparse validation events.
 10. Rebuild the SBI ETF panel and repeat the frozen walk-forward evaluation.
 11. Run both past-only alert policies and the one-review-per-day two-ETF queue.
-12. Verify the reported counts and metrics and rebuild the final paper.
+12. Verify original and supplemental evidence; the final paper is rebuilt separately.
 
 The same workflow is available as
 `notebooks/ETF_Project_Complete_Steps_1_to_8.ipynb`. The historical filename is
