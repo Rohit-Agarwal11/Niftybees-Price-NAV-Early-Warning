@@ -22,13 +22,27 @@ Fund house: Nippon India Mutual Fund. Scheme: Nippon India ETF Nifty 50 BeES. Sc
 
 ## 3. NIFTY 50
 
+## 3. SBI Nifty 50 ETF external-validation data
+
+Market publisher: National Stock Exchange of India. Download yearly EQ-series
+files from the same security-wise page used above. The historical NSE symbol is
+**SETFNIF50** through 29-Oct-2026 and the current symbol is **SBINIFTY50** from
+30-Oct-2026; script 22 retains both source symbols and assigns one canonical ETF
+identity. Required period: 01-Jan-2021 through 16-Nov-2026.
+
+NAV publisher: Association of Mutual Funds in India. Scheme: **SBI ETF Nifty
+50**; scheme code **135106**; ISIN **INF200KA1FS1**. The two untouched AMFI
+Excel downloads in `sbinifty50_nav/` cover 2021–2024 and 2025–16-Nov-2026.
+
+## 4. NIFTY 50
+
 Publisher: NSE Indices.
 
 Page: https://www.niftyindices.com/reports
 
 Download historical price-return index data for **NIFTY 50** for each calendar year from 2021 through 2026. Required fields: date, open, high, low and close.
 
-## 4. India VIX
+## 5. India VIX
 
 Publisher: National Stock Exchange of India.
 

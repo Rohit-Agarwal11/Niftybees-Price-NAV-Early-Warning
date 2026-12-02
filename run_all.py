@@ -21,12 +21,18 @@ steps = [
     "18_gradient_boosting_comparison.py",
     "20_online_alert_policy.py",
     "21_tuning_sensitivity.py",
+    "22_prepare_second_etf_data.py",
+    "23_second_etf_external_validation.py",
+    "24_second_etf_online_policy.py",
+    "25_multi_etf_capacity_policy.py",
+    "27_verify_two_etf_results.py",
     "04_make_report_figures.py",
     "05_verify_reported_results.py",
     "06_build_second_review_report.py",
     "13_build_final_integrated_report.py",
     "14_build_overleaf_style_report.py",
     "19_append_robustness_paper_page.py",
+    "26_build_final_two_etf_paper.py",
 ]
 for step in steps:
     print(f"\n=== Running {step} ===", flush=True)

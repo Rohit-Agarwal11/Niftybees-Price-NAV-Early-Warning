@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-02 — Two-ETF external validation and capacity policy
+
+- Added SBI ETF Nifty 50 as an independently sourced external-validation fund,
+  reconciling the NSE rename from `SETFNIF50` to `SBINIFTY50` against AMFI
+  scheme code 135106 and ISIN INF200KA1FS1.
+- Applied the frozen NIFTYBEES features, rolling label, purge boundaries,
+  chronological folds and model grids without redesigning them for SBI ETF.
+- Added past-only adaptive alerts for the second ETF and a contemporaneous
+  two-ETF queue limited to one review per market date.
+- Rebuilt the final paper as a clean two-column PDF and added direct mappings
+  from its tables to repository outputs.
+
 ## 2026-11-30 — Ex-ante alert policy and sparse-tuning audit
 
 - Separated the retrospective fixed-capacity ranking diagnostic from the

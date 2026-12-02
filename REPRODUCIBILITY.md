@@ -17,6 +17,9 @@ alert-budget evaluation, feature ablation, temporal-shift diagnostics,
 dislocation-size analysis, delayed-NAV timing stress and supplementary gradient
 boosting, validation-locked and rolling-252 online alert policies, sparse-event
 tuning sensitivity, and regenerates report figures.
+It then normalizes the independently downloaded SBI ETF market and AMFI NAV
+records, applies the frozen design, evaluates its past-only alert policy, builds
+the contemporaneous one-review-per-day queue, and regenerates `paper/main.pdf`.
 
 ## Notebook route
 
@@ -37,6 +40,10 @@ Open `notebooks/ETF_Project_Complete_Steps_1_to_8.ipynb` from the repository roo
 - Adaptive rolling-252 gap-ratio policy: 108 alerts, 29 events found, 26.9% precision and 44.6% recall
 - Validation-locked gap-ratio policy: 156 alerts and 35 events found
 - Two-event validation fold: 12 random-forest configurations within 0.01 PR-AUC of the best
+- SBI ETF raw market rows: 1,456; official NAV rows: 1,461
+- SBI ETF complete/model rows: 1,446/1,185; primary events: 75
+- SBI ETF mean PR-AUC: gap ratio 0.189; logistic 0.129; tree 0.106; forest 0.128
+- Two-ETF queue: 142 review dates, 31 captured events, 21.8% precision and 24.4% event recall
 
 All dates are chronological. Features use information available at date *t* or earlier; the outcome is defined for the next market date. Fixed seeds and tuning grids are stored in `config/project_config.json` and the numbered scripts.
 
@@ -50,3 +57,17 @@ Historical NAV publication timestamps are unavailable in the supplied source
 data. `docs/NAV_AVAILABILITY_AND_FALLBACK.md` defines the operational cutoff,
 fallback behavior and prospective retrieval log without inventing historical
 timestamps.
+
+## Final paper evidence map
+
+| Paper item | Output |
+|---|---|
+| Table 1 | `outputs/modeling_dataset_summary.json`; `outputs/SBINIFTY50_Data_Preparation_Audit.json` |
+| Table 2 | `outputs/ETF_Walk_Forward_Metrics.csv`; `outputs/SBINIFTY50_Walk_Forward_Metrics.csv` |
+| Table 3 | the same two walk-forward metric files |
+| Table 4 | `outputs/ETF_Online_Alert_Model_Summary.csv`; `outputs/SBINIFTY50_Online_Alert_Model_Summary.csv` |
+| Two-ETF queue paragraph | `outputs/multi_etf_capacity_policy_results.json`; `outputs/Multi_ETF_Capacity_Policy_Yearly.csv` |
+
+Exact numerical reproduction requires the versions pinned in
+`requirements.txt`. A full clean run retunes all original robustness grids and
+both ETF walk-forward analyses; expect tens of minutes on a typical laptop.

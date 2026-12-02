@@ -1,0 +1,237 @@
+{
+  "market_rows": 1456,
+  "market_first": "2021-01-01",
+  "market_last": "2026-11-16",
+  "source_symbol_counts": {
+    "SETFNIF50": 1444,
+    "SBINIFTY50": 12
+  },
+  "nav_rows": 1461,
+  "nav_first": "2021-01-01",
+  "nav_last": "2026-11-16",
+  "master_rows": 1456,
+  "complete_cases": 1446,
+  "model_rows": 1185,
+  "events": 75,
+  "event_rate": 0.06329113924050633,
+  "scheme_code": 135106,
+  "isin": "INF200KA1FS1"
+}
+{
+  "fold_audit": [
+    {
+      "Fold": "Fold 1",
+      "Train_Target_End": "2022-12-31",
+      "Validation_Year": 2023,
+      "Test_Year": 2024,
+      "Train_Rows": 238,
+      "Train_Events": 8,
+      "Validation_Rows": 243,
+      "Validation_Events": 5,
+      "Test_Rows": 242,
+      "Test_Events": 23,
+      "Purged_Train_Boundary_Rows": 1,
+      "Purged_Validation_Boundary_Rows": 1,
+      "Feasible": true,
+      "Reason": "",
+      "Selected_Classifier": "Random Forest",
+      "Best_Parameters": {
+        "Logistic Regression": "C=0.01",
+        "Decision Tree": "depth=3; leaf=10; weight=balanced",
+        "Random Forest": "depth=5; leaf=20; max_features=sqrt; weight=None"
+      }
+    },
+    {
+      "Fold": "Fold 2",
+      "Train_Target_End": "2023-12-31",
+      "Validation_Year": 2024,
+      "Test_Year": 2025,
+      "Train_Rows": 482,
+      "Train_Events": 13,
+      "Validation_Rows": 242,
+      "Validation_Events": 23,
+      "Test_Rows": 246,
+      "Test_Events": 7,
+      "Purged_Train_Boundary_Rows": 1,
+      "Purged_Validation_Boundary_Rows": 0,
+      "Feasible": true,
+      "Reason": "",
+      "Selected_Classifier": "Random Forest",
+      "Best_Parameters": {
+        "Logistic Regression": "C=10.0",
+        "Decision Tree": "depth=2; leaf=25; weight=balanced",
+        "Random Forest": "depth=5; leaf=20; max_features=sqrt; weight=None"
+      }
+    },
+    {
+      "Fold": "Fold 3",
+      "Train_Target_End": "2024-12-31",
+      "Validation_Year": 2025,
+      "Test_Year": 2026,
+      "Train_Rows": 725,
+      "Train_Events": 36,
+      "Validation_Rows": 246,
+      "Validation_Events": 7,
+      "Test_Rows": 214,
+      "Test_Events": 32,
+      "Purged_Train_Boundary_Rows": 0,
+      "Purged_Validation_Boundary_Rows": 0,
+      "Feasible": true,
+      "Reason": "",
+      "Selected_Classifier": "Random Forest",
+      "Best_Parameters": {
+        "Logistic Regression": "C=0.01",
+        "Decision Tree": "depth=4; leaf=50; weight=None",
+        "Random Forest": "depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample"
+      }
+    }
+  ],
+  "test_stability_summary": [
+    {
+      "Model": "Current Absolute Gap",
+      "Folds": 3,
+      "Mean_PR_AUC": 0.17991587766569564,
+      "SD_PR_AUC": 0.10857588055858859,
+      "Minimum_PR_AUC": 0.06494848929774119,
+      "Maximum_PR_AUC": 0.28070772983361214,
+      "Mean_Precision_at_10Pct": 0.1690909090909091,
+      "Mean_Recall_at_10Pct": 0.2197851966873706,
+      "Mean_Lift_at_10Pct": 2.1452209203839643,
+      "Fold_Wins": 0
+    },
+    {
+      "Model": "Current Gap Ratio",
+      "Folds": 3,
+      "Mean_PR_AUC": 0.18901635963483207,
+      "SD_PR_AUC": 0.11473376360345545,
+      "Minimum_PR_AUC": 0.06400543969024611,
+      "Maximum_PR_AUC": 0.28950917186507846,
+      "Mean_Precision_at_10Pct": 0.21090909090909093,
+      "Mean_Recall_at_10Pct": 0.2591873706004141,
+      "Mean_Lift_at_10Pct": 2.5271263881046493,
+      "Fold_Wins": 2
+    },
+    {
+      "Model": "Decision Tree",
+      "Folds": 3,
+      "Mean_PR_AUC": 0.10577613740087537,
+      "SD_PR_AUC": 0.06245017193401832,
+      "Minimum_PR_AUC": 0.05160398894629341,
+      "Maximum_PR_AUC": 0.17408183951888728,
+      "Mean_Precision_at_10Pct": 0.18606060606060607,
+      "Mean_Recall_at_10Pct": 0.2923783643892339,
+      "Mean_Lift_at_10Pct": 2.864145727460945,
+      "Fold_Wins": 0
+    },
+    {
+      "Model": "Historical Prevalence",
+      "Folds": 3,
+      "Mean_PR_AUC": 0.09100977238242298,
+      "SD_PR_AUC": 0.06063930904404898,
+      "Minimum_PR_AUC": 0.028455284552845527,
+      "Maximum_PR_AUC": 0.14953271028037382,
+      "Mean_Precision_at_10Pct": 0.09100977238242298,
+      "Mean_Recall_at_10Pct": 0.10257851323396218,
+      "Mean_Lift_at_10Pct": 1.0,
+      "Fold_Wins": 0
+    },
+    {
+      "Model": "Logistic Regression",
+      "Folds": 3,
+      "Mean_PR_AUC": 0.12846467888044263,
+      "SD_PR_AUC": 0.0678031447775117,
+      "Minimum_PR_AUC": 0.08032362010427813,
+      "Maximum_PR_AUC": 0.20600571683775976,
+      "Mean_Precision_at_10Pct": 0.17272727272727273,
+      "Mean_Recall_at_10Pct": 0.21163302277432713,
+      "Mean_Lift_at_10Pct": 2.0672927253905518,
+      "Fold_Wins": 0
+    },
+    {
+      "Model": "Previous Event Persistence",
+      "Folds": 3,
+      "Mean_PR_AUC": 0.11651889805702599,
+      "SD_PR_AUC": 0.07647557530932282,
+      "Minimum_PR_AUC": 0.028455284552845527,
+      "Maximum_PR_AUC": 0.16621759119686463,
+      "Mean_Precision_at_10Pct": 0.21090909090909093,
+      "Mean_Recall_at_10Pct": 0.2591873706004141,
+      "Mean_Lift_at_10Pct": 2.5271263881046493,
+      "Fold_Wins": 0
+    },
+    {
+      "Model": "Random Forest",
+      "Folds": 3,
+      "Mean_PR_AUC": 0.12808444873882865,
+      "SD_PR_AUC": 0.03556089675090967,
+      "Minimum_PR_AUC": 0.09227906895638843,
+      "Maximum_PR_AUC": 0.16339571300319242,
+      "Mean_Precision_at_10Pct": 0.1103030303030303,
+      "Mean_Recall_at_10Pct": 0.17404244306418218,
+      "Mean_Lift_at_10Pct": 1.7009537925842275,
+      "Fold_Wins": 1
+    }
+  ]
+}
+               Model               Policy  Observations  Events  Alerts  Realized_Alert_Rate  Alert_Rate_Drift_from_10Pct  True_Positives  Precision   Recall  Lift_over_Prevalence  Mean_Alerted_Next_Gap_bps  Mean_Yearly_Alert_Rate  Maximum_Absolute_Yearly_Drift
+Current Absolute Gap    Validation-locked           702      62      98             0.139601                     0.039601              21   0.214286 0.338710              2.426267                  20.610946                0.144494                       0.152336
+Current Absolute Gap Adaptive rolling-252           702      62     102             0.145299                     0.045299              20   0.196078 0.322581              2.220114                  19.914136                0.148720                       0.119626
+   Current Gap Ratio    Validation-locked           702      62     144             0.205128                     0.105128              28   0.194444 0.451613              2.201613                  19.033284                0.210445                       0.217757
+   Current Gap Ratio Adaptive rolling-252           702      62     102             0.145299                     0.045299              21   0.205882 0.338710              2.331120                  19.501434                0.148787                       0.119626
+ Logistic Regression    Validation-locked           702      62     106             0.150997                     0.050997              16   0.150943 0.258065              1.709069                  17.624665                0.155626                       0.152336
+ Logistic Regression Adaptive rolling-252           702      62      90             0.128205                     0.028205              14   0.155556 0.225806              1.761290                  17.907394                0.130321                       0.098347
+       Decision Tree    Validation-locked           702      62      59             0.084046                    -0.015954              10   0.169492 0.161290              1.919081                  18.716414                0.087215                       0.100000
+       Decision Tree Adaptive rolling-252           702      62      55             0.078348                    -0.021652               8   0.145455 0.129032              1.646921                  17.670364                0.078461                       0.100000
+       Random Forest    Validation-locked           702      62     116             0.165242                     0.065242               9   0.077586 0.145161              0.878476                  16.907881                0.165413                       0.185124
+       Random Forest Adaptive rolling-252           702      62      96             0.136752                     0.036752               8   0.083333 0.129032              0.943548                  16.955579                0.138090                       0.106612
+{
+  "overall": {
+    "Test_Years": "2024-2026",
+    "ETF_Date_Observations": 1404,
+    "Candidate_ETF_Alerts": 210,
+    "Distinct_Review_Dates": 142,
+    "Dates_With_Two_Candidates": 68,
+    "ETF_Events": 127,
+    "Captured_ETF_Events": 31,
+    "Queue_Precision": 0.21830985915492956,
+    "ETF_Event_Recall": 0.2440944881889764,
+    "Mean_Alerted_Next_Gap_bps": 17.076491204225352
+  },
+  "yearly": [
+    {
+      "Test_Year": 2024,
+      "Candidate_ETF_Alerts": 97,
+      "Distinct_Review_Dates": 71,
+      "Dates_With_Two_Candidates": 26,
+      "ETF_Events": 49,
+      "Captured_ETF_Events": 16,
+      "Queue_Precision": 0.22535211267605634,
+      "ETF_Event_Recall": 0.32653061224489793,
+      "Mean_Alerted_Next_Gap_bps": 17.140589309859152
+    },
+    {
+      "Test_Year": 2025,
+      "Candidate_ETF_Alerts": 17,
+      "Distinct_Review_Dates": 14,
+      "Dates_With_Two_Candidates": 3,
+      "ETF_Events": 12,
+      "Captured_ETF_Events": 1,
+      "Queue_Precision": 0.07142857142857142,
+      "ETF_Event_Recall": 0.08333333333333333,
+      "Mean_Alerted_Next_Gap_bps": 14.053330499999998
+    },
+    {
+      "Test_Year": 2026,
+      "Candidate_ETF_Alerts": 96,
+      "Distinct_Review_Dates": 57,
+      "Dates_With_Two_Candidates": 39,
+      "ETF_Events": 66,
+      "Captured_ETF_Events": 14,
+      "Queue_Precision": 0.24561403508771928,
+      "ETF_Event_Recall": 0.21212121212121213,
+      "Mean_Alerted_Next_Gap_bps": 17.73918040350877
+    }
+  ]
+}
+PASS: second-ETF identity, sample, walk-forward metrics and two-ETF queue match the final paper.
+/workspace/scratch/e2d669a31e97/tmp/v3_work/report/ETF_Project_Final_Two_ETF.docx

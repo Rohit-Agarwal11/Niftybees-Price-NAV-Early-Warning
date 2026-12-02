@@ -1,0 +1,19 @@
+{
+  "market_rows": 1456,
+  "market_first": "2021-01-01",
+  "market_last": "2026-11-16",
+  "source_symbol_counts": {
+    "SETFNIF50": 1444,
+    "SBINIFTY50": 12
+  },
+  "nav_rows": 1461,
+  "nav_first": "2021-01-01",
+  "nav_last": "2026-11-16",
+  "master_rows": 1456,
+  "complete_cases": 1446,
+  "model_rows": 1185,
+  "events": 75,
+  "event_rate": 0.06329113924050633,
+  "scheme_code": 135106,
+  "isin": "INF200KA1FS1"
+}

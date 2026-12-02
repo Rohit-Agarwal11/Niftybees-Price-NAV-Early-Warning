@@ -1,14 +1,42 @@
-# Does Model Complexity Improve Next-Day Price–NAV Dislocation Warnings?
+# An Explainable Early-Warning System for ETF Price–NAV Dislocations
 
-## A Leakage-Controlled Walk-Forward Study of NIFTYBEES
+## A Leakage-Controlled Two-ETF Study
 
-This repository reproduces the final integrated draft of a college project on predicting unusually large next-trading-day differences between the NIFTYBEES closing price and its official net asset value (NAV).
+This repository reproduces the final paper on next-trading-day warnings of
+unusually large differences between an ETF closing price and its official net
+asset value (NAV). NIFTYBEES is the development fund and SBI ETF Nifty 50 is
+an external validation fund. Both track the NIFTY 50 TRI, but their NSE and
+AMFI records are sourced and reconciled independently.
 
 The project is an **early-warning and risk-monitoring study**. It does not claim a risk-free arbitrage opportunity and is not an investment recommendation.
 
 ## Primary research question
 
-Do complex machine-learning models provide more reliable next-trading-day warnings of abnormal NIFTYBEES price–NAV dislocations than transparent benchmark rules when market conditions change over time?
+Do complex machine-learning models provide more reliable next-trading-day
+warnings of abnormal ETF price–NAV dislocations than a transparent current-gap
+rule, and does the result transfer to a second fund under a frozen design?
+
+### Two-ETF external-validation finding
+
+The complete NIFTYBEES design was frozen and applied to SBI ETF Nifty 50. The
+second panel contains **1,185** leakage-safe observations and **75** events.
+Across the same 2024–2026 folds, the current gap-to-threshold ratio again has
+the highest mean PR-AUC: **0.189**, versus **0.129** logistic regression,
+**0.106** decision tree and **0.128** random forest. The corresponding
+NIFTYBEES means are **0.233**, **0.169**, **0.156** and **0.184**.
+
+The SBI ETF NSE symbol changed from `SETFNIF50` to `SBINIFTY50` on the supplied
+history. Script 22 retains both source symbols and maps them to the verified
+AMFI identity: scheme code `135106`, ISIN `INF200KA1FS1`.
+
+### Contemporaneous capacity-policy finding
+
+Each ETF first applies its own rolling-252 cutoff using past scores only. If
+both funds qualify on a date, a one-review-per-day queue selects the larger
+score relative to its own cutoff. Across 2024–2026, 210 ETF candidates collapse
+to **142 review dates**; 68 dates contain two candidates. The queue captures 31
+of 127 ETF-events, with **21.8% precision** and **24.4% event recall**. These
+are monitoring outcomes, not executable trading profits.
 
 The second-review extension evaluates prediction, model complexity, calibration, operational alert utility and temporal stability. The additional analyses are governed by `docs/ANALYSIS_PLAN_V2.md` and are reported whether or not they improve the headline result.
 
@@ -81,6 +109,11 @@ model reaches only **0.145 mean PR-AUC**, below the original gap ratio's
 | Complete merged observations | 1,446 |
 | Leakage-safe modelling observations | 1,185 |
 | Abnormal next-day events | 80 |
+| SBI ETF market rows | 1,456 |
+| SBI ETF official AMFI NAV rows | 1,461 |
+| SBI ETF complete merged observations | 1,446 |
+| SBI ETF leakage-safe modelling observations | 1,185 |
+| SBI ETF abnormal next-day events | 75 |
 
 Study period: **1 January 2021 to 16 November 2026**.
 
@@ -152,9 +185,14 @@ The final command executes these steps:
 7. Test dislocation magnitude, delayed-NAV timing and gradient boosting.
 8. Evaluate validation-locked and rolling past-score online alert policies.
 9. Quantify tuning sensitivity under sparse validation events.
-10. Verify the reported counts and metrics and rebuild the final paper.
+10. Rebuild the SBI ETF panel and repeat the frozen walk-forward evaluation.
+11. Run both past-only alert policies and the one-review-per-day two-ETF queue.
+12. Verify the reported counts and metrics and rebuild the final paper.
 
-The same workflow is available as `notebooks/ETF_Project_Complete_Steps_1_to_8.ipynb`. Its cells reproduce all numbered scripts in execution order and rebuild the final reports.
+The same workflow is available as
+`notebooks/ETF_Project_Complete_Steps_1_to_8.ipynb`. The historical filename is
+retained for stable links; its final sections now include the second ETF,
+capacity queue, verification and final paper build.
 
 A successful run ends with:
 
@@ -204,13 +242,12 @@ The exact files, fields, identifiers and download instructions are recorded in `
 
 ## Interpretation
 
-The strongest retrospective test ranking came from the simple current-gap
-rule. Logistic regression produced the best probability estimates among the
-classifiers. The ex-ante analysis shows that a real alert policy must tolerate
-and report workload drift rather than fixing capacity by ranking a completed
-future period. The result supports a transparent risk-screening workflow with
-drift and calibration monitoring. It does not support automated trading or
-automatic generalisation to other ETFs.
+The strongest retrospective test ranking on both ETFs came from the simple
+current-gap ratio. Logistic regression produced the best probability estimates
+on the NIFTYBEES holdout. The second fund supports transfer across two large,
+liquid NIFTY 50 ETFs; it does not establish universality across ETF categories.
+The ex-ante queue shows that a live policy must tolerate and report workload
+drift rather than rank a completed future period.
 
 ## Paper and supporting evidence
 
@@ -222,6 +259,7 @@ automatic generalisation to other ETFs.
 - [`outputs/ETF_Walk_Forward_Predictions.csv`](outputs/ETF_Walk_Forward_Predictions.csv): row-level walk-forward predictions.
 - [`outputs/ETF_Logistic_Standardized_Coefficients.csv`](outputs/ETF_Logistic_Standardized_Coefficients.csv): fold-specific standardized coefficients from each selected logistic model.
 - [`docs/EXPLAINABILITY_RESULTS.md`](docs/EXPLAINABILITY_RESULTS.md): interpretation limits and the paper's coefficient-table audit trail.
+- [`docs/SECOND_ETF_EXTERNAL_VALIDATION.md`](docs/SECOND_ETF_EXTERNAL_VALIDATION.md): second-fund identity, frozen-design results and joint queue audit trail.
 - [`outputs/ETF_Block_Bootstrap_Intervals.csv`](outputs/ETF_Block_Bootstrap_Intervals.csv): block-bootstrap uncertainty intervals.
 - [`outputs/ETF_Paired_PR_AUC_Differences.csv`](outputs/ETF_Paired_PR_AUC_Differences.csv): paired model-comparison intervals.
 - [`outputs/ETF_Label_Sensitivity_Metrics.csv`](outputs/ETF_Label_Sensitivity_Metrics.csv): fold-level label-sensitivity results.
@@ -237,21 +275,18 @@ automatic generalisation to other ETFs.
 - [`outputs/ETF_Tuning_Sensitivity.csv`](outputs/ETF_Tuning_Sensitivity.csv): validation event counts, near-best configurations and reference comparisons.
 - [`outputs/model_results.json`](outputs/model_results.json): machine-readable metrics, tuning results, calibration and feature explanations.
 
-### Paper-table reproduction map
+### Final paper-table reproduction map
 
 | Paper table | Reproducible repository evidence |
 |---|---|
-| Table I — source reconciliation | `outputs/modeling_dataset_summary.json` and the processed data audits |
-| Table II — walk-forward folds and validation events | `outputs/walk_forward_results.json` (`fold_audit`) and `outputs/ETF_Walk_Forward_Metrics.csv` |
-| Table III — test PR-AUC | `outputs/ETF_Walk_Forward_Metrics.csv` |
-| Table IV — pooled alert precision | `outputs/ETF_Alert_Budget_Summary.csv` |
-| Table V — standardized logistic coefficients | `outputs/ETF_Logistic_Standardized_Coefficients.csv` |
-| Table VI — dislocation magnitude | `outputs/ETF_Dislocation_Size_by_Alert.csv` and `outputs/dislocation_size_results.json` |
-| Table VII — delayed-NAV and boosting robustness | `outputs/ETF_NAV_Timing_Stress_Summary.csv` and `outputs/ETF_Gradient_Boosting_Metrics.csv` |
-| Table VIII — ex-ante online alert policy | `outputs/ETF_Online_Alert_Fold_Summary.csv` and `outputs/ETF_Online_Alert_Model_Summary.csv` |
-| Table IX — sparse-event tuning sensitivity | `outputs/ETF_Tuning_Sensitivity.csv` |
+| Table 1 — reconciled samples | `outputs/modeling_dataset_summary.json` and `outputs/SBINIFTY50_Data_Preparation_Audit.json` |
+| Table 2 — purged fold event counts | `outputs/ETF_Walk_Forward_Metrics.csv` and `outputs/SBINIFTY50_Walk_Forward_Metrics.csv` |
+| Table 3 — mean test PR-AUC | the two `*_Walk_Forward_Metrics.csv` files |
+| Table 4 — past-only adaptive policy | `outputs/ETF_Online_Alert_Model_Summary.csv` and `outputs/SBINIFTY50_Online_Alert_Model_Summary.csv` |
 
-Table II is a walk-forward split audit. It is not sourced from the feature-ablation outputs.
+The paragraph below Table 4 maps to
+`outputs/Multi_ETF_Capacity_Policy_Yearly.csv` and
+`outputs/multi_etf_capacity_policy_results.json`.
 
 ## AI-use disclosure
 

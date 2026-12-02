@@ -7,6 +7,15 @@
 3. NSE Indices. Historical index reports. https://www.niftyindices.com/reports
 4. National Stock Exchange of India. Historical index data, including India VIX. https://www.nseindia.com/reports-indices-historical-index-data
 5. Securities and Exchange Board of India. Master Circular for Mutual Funds, NAV disclosure requirements, 2026. https://www.sebi.gov.in/legal/master-circulars.html
+6. Association of Mutual Funds in India. Scheme Summary Document: SBI ETF Nifty 50, scheme code 135106, ISIN INF200KA1FS1. https://portal.amfiindia.com/spages/SSD_9357.pdf
+
+## Second-ETF identity reconciliation
+
+SBI ETF Nifty 50 is treated as one fund across the source-symbol transition
+from `SETFNIF50` through 29-Oct-2026 to `SBINIFTY50` from 30-Oct-2026. The
+mapping is accepted only because scheme name, AMFI code 135106 and ISIN
+INF200KA1FS1 reconcile. Raw NSE files and untouched AMFI downloads are retained
+under `data/raw/sbinifty50_market/` and `data/raw/sbinifty50_nav/`.
 
 ## Academic references
 
