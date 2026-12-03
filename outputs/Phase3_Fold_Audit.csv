@@ -1,0 +1,7 @@
+Fund,Fold,Test_Year,Validation_Rows,Validation_Events,Test_Rows,Test_Events
+NIFTYBEES,Fold 1,2024,243,2,242,26
+NIFTYBEES,Fold 2,2025,242,26,246,5
+NIFTYBEES,Fold 3,2026,246,5,214,34
+SBI ETF,Fold 1,2024,243,5,242,23
+SBI ETF,Fold 2,2025,242,23,246,7
+SBI ETF,Fold 3,2026,246,7,214,32

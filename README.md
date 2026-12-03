@@ -1,5 +1,3 @@
-> **Phase 2 staging (not final submission).** See [corrected evidence and reproduction commands](docs/PHASE2_STAGING.md). The original PDF and notebook are pre-supplement snapshots. Script 31 supersedes the legacy delay scenario. Run the supplement before fast verification on this branch.
-
 # An Explainable Early-Warning System for ETF Price–NAV Dislocations
 
 ## A Leakage-Controlled Two-ETF Study
@@ -33,12 +31,15 @@ AMFI identity: scheme code `135106`, ISIN `INF200KA1FS1`.
 
 ### Contemporaneous capacity-policy finding
 
-Each ETF first applies its own rolling-252 cutoff using past scores only. If
+Each ETF first applies its own cutoff using up to 252 past scores only. If
 both funds qualify on a date, a one-review-per-day queue selects the larger
-score relative to its own cutoff. Across 2024–2026, 210 ETF candidates collapse
-to **142 review dates**; 68 dates contain two candidates. The queue captures 31
-of 127 ETF-events, with **21.8% precision** and **24.4% event recall**. These
-are monitoring outcomes, not executable trading profits.
+score relative to its own cutoff. The strict current-information replay creates
+**213 ETF candidates on 145 review dates**, including two reviewed outcomes
+that are still unknown at the data boundary. It captures 31 of 127 known
+ETF-events, with **21.7% known-outcome precision** and **24.4% event recall**.
+The earlier labelled-sample replay (210 candidates/142 dates) is retained only
+as a distinct historical comparison. These are monitoring outcomes, not
+executable trading profits.
 
 The second-review extension evaluates prediction, model complexity, calibration, operational alert utility and temporal stability. The additional analyses are governed by `docs/ANALYSIS_PLAN_V2.md` and are reported whether or not they improve the headline result.
 
@@ -69,7 +70,7 @@ results are in `docs/ALERT_BUDGET_RESULTS.md`.
 Two deployable policies use no future test scores or labels. A
 validation-locked gap-ratio cutoff produces 156 alerts and detects 35 of 65
 events, but its annual workload ranges from 1.6% to 39.3%. An adaptive cutoff
-based on the most recent 252 past scores reduces the maximum absolute annual
+based on up to the most recent 252 past scores reduces the maximum absolute annual
 workload drift from 29.3 to 12.9 percentage points. It issues 108 alerts
 (15.4% of held-out dates), detects 29 events, and records 26.9% precision and
 44.6% recall. Complete results are in `docs/ONLINE_ALERT_POLICY.md`.
@@ -95,9 +96,18 @@ Abnormal-event prevalence changes from **10.7% in 2024 to 2.0% in 2025 and 15.9%
 At the primary 10% gap-ratio budget, alerted dates have a mean next-session
 absolute dislocation of **18.49 bps**, compared with **12.49 bps** on
 non-alerted dates. The difference is **6.00 bps** with a stratified-bootstrap
-95% interval of **2.84–9.45 bps**. The corrected two-fund delay experiment is reported in docs/PHASE2_STAGING.md; the prior classifier comparison is superseded. A validation-tuned histogram gradient-boosting
+95% interval of **2.84–9.45 bps**. In the corrected previous-complete-NAV stress test, NIFTYBEES mean PR-AUC is 0.160 (gap ratio), 0.146 (logistic), 0.110 (tree), and 0.154 (forest). SBI means are 0.116, 0.131, 0.098, and 0.122 respectively. Timely NAV availability matters; the SBI logistic point ranking leads under delay, but delayed-regime superiority has not been established. Script 31 supersedes script 16 for substantive delayed-NAV interpretation. A validation-tuned histogram gradient-boosting
 model reaches only **0.145 mean PR-AUC**, below the original gap ratio's
 **0.233**. Complete results are in `docs/ROBUSTNESS_AND_OPERATIONAL_RESULTS.md`.
+
+## Phase 1/2 verified evidence (supersedes older delayed-NAV interpretation)
+
+- Both ETFs: 2,370 modelling rows, 59,250 reconstructed features, 5,616 transparent-rule cutoff checks and 8,424 classifier-policy rows; all passed.
+- SBI paired block bootstrap (2,000 valid draws at each of five and ten observations): individual 95% intervals exclude zero only for gap-ratio versus decision tree. See `outputs/SBI_Paired_Bootstrap_Results.csv`.
+- Current-information-only continuous-history replay: 1,418 ETF-date scores, 213 candidates, 145 review dates, two reviewed unknown outcomes, 31/143 known-outcome precision (21.68%), 31/127 known-event recall (24.41%). This differs from the original labelled-sample queue (142 reviews) in both eligibility and history policy. Neither is a live deployment.
+- Actual historical NAV publication timestamps are unavailable; the 11 p.m. IST cutoff remains a regulatory-based operating assumption. Script 31 is a scenario test, not a measured delay frequency.
+- `python run_all.py --verify-only` checks saved evidence; `python run_all.py --supplement-only` regenerates the supplement. The full command performs analytical reproduction, not PDF generation. See `PHASE1_VERIFICATION.md` and `REPRODUCIBILITY.md`.
+- `paper/main.pdf` is the Phase 3 manuscript; `paper/phase3_main.tex` is its Overleaf-ready source.
 
 ## Final sample
 
@@ -186,17 +196,19 @@ The final command executes these steps:
 9. Quantify tuning sensitivity under sparse validation events.
 10. Rebuild the SBI ETF panel and repeat the frozen walk-forward evaluation.
 11. Run both past-only alert policies and the one-review-per-day two-ETF queue.
-12. Verify original and supplemental evidence; the final paper is rebuilt separately.
+12. Reproduce SBI paired uncertainty, both classifier cutoff audits, corrected delayed-NAV stress and current-information-only workload replay.
+13. Build and verify the Phase 3 paper-facing tables, charts and JSON assertions.
+14. Verify the original and supplemental evidence. The manuscript is compiled separately; legacy paper builders are not executed.
 
 The same workflow is available as
 `notebooks/ETF_Project_Complete_Steps_1_to_8.ipynb`. The historical filename is
 retained for stable links; its final sections now include the second ETF,
-capacity queue, verification and final paper build.
+capacity queue and original verification; the new supplement is executed through run_all.py.
 
 A successful run ends with:
 
 ```text
-PASS: all data counts, split counts, reported metrics, ex-ante alert policies and robustness results match the final paper.
+Requested reproduction checks completed successfully.
 ```
 
 ## Prediction and label design

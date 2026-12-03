@@ -22,7 +22,7 @@ tied scores as alerts for discrete tree models.
 ### Adaptive rolling-252 cutoff
 
 For each test date, the cutoff is the empirical 90th percentile of the most
-recent 252 scores available before that decision. The history begins with the
+recent up to 252 scores available before that decision. The history begins with the
 validation year and is then updated using earlier test-date scores. Outcomes
 are never used to update the cutoff.
 
@@ -59,3 +59,5 @@ ranking diagnostic.
 - `outputs/ETF_Online_Alert_Model_Summary.csv`
 - `outputs/online_alert_policy_results.json`
 - `figures/ETF_Online_Alert_Workload.png`
+
+The three folds initialize with 243, 242 and 246 validation scores respectively. Script 32 adds a current-only continuous-history replay: 145 reviews, two unknown reviewed outcomes, 31/143 known precision and 31/127 known recall. The original 142-review labelled-sample replay remains a separate comparison.

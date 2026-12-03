@@ -1,15 +1,15 @@
-> **Phase 2 staging:** See [corrected evidence and commands](docs/PHASE2_STAGING.md). Run `python run_all.py --supplement-only` first on this branch to generate missing row-level files, then `python run_all.py --verify-only`. The full runner does not overwrite the paper.
-
 # Reproducibility
 
-## Fast verification
+## Install pinned dependencies and run
 
 ```bash
 python -m venv .venv
 # Windows: .venv\Scripts\activate
 # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
-python run_all.py
+python run_all.py --verify-only  # saved-output checks
+python run_all.py --supplement-only  # rerun the new analyses
+python run_all.py  # complete analytical rebuild
 ```
 
 The workflow rebuilds the merged panel, constructs leakage-safe next-day
@@ -21,7 +21,7 @@ boosting, validation-locked and rolling-252 online alert policies, sparse-event
 tuning sensitivity, and regenerates report figures.
 It then normalizes the independently downloaded SBI ETF market and AMFI NAV
 records, applies the frozen design, evaluates its past-only alert policy, builds
-the contemporaneous one-review-per-day queue and supplementary evidence. The PDF is built separately.
+the contemporaneous one-review-per-day queue, reproduces supplementary evidence and runs all checks. The old PDF generators are intentionally excluded; `paper/main.pdf` is a pre-supplement snapshot pending the final Overleaf manuscript.
 
 ## Notebook route
 
@@ -37,7 +37,7 @@ Open `notebooks/ETF_Project_Complete_Steps_1_to_8.ipynb` from the repository roo
 - Frozen 2026 test events: 34
 - 2026 PR-AUC: current gap ratio 0.290; logistic regression 0.267; decision tree 0.206; random forest 0.202; historical prevalence 0.159
 - Alerted versus non-alerted mean next-session gap: 18.49 versus 12.49 bps
-- Corrected delay mean PR-AUC: NIFTYBEES 0.1600 / 0.1463 / 0.1102 / 0.1535; SBI 0.1159 / 0.1306 / 0.0978 / 0.1225 (gap ratio / logistic / tree / forest).
+- Corrected delayed-NAV mean PR-AUC (gap ratio / logistic / tree / forest): NIFTYBEES 0.1600 / 0.1463 / 0.1102 / 0.1535; SBI 0.1159 / 0.1306 / 0.0978 / 0.1225. Script 31 supersedes the legacy script 16 scenario.
 - Gradient-boosting mean PR-AUC: 0.145
 - Adaptive rolling-252 gap-ratio policy: 108 alerts, 29 events found, 26.9% precision and 44.6% recall
 - Validation-locked gap-ratio policy: 156 alerts and 35 events found
@@ -52,7 +52,7 @@ All dates are chronological. Features use information available at date *t* or e
 The completed-fold 5%, 10% and 20% budgets are retrospective ranking
 diagnostics. Deployable daily decisions are reproduced by
 `scripts/20_online_alert_policy.py`, which uses validation scores or the most
-recent 252 past scores and never uses future test scores or labels to set a
+recent up to 252 past scores and never uses future test scores or labels to set a
 cutoff.
 
 Historical NAV publication timestamps are unavailable in the supplied source
@@ -73,3 +73,17 @@ timestamps.
 Exact numerical reproduction requires the versions pinned in
 `requirements.txt`. A full clean run retunes all original robustness grids and
 both ETF walk-forward analyses; expect tens of minutes on a typical laptop.
+
+## Supplementary evidence map
+
+| Evidence | Script / output |
+|---|---|
+| SBI paired uncertainty | 28 / `SBI_Paired_Bootstrap_Results.csv` |
+| Queue selection and SBI tuning | 29 / original queue and tuning CSVs |
+| Both classifier cutoff replays | 30 / both daily policy CSVs |
+| Corrected delayed-NAV scenario | 31 / `Corrected_NAV_Delay_{Metrics,Predictions,Summary}.csv` |
+| Current-only workload sensitivity | 32 / `Current_Only_Workload_{Panel,Summary}.csv` |
+| Features, targets and rules | 33 / both model and master CSVs |
+| Supplementary output consistency | 34 / corrected results and queue |
+
+The legacy script 16 and its outputs remain for historical reproducibility of script 05, not as the current substantive delay result. The notebook retains the historical analysis. The current-only replay does not impute missing target outcomes. Numerical dependencies matched the supplied runtime; PyMuPDF was 1.26.7 rather than 1.26.6 (not used in the supplemental numerical experiments). A new package installation and a signed-out clone are not established by these checks.

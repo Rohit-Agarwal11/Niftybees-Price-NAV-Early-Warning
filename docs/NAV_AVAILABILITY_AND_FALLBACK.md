@@ -14,8 +14,7 @@ historical NAV was available by that time.
    timestamp in India Standard Time.
 2. Validate the scheme code, ISIN, applicable date and numeric NAV value.
 3. If the current-date NAV is available and valid, run the primary model.
-4. If it is unavailable, run the one-trading-day delayed-NAV fallback model and
-   mark the alert as a fallback result.
+4. If it is unavailable, use verified prior complete NAV with the corrected fallback; mark the alert as a fallback result. Flag NAV older than the preceding market session and require review. If no verified fallback inputs exist, suppress the alert.
 5. If the record is inconsistent, suppress the normal alert and create a manual
    data-quality review item.
 6. When the current NAV later becomes available, record its timestamp and
@@ -34,3 +33,5 @@ values alone.
 
 The delayed-NAV experiment is a stress test of information availability. It
 does not estimate how frequently NAV publication was historically delayed.
+
+The corrected two-fund scenario in script 31 preserves the market benchmark tracking-return feature. It supersedes the legacy script 16 classifier scenario. The actual-time log remains prospective and has no verified historical timestamps.

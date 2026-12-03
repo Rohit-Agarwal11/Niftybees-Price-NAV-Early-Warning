@@ -1,0 +1,8 @@
+{'block_length': 5, 'comparison': 'Gap ratio mean AP', 'observed': 0.18901635963483207, 'lower_95': 0.129478262724144, 'upper_95': 0.2777203012678912, 'valid_resamples': 2000, 'attempts': 2004}
+{'block_length': 5, 'comparison': 'Gap ratio minus Logistic Regression', 'observed': 0.060551680754389436, 'lower_95': -0.06395872007131079, 'upper_95': 0.14308030423337903, 'valid_resamples': 2000, 'attempts': 2004}
+{'block_length': 5, 'comparison': 'Gap ratio minus Decision Tree', 'observed': 0.0832402222339567, 'lower_95': 0.025664973743698007, 'upper_95': 0.17093164200484856, 'valid_resamples': 2000, 'attempts': 2004}
+{'block_length': 5, 'comparison': 'Gap ratio minus Random Forest', 'observed': 0.060931910896003416, 'lower_95': -0.008001912968408666, 'upper_95': 0.13009500540880262, 'valid_resamples': 2000, 'attempts': 2004}
+{'block_length': 10, 'comparison': 'Gap ratio mean AP', 'observed': 0.18901635963483207, 'lower_95': 0.1284898724159512, 'upper_95': 0.2709928062166776, 'valid_resamples': 2000, 'attempts': 2001}
+{'block_length': 10, 'comparison': 'Gap ratio minus Logistic Regression', 'observed': 0.060551680754389436, 'lower_95': -0.0797962599465382, 'upper_95': 0.13694950174749415, 'valid_resamples': 2000, 'attempts': 2001}
+{'block_length': 10, 'comparison': 'Gap ratio minus Decision Tree', 'observed': 0.0832402222339567, 'lower_95': 0.0263822244468928, 'upper_95': 0.16260615322622538, 'valid_resamples': 2000, 'attempts': 2001}
+{'block_length': 10, 'comparison': 'Gap ratio minus Random Forest', 'observed': 0.060931910896003416, 'lower_95': -0.006440446546095367, 'upper_95': 0.12666679176985515, 'valid_resamples': 2000, 'attempts': 2001}
