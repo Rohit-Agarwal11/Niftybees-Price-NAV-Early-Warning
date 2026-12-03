@@ -87,3 +87,7 @@ both ETF walk-forward analyses; expect tens of minutes on a typical laptop.
 | Supplementary output consistency | 34 / corrected results and queue |
 
 The legacy script 16 and its outputs remain for historical reproducibility of script 05, not as the current substantive delay result. The notebook retains the historical analysis. The current-only replay does not impute missing target outcomes. Numerical dependencies matched the supplied runtime; PyMuPDF was 1.26.7 rather than 1.26.6 (not used in the supplemental numerical experiments). A new package installation and a signed-out clone are not established by these checks.
+
+## Phase 4 clean-clone execution
+
+On 3 December 2026, the public merged `main` branch was cloned into a new directory. Both `python run_all.py --verify-only` and the unqualified full pipeline completed with exit code 0. The full log is `logs/phase4_full_clean_run.txt`. This was a clean repository checkout using the available Python runtime; dependencies were not newly installed into a separately provisioned operating-system environment.

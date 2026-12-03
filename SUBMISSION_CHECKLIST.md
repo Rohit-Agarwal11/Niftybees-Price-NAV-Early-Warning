@@ -30,5 +30,5 @@
 - Open the PDF from GitHub once and test the repository URL visually.
 
 - Confirm revised paper uses script 31 and script 32 results and includes SBI uncertainty.
-- Verify signed-out repository/clone access and complete full run on independently installed dependencies.
+- Public clone access, fast verification and the full clean-clone run passed in Phase 4. A separately installed environment remains optional strengthening evidence.
 - Run `python scripts/35_build_phase3_evidence.py` and confirm `status: PASS` in `outputs/Phase3_Evidence_Audit.json`.

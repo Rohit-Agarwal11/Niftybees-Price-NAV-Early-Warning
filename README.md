@@ -109,6 +109,10 @@ model reaches only **0.145 mean PR-AUC**, below the original gap ratio's
 - `python run_all.py --verify-only` checks saved evidence; `python run_all.py --supplement-only` regenerates the supplement. The full command performs analytical reproduction, not PDF generation. See `PHASE1_VERIFICATION.md` and `REPRODUCIBILITY.md`.
 - `paper/main.pdf` is the Phase 3 manuscript; `paper/phase3_main.tex` is its Overleaf-ready source.
 
+## Phase 4 release verification
+
+The Phase 3 release is published on `main`. A public single-branch clone of the merged commit completed both `python run_all.py --verify-only` and the unqualified full retuning workflow with exit code 0. The full run rebuilt the datasets, all primary and robustness analyses, both ETF pipelines, corrected delayed-NAV evidence and final assertions. See `PHASE4_RELEASE_STATUS.md` and `logs/phase4_full_clean_run.txt`. This verifies a clean checkout in the available runtime; it does not claim an independently installed operating system or package environment.
+
 ## Final sample
 
 | Stage | Observations |
