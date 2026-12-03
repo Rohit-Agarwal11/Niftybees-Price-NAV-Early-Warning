@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this student project, please cite it as below."
-title: "An Explainable Machine Learning Early Warning System for Price-NAV Dislocations in Indian Equity ETFs: Evidence from NIFTYBEES"
+title: "An Explainable Early-Warning System for ETF Price-NAV Dislocations: A Leakage-Controlled Two-ETF Study"
 type: software
 authors:
   - family-names: Kotwal
@@ -9,7 +9,9 @@ authors:
     given-names: Anish
   - family-names: Agarwal
     given-names: Rohit
-version: 1.0.0
-date-released: 2026-11-17
+version: 2.0.0
+date-released: 2026-12-03
 institution: Goa Institute of Management
+repository-code: "https://github.com/Rohit-Agarwal11/Niftybees-Price-NAV-Early-Warning"
+url: "https://github.com/Rohit-Agarwal11/Niftybees-Price-NAV-Early-Warning"
 license: MIT
