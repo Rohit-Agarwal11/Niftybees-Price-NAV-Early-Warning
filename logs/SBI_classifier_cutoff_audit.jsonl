@@ -1,0 +1,15 @@
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1135: FutureWarning: 'penalty' was deprecated in version 1.8 and will be removed in 1.10. To avoid this warning, leave 'penalty' set to its default value and use 'l1_ratio' or 'C' instead. Use l1_ratio=0 instead of penalty='l2', l1_ratio=1 instead of penalty='l1', and C=np.inf instead of penalty=None.
+  warnings.warn(
+{"fund": "SBINIFTY50", "fold": 1, "model": "Logistic Regression", "rows": 484, "fingerprint": "1e58af0c", "expected": "1e58af0c", "fingerprint_match": true, "direct_row_comparison": "PASS"}
+{"fund": "SBINIFTY50", "fold": 1, "model": "Decision Tree", "rows": 484, "fingerprint": "b009299d", "expected": "b009299d", "fingerprint_match": true, "direct_row_comparison": "PASS"}
+{"fund": "SBINIFTY50", "fold": 1, "model": "Random Forest", "rows": 484, "fingerprint": "488119c4", "expected": "488119c4", "fingerprint_match": true, "direct_row_comparison": "PASS"}
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1135: FutureWarning: 'penalty' was deprecated in version 1.8 and will be removed in 1.10. To avoid this warning, leave 'penalty' set to its default value and use 'l1_ratio' or 'C' instead. Use l1_ratio=0 instead of penalty='l2', l1_ratio=1 instead of penalty='l1', and C=np.inf instead of penalty=None.
+  warnings.warn(
+{"fund": "SBINIFTY50", "fold": 2, "model": "Logistic Regression", "rows": 492, "fingerprint": "e6eac16f", "expected": "e6eac16f", "fingerprint_match": true, "direct_row_comparison": "PASS"}
+{"fund": "SBINIFTY50", "fold": 2, "model": "Decision Tree", "rows": 492, "fingerprint": "218032ba", "expected": "218032ba", "fingerprint_match": true, "direct_row_comparison": "PASS"}
+{"fund": "SBINIFTY50", "fold": 2, "model": "Random Forest", "rows": 492, "fingerprint": "164876b9", "expected": "164876b9", "fingerprint_match": true, "direct_row_comparison": "PASS"}
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:1135: FutureWarning: 'penalty' was deprecated in version 1.8 and will be removed in 1.10. To avoid this warning, leave 'penalty' set to its default value and use 'l1_ratio' or 'C' instead. Use l1_ratio=0 instead of penalty='l2', l1_ratio=1 instead of penalty='l1', and C=np.inf instead of penalty=None.
+  warnings.warn(
+{"fund": "SBINIFTY50", "fold": 3, "model": "Logistic Regression", "rows": 428, "fingerprint": "5b242393", "expected": "5b242393", "fingerprint_match": true, "direct_row_comparison": "PASS"}
+{"fund": "SBINIFTY50", "fold": 3, "model": "Decision Tree", "rows": 428, "fingerprint": "3aa33aa2", "expected": "3aa33aa2", "fingerprint_match": true, "direct_row_comparison": "PASS"}
+{"fund": "SBINIFTY50", "fold": 3, "model": "Random Forest", "rows": 428, "fingerprint": "0691f026", "expected": "0691f026", "fingerprint_match": true, "direct_row_comparison": "PASS"}

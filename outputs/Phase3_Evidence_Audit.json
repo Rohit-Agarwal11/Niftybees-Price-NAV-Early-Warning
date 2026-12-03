@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "expected": {
+    "NIFTYBEES_gap_ratio_mean": 0.233267,
+    "SBI_gap_ratio_mean": 0.189016,
+    "current_only_scores": 1418,
+    "current_only_candidates": 213,
+    "current_only_reviews": 145,
+    "current_only_captured": 31,
+    "NIFTYBEES_market_rows": 1456,
+    "NIFTYBEES_nav_rows": 1451,
+    "NIFTYBEES_complete_rows": 1446,
+    "NIFTYBEES_model_rows": 1185,
+    "SBI_market_rows": 1456,
+    "SBI_nav_rows": 1461,
+    "SBI_complete_rows": 1446,
+    "SBI_model_rows": 1185
+  },
+  "actual": {
+    "NIFTYBEES_gap_ratio_mean": 0.23326676949033878,
+    "SBI_gap_ratio_mean": 0.189016359634832,
+    "current_only_scores": 1418,
+    "current_only_candidates": 213,
+    "current_only_reviews": 145,
+    "current_only_captured": 31,
+    "NIFTYBEES_market_rows": 1456,
+    "NIFTYBEES_nav_rows": 1451,
+    "NIFTYBEES_complete_rows": 1446,
+    "NIFTYBEES_model_rows": 1185,
+    "SBI_market_rows": 1456,
+    "SBI_nav_rows": 1461,
+    "SBI_complete_rows": 1446,
+    "SBI_model_rows": 1185
+  },
+  "source_files": [
+    "outputs/ETF_Walk_Forward_Metrics.csv",
+    "outputs/SBINIFTY50_Walk_Forward_Metrics.csv",
+    "outputs/Corrected_NAV_Delay_Summary.csv",
+    "outputs/Current_Only_Workload_Summary.csv",
+    "outputs/SBI_Paired_Bootstrap_Results.csv"
+  ]
+}

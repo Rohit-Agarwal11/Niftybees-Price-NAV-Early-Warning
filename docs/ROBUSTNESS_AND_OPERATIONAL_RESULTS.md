@@ -25,24 +25,18 @@ price–NAV gap. It is not a return, alpha estimate or executable profit. The
 analysis does not model direction, spreads, execution prices, market impact,
 taxes or creation/redemption costs.
 
-## One-trading-day delayed-NAV stress test
+## Corrected previous-complete-NAV stress test
 
-The delayed scenario assumes that the date-*t* ETF close and other market data
-are known, but the latest official NAV is from date *t−1*. Gap, rolling-gap and
-NAV-return features are rebuilt from that information. Each classifier is then
-retuned using the same prior-year validation partition.
+The date-t ETF close and other market data are known, but NAV-dependent inputs use the preceding complete observation's official NAV. The original ETF-minus-NIFTY50 tracking-return feature is preserved. Five test rows per ETF use NAV older than the preceding market session and are flagged. Labels remain the normal-NAV retrospective outcomes. Hyperparameters are retuned on validation only.
 
-| Model | Mean PR-AUC | Range across folds | Mean 10% precision | Mean 10% recall |
-|---|---:|---:|---:|---:|
-| Current gap ratio | 0.160 | 0.038–0.226 | 17.1% | 19.0% |
-| Logistic regression | 0.148 | 0.107–0.218 | 14.4% | 21.8% |
-| Decision tree | 0.110 | 0.057–0.156 | 14.4% | 21.8% |
-| Random forest | 0.161 | 0.051–0.272 | 18.1% | 20.8% |
+| Model | NIFTYBEES mean PR-AUC | SBI mean PR-AUC |
+|---|---:|---:|
+| Current gap ratio | 0.1600 | 0.1159 |
+| Logistic regression | 0.1463 | 0.1306 |
+| Decision tree | 0.1102 | 0.0978 |
+| Random forest | 0.1535 | 0.1225 |
 
-Performance falls relative to the current-NAV analysis, and the gap ratio and
-random forest become effectively tied. Timely official NAV availability is
-therefore a material operating assumption. The result does not justify an
-unchanged-ranking robustness claim.
+Gap-ratio performance falls on both funds; logistic regression leads the SBI delayed point ranking. No delayed-regime statistical dominance or actual historical delay frequency is established. Use script 31 and `Corrected_NAV_Delay_*.csv`; script 16 and its figures are retained only as superseded legacy evidence.
 
 ## Histogram gradient boosting
 

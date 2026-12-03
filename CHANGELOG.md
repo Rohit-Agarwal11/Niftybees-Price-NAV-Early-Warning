@@ -1,3 +1,9 @@
+## Phase 2 integration (2026-12-03)
+
+- Added scripts 28–34, corrected two-ETF delay evidence, paired SBI uncertainty and current-only workload sensitivity.
+- Introduced separate analytical rebuild, supplement and fast verification modes; legacy paper generators no longer overwrite the submission.
+- Updated reproducibility and fallback documentation; final paper replacement pending.
+
 # Changelog
 
 ## 2026-12-02 — Two-ETF external validation and capacity policy
@@ -61,3 +67,11 @@
   figures, model outputs and verification logs.
 - Added the final two-column paper, verified author emails and public repository
   URL.
+# 2026-12-03 — Phase 3 manuscript integration
+
+- Replaced the pre-supplement paper with a four-page, two-column manuscript using the verified two-ETF, paired-bootstrap, corrected NAV-delay and current-only workload evidence.
+- Added script 35 and paper-facing CSV/chart/JSON outputs with assertions for sample counts, headline PR-AUC values and operational queue counts.
+- Corrected stale NIFTYBEES source counts from the earlier PDF.
+- Added point-by-point reviewer response, rubric readiness audit and Phase 3 status document.
+- Added script 35 to every `run_all.py` mode; `--verify-only` passes all archived checks.
+

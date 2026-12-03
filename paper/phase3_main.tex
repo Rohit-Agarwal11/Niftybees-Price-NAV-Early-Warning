@@ -1,0 +1,325 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[a4paper,top=15mm,bottom=17mm,left=15mm,right=15mm,columnsep=6mm]{geometry}
+\usepackage{mathptmx}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{amsmath}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{balance}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{0pt}
+\setlength{\textfloatsep}{6pt plus 2pt minus 2pt}
+\setlength{\floatsep}{5pt plus 2pt minus 2pt}
+\setlength{\intextsep}{5pt plus 2pt minus 2pt}
+\captionsetup{font=footnotesize,labelfont=bf,skip=3pt}
+\titleformat{\section}{\bfseries\small\scshape}{\thesection.}{0.45em}{}
+\titleformat{\subsection}{\bfseries\small}{\thesubsection}{0.45em}{}
+\titlespacing*{\section}{0pt}{7pt}{3pt}
+\titlespacing*{\subsection}{0pt}{5pt}{2pt}
+\newcommand{\pr}{PR--AUC}
+\newcommand{\repo}{\url{https://github.com/Rohit-Agarwal11/Niftybees-Price-NAV-Early-Warning}}
+
+\begin{document}
+\twocolumn[
+\begin{center}
+{\LARGE\bfseries An Explainable Early-Warning System for ETF Price--NAV Dislocations:\\[2pt]
+A Leakage-Controlled Two-ETF Study\par}
+\vspace{6pt}
+{\normalsize Ansh Kotwal (B2026006), Anish Mayya (B2026005), Rohit Agarwal (B2026037)\par}
+{\small PGDM Big Data Analytics, Goa Institute of Management\par}
+{\small ansh.kotwal2026b@gim.ac.in; anish.mayya2026b@gim.ac.in; rohit.agarwal2026b@gim.ac.in\par}
+\vspace{5pt}
+\begin{minipage}{0.96\textwidth}
+\small
+\textbf{Abstract---}This study asks whether complex machine-learning classifiers improve next-trading-day warnings of abnormal exchange-traded-fund (ETF) price--net asset value (NAV) dislocations over a transparent rule. Official NSE market data, AMFI NAV, NIFTY~50 and India VIX are reconciled for NIFTYBEES and, as an external validation, SBI ETF Nifty~50 from January 2021 to 16 November 2026. An event occurs when the next session's absolute premium or discount exceeds a rolling 95th percentile computed from 252 complete observations and frozen at the prediction date. Each ETF provides 1,185 leakage-controlled forecasts; NIFTYBEES has 80 events and SBI has 75. Three purged expanding-window tests compare a current-gap-to-threshold ratio with logistic regression, a decision tree and a random forest. The ratio has the highest observed mean test \pr{} on both ETFs (0.233 and 0.189), but paired moving-block intervals establish superiority only over the tree. A current-information-only replay produces 213 ETF candidates on 145 review dates, with 31 captured events among 127 known events. Corrected delayed-NAV tests materially change the ranking: SBI logistic regression records the highest observed delayed mean, while no delayed-regime superiority is established. The result supports an explainable manual screening workflow, subject to workload drift, sparse validation, NAV-timing and execution-data limitations; it does not establish arbitrage profit or universal model superiority.
+
+\textbf{Index terms---}ETF, price--NAV dislocation, early warning, walk-forward validation, interpretable model, external validation.
+\end{minipage}
+\end{center}
+\vspace{7pt}
+]
+
+\section{Introduction and Objective}
+An ETF trades continuously while its official NAV is reported for an applicable date. Creation/redemption and arbitrage normally constrain premiums and discounts, but liquidity mismatch, inventory, price discovery and transaction costs can delay convergence \cite{petajisto,hilliard,rappoport}. Indian studies likewise document pricing and tracking inefficiency \cite{reddy,goel,shanmugham,tripathi,lakshmi,dahiya}. A monitoring desk therefore needs a short list of dates whose next-session price--NAV gap may be unusually large.
+
+The objective is to evaluate whether information available after the official date-$t$ NAV can warn of an abnormal absolute dislocation on the next actual NSE session. The output is a review priority for an investor, sponsor or risk-monitoring desk. It is not an order, a directional return forecast, or a profit estimate.
+
+The study makes four contributions. First, it turns the initial single-fund pilot into repeated purged tests on two independently sourced NIFTY~50 ETFs. Second, it treats a directly auditable ratio as a serious model rather than only a baseline. Third, it uses paired moving-block uncertainty and explicit sparse-tuning diagnostics. Fourth, it distinguishes completed-fold ranking from a deployable past-only cutoff and reports realized workload drift.
+
+\section{Related Work and Research Gap}
+Premiums, discounts and tracking error are established ETF phenomena \cite{petajisto,hilliard}. Liquidity conditions can affect ETF prices, volatility and arbitrage capacity \cite{bae,rappoport,bendavid,pan}. Indian evidence covers pricing efficiency, correction dynamics and tracking performance \cite{reddy,goel,shanmugham,tripathi,lakshmi,dahiya}. These studies motivate the variables and economic setting, but the reviewed literature does not combine post-NAV decision timing, an ETF-relative prospective label, repeated purged testing, a past-only capacity policy and a same-design external replication.
+
+Because positive events are rare, \pr{} is the primary ranking measure \cite{saito}. Interpretable models are valuable when a decision must be audited \cite{rudin}. Here, explainability primarily comes from the score
+\begin{equation}
+s_t=\frac{|100(P_t-NAV_t)/NAV_t|}{q_t},
+\end{equation}
+which states how large the current absolute gap is relative to its own trailing abnormality boundary. Logistic coefficients are a secondary explanation of a fitted comparator, not causal effects.
+
+\section{Data, Identity, and Timing}
+NSE security-level archives supply price, volume and deliverable-position fields \cite{nseprice}; AMFI supplies official NAV \cite{amfi}; NIFTY Indices supplies the benchmark \cite{niftyhist}; and NSE supplies India VIX \cite{vix}. Table~\ref{tab:data} summarizes the reconciled samples. Missing NAV and controls are not imputed. Complete-case filtering removes special-session mismatches and two India VIX source-zero anomalies. The 3.010\% NIFTYBEES gap on 4 June 2024 is retained and flagged, rather than silently winsorized.
+
+\begin{table}[t]
+\caption{Reconciled source and modelling samples}
+\label{tab:data}
+\centering\footnotesize
+\begin{tabular}{lrr}
+\toprule
+Item & NIFTYBEES & SBI ETF\\
+\midrule
+Market rows & 1,456 & 1,456\\
+Official NAV rows & 1,451 & 1,461\\
+Complete merged rows & 1,446 & 1,446\\
+Leakage-safe forecasts & 1,185 & 1,185\\
+Primary events & 80 & 75\\
+AMFI scheme code & 140084 & 135106\\
+ISIN & INF204KB14I2 & INF200KA1FS1\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Second-ETF identity reconciliation}
+SBI ETF Nifty~50 is linked by AMFI scheme code 135106 and ISIN INF200KA1FS1 \cite{sbischeme}. The source contains NSE symbol \texttt{SETFNIF50} through 29 October 2026 and \texttt{SBINIFTY50} from 30 October 2026. Both are mapped to one canonical fund only after the scheme and ISIN agree; the original symbol remains in the audit trail.
+
+\subsection{NAV availability and fallback}
+SEBI's mutual-fund disclosure framework generally specifies an 11 p.m. same-business-day NAV deadline for domestic schemes, subject to exceptions \cite{sebi}. The study did not obtain observation-level historical publication timestamps, so it treats this as a monitored operating assumption rather than proof that every NAV was on time.
+
+At deployment, the system records retrieval time in IST, applicable date, scheme code, ISIN and source. A valid current NAV invokes the primary score. If unavailable, the system uses the last verified complete NAV, labels the decision as fallback, flags NAV older than the preceding market session and requires manual review. Inconsistent or missing fallback inputs suppress the alert. Later NAV arrival creates an audit recomputation and never overwrites the original decision.
+
+\section{Prospective Methodology}
+\subsection{Leakage-controlled target}
+For close $P_t$ and official NAV $NAV_t$, let $d_t=100(P_t-NAV_t)/NAV_t$ and $a_t=|d_t|$. The threshold $q_t$ is the 95th percentile of exactly 252 complete $a$ observations ending at $t$. The prospective event is
+\begin{equation}
+y_{t+1}=\mathbf{1}(a_{t+1}>q_t).
+\end{equation}
+The next-session value cannot set its own threshold. A row enters modelling only after a full history exists, its next NSE session has a complete outcome, all predictors are available by the decision time, and the one forward-label interval overlapping a chronological boundary has been purged.
+
+\subsection{Predictors and models}
+Twenty-five date-$t$ or earlier predictors cover current and lagged dislocation, 5- and 20-day gap summaries, ETF/NAV/index returns, tracking-return difference, India VIX, volume, turnover, delivery, average trade value and intraday range. Scaling is learned inside the training fold.
+
+Comparators are historical prevalence, current absolute gap, previous-event persistence, L2 logistic regression, a bounded decision tree and a 400-tree random forest. Logistic $C$, tree depth/leaf/weight, and forest depth/leaf/feature/weight are selected on validation \pr{}, with Brier score as tie-breaker. Random seed 42 is fixed. A supplementary histogram gradient booster closes the original proposal's planned-model comparison; it is not used to revise the primary design.
+
+\subsection{Chronological tests and uncertainty}
+Training expands through the year before validation; the next year remains untouched test data. The 2026 fold therefore coincides with the fixed 2026 holdout rather than being an additional fourth test. Table~\ref{tab:folds} reports the validation and test events that govern how strongly tuning and evaluation can be interpreted.
+
+\begin{table}[t]
+\caption{Purged expanding-window audit}
+\label{tab:folds}
+\centering\scriptsize
+\begin{tabular}{llrrrr}
+\toprule
+Fund & Test & Val. $n$ & Val. ev. & Test $n$ & Test ev.\\
+\midrule
+NIFTYBEES & 2024 & 243 & 2 & 242 & 26\\
+ & 2025 & 242 & 26 & 246 & 5\\
+ & 2026 & 246 & 5 & 214 & 34\\
+SBI ETF & 2024 & 243 & 5 & 242 & 23\\
+ & 2025 & 242 & 23 & 246 & 7\\
+ & 2026 & 246 & 7 & 214 & 32\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The main comparisons pool the three untouched test folds but preserve paired dates. Two thousand circular moving-block bootstrap resamples are run at block lengths five and ten \cite{kunsch}. The reported interval is for the paired \pr{} difference, so both models see the same resampled outcomes. Calibration is assessed with Brier score, calibration slope/intercept and five-bin expected calibration error \cite{gneiting,niculescu}.
+
+\section{Results}
+\subsection{Two-ETF ranking}
+Table~\ref{tab:mean} and Fig.~\ref{fig:mean} show that the gap ratio has the highest observed mean test \pr{} on both ETFs. Its NIFTYBEES fold values are 0.293, 0.116 and 0.290; SBI values are 0.214, 0.064 and 0.290. It wins 2024 and 2026 on each fund. The weak 2025 ranks coincide with only five and seven test events.
+
+\begin{table}[t]
+\caption{Mean test \pr{} across 2024--2026}
+\label{tab:mean}
+\centering\footnotesize
+\begin{tabular}{lrr}
+\toprule
+Model & NIFTYBEES & SBI ETF\\
+\midrule
+Historical prevalence & .096 & .091\\
+Current absolute gap & .218 & .180\\
+\textbf{Current gap ratio} & \textbf{.233} & \textbf{.189}\\
+Previous-event persistence & .154 & .117\\
+Logistic regression & .169 & .128\\
+Decision tree & .156 & .106\\
+Random forest & .184 & .128\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../figures/Phase3_Two_ETF_PR_AUC.pdf}
+\caption{The transparent ratio preserves its observed mean ranking on the independently sourced second ETF.}
+\label{fig:mean}
+\end{figure}
+
+The gradient booster records mean NIFTYBEES \pr{} 0.145 (folds 0.185, 0.037 and 0.212), below both the ratio and random forest. Adding this model therefore does not change the main result.
+
+\subsection{Paired dependent-data uncertainty}
+Table~\ref{tab:paired} prevents the observed ranking from being overstated. At block length five, the ratio's mean advantage excludes zero only against the tree for each ETF. The conclusion is unchanged at block length ten. The study therefore supports robustness against this bounded-tree comparator, not universal superiority over logistic regression or random forest.
+
+\begin{table}[t]
+\caption{Paired block-bootstrap differences, block length 5}
+\label{tab:paired}
+\centering\scriptsize
+\begin{tabular}{llrrr}
+\toprule
+Fund & Ratio minus & Diff. & 95\% low & 95\% high\\
+\midrule
+NIFTYBEES & Logistic & .064 & -.012 & .164\\
+ & Tree & .078 & .019 & .168\\
+ & Forest & .049 & -.024 & .128\\
+SBI ETF & Logistic & .061 & -.064 & .143\\
+ & Tree & .083 & .026 & .171\\
+ & Forest & .061 & -.008 & .130\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Ex-ante cutoffs and capacity}
+The equal-budget top-decile analysis ranks a completed test fold and is retained only as a common-capacity diagnostic. A deployable adaptive policy instead compares each date's score with the empirical 90th percentile of the most recent up to 252 scores strictly preceding that decision. Outcomes never update the cutoff.
+
+For NIFTYBEES, the adaptive ratio alerts on 108 of 702 dates (15.4\%), captures 29 of 65 events, and has 26.9\% precision. Its annual alert rates are 20.7\%, 3.7\% and 22.9\%, exposing workload drift rather than promising a fixed 10\% workload. SBI generates 102 alerts, 21 true positives, 20.6\% precision and 33.9\% recall.
+
+The two-ETF desk first applies each fund's own past-only cutoff. When both qualify, it reviews the larger current-score-to-past-cutoff ratio and caps work at one ETF per date. The strict current-information replay in Table~\ref{tab:queue} includes outcomes that are unknown at the sample boundary: 213 candidates become 145 review dates, of which two have unknown outcomes. Among 143 known reviewed outcomes, 31 are events (21.7\% precision); the queue captures 31 of 127 known events (24.4\% recall). These counts supersede the labelled-sample-only 210/142 queue when describing live workload.
+
+\begin{table}[t]
+\caption{Current-information-only two-ETF queue}
+\label{tab:queue}
+\centering\scriptsize
+\begin{tabular}{lrrrrrr}
+\toprule
+Year & Scores & Cand. & Reviews & Caught & Prec. & Recall\\
+\midrule
+2024 & 492 & 97 & 72 & 16 & .225 & .327\\
+2025 & 496 & 18 & 15 & 1 & .067 & .083\\
+2026 & 430 & 98 & 58 & 14 & .246 & .212\\
+All & 1,418 & 213 & 145 & 31 & .217 & .244\\
+\bottomrule
+\end{tabular}
+\vspace{1pt}
+\parbox{.96\columnwidth}{\scriptsize Precision excludes two reviewed ETF-date outcomes unknown at the data boundary; recall uses 127 known ETF events.}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../figures/Phase3_Current_Only_Workload.pdf}
+\caption{Candidates and realized one-review-per-date workload drift substantially by year.}
+\label{fig:work}
+\end{figure}
+
+\subsection{NAV-delay stress test}
+The corrected fallback scenario keeps date-$t$ market data but replaces NAV-dependent inputs with the preceding verified complete NAV. It preserves the ETF-minus-NIFTY tracking-return feature, flags five rows per ETF where NAV is older than the preceding market session, freezes the normal-NAV outcome definition and retunes classifiers on validation only.
+
+\begin{table}[t]
+\caption{Mean \pr{} with preceding complete NAV}
+\label{tab:delay}
+\centering\footnotesize
+\begin{tabular}{lrr}
+\toprule
+Model & NIFTYBEES & SBI ETF\\
+\midrule
+Current gap ratio & .160 & .116\\
+Logistic regression & .146 & \textbf{.131}\\
+Decision tree & .110 & .098\\
+Random forest & .154 & .122\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Figure~\ref{fig:delay} shows material degradation for the gap ratio on both funds. Logistic regression has the highest observed SBI delayed mean, but this is a stress scenario with small event counts; no delayed-regime dominance or historical delay frequency is established. Actual publication records are required to estimate how often fallback would have been invoked.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{../figures/Phase3_NAV_Delay_Stress.pdf}
+\caption{Corrected preceding-NAV stress results. ``Current NAV'' is the primary post-publication design; ``delayed NAV'' is the operational fallback scenario.}
+\label{fig:delay}
+\end{figure}
+
+\subsection{Sparse tuning, calibration, and explanation}
+Tuning is fragile when validation positives are few. With two NIFTYBEES validation events before the 2024 test, 12 of 36 forest configurations are within 0.01 \pr{} of the selected configuration and three tie exactly. With five events before 2026, three of four logistic settings are within 0.01. Selected hyperparameters are therefore frozen procedural choices, not precisely identified optima.
+
+In the 2026 NIFTYBEES holdout, logistic regression has Brier score 0.134, versus 0.152 for the tree and 0.162 for the forest, but its calibration slope is 0.355. The probabilities are not sufficiently stable for an automated trading decision.
+
+The 2026 logistic model ($C=0.1$) gives its largest standardized coefficients to turnover (+0.389), one-day VIX change (-0.245), VIX level (+0.216), delivery (+0.174) and lagged dislocation (+0.136). This does not contradict ablation: a coefficient's rank in one regularized fit is not out-of-sample incremental value, and weights shift across folds. The gap ratio ranks first in the 2024 and 2025 logistic fits; selected $C$ changes from 0.01 to 10 to 0.1. For logistic regression, mean \pr{} is 0.153 with gap history, 0.195 after adding market-stress variables, 0.150 after adding liquidity variables instead, and 0.169 with all 25 predictors.
+
+\subsection{Label and magnitude sensitivity}
+Under a rolling 97.5th-percentile label, the forest exceeds the ratio by only 0.002 mean \pr{}; the 2025 test fold has one event under that label, so the difference is treated as noise. Fixed 0.50\% and 1.00\% labels are too sparse for the predeclared folds.
+
+At a retrospective equal 10\% review budget, alerted NIFTYBEES dates have a mean next-session absolute gap of 18.49 basis points versus 12.49 for non-alerted dates. The 6.00-basis-point difference has a stratified 95\% bootstrap interval of 2.84--9.45. This is a difference in absolute dislocation magnitude, not a return, alpha, or executable profit.
+
+\section{Discussion}
+The strongest reproducible result is modest but useful: a transparent, ETF-relative gap ratio has the highest observed mean rank on two broad-market ETFs, and tested complexity does not reliably improve it. Replication under a second issuer strengthens external validity beyond a single-fund status report. The paired intervals, however, show that the data do not distinguish the ratio reliably from logistic regression or random forest.
+
+Operational evidence changes the interpretation. A completed-year top-decile table answers a ranking question at equal capacity; it cannot be deployed. Past-only cutoffs are deployable, but their realized alert rates drift. The contemporaneous queue gives the desk a hard one-review-per-date capacity rule and makes unknown boundary outcomes explicit. NAV delay can also change the ranking, so release logging and fallback labels are part of the model, not merely data engineering.
+
+Both funds track the same broad index and are comparatively liquid. The study does not establish transfer to sectoral, thematic, debt, commodity, international or illiquid ETFs. It also omits bid--ask spreads, order-book depth, market impact, creation-unit constraints, authorized-participant inventory and executable prices. Historical observation-level NAV publication times were unavailable. These limits preclude claims about arbitrage profit and constrain causal or universal statements.
+
+\section{Reproducibility and Responsible AI}
+The public repository is \repo. Pinned dependencies, seed 42, immutable source downloads, manifests, row-level predictions, fold outputs and a single runner are included. Exact results require the pinned versions; a full retuning run can take tens of minutes on a typical laptop. The fast verification mode checks archived outputs and Phase~3 assertions.
+
+Table~\ref{tab:map} maps central claims to machine-readable evidence. Source data redistribution must follow the applicable NSE/AMFI terms; if redistribution is not permitted, users should obtain official files using the documented access steps and reproduce aggregates locally.
+
+\begin{table}[t]
+\caption{Manuscript-to-output reproduction map}
+\label{tab:map}
+\centering\scriptsize
+\begin{tabular}{p{.20\columnwidth}p{.72\columnwidth}}
+\toprule
+Claim & Repository evidence\\
+\midrule
+Tables I--III & \texttt{*Data*Audit.json}, \texttt{Phase3\_Fold\_Audit.csv}, \texttt{Phase3\_Mean\_PR\_AUC.csv}\\
+Paired CIs & \texttt{ETF\_Paired\_PR\_AUC\_Differences.csv}; \texttt{SBI\_Paired\_Bootstrap\_Results.csv}\\
+Queue & \texttt{Current\_Only\_Workload\_*}\\
+NAV delay & \texttt{Corrected\_NAV\_Delay\_*}\\
+Tuning & \texttt{ETF\_Tuning\_Sensitivity.csv}\\
+Calibration & \texttt{ETF\_Temporal\_Shift\_Calibration.csv}\\
+Phase 3 audit & \texttt{Phase3\_Evidence\_Audit.json}\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Generative AI assisted literature discovery, code drafting, language editing and formatting. The authors independently reviewed the cited source records, reconciled fund identities, executed and checked the workflow, verified reported values against saved outputs, and approved the submitted interpretation. The authors remain responsible for the design, claims and errors.
+
+\section{Conclusion}
+Across two independently sourced NIFTY~50 ETFs, the current absolute gap divided by its trailing abnormality threshold is the strongest observed mean ranker among the tested primary models. Paired evidence establishes superiority only over the bounded tree, and a delayed-NAV stress test changes the SBI ordering. Past-only thresholds and a one-review-per-date queue convert the ranking exercise into an auditable monitoring workflow while revealing workload drift. The appropriate conclusion is therefore an explainable manual early-warning system with explicit timing, capacity and uncertainty controls, not an automated trading strategy.
+
+\section*{Appendix: Operational and Reproduction Protocol}
+For each ETF-date, the audit record retains scheme, ISIN, source, retrieval time, applicable NAV date, current/fallback status, score, past-only cutoff, candidate flag, cross-ETF priority and final decision. Outcomes are appended only after the next session. To reproduce the evidence, install \texttt{requirements.txt}; run \texttt{python run\_all.py --verify-only} for archived assertions, \texttt{--supplement-only} for the review supplement, or the unqualified command for full retuning. Script~35 creates the paper-facing tables, charts and JSON audit. The post-current-NAV forecast remains the primary design; preceding-NAV results are a fallback stress test, retrospective budgets are ranking diagnostics, and current-only outputs describe feasible operation.
+
+\balance
+\begin{thebibliography}{99}\footnotesize
+\bibitem{petajisto} A. Petajisto, ``Inefficiencies in the Pricing of Exchange-Traded Funds,'' \emph{Financial Analysts Journal}, vol. 73, no. 1, pp. 24--54, 2017, doi:10.2469/faj.v73.n1.7.
+\bibitem{hilliard} J. Hilliard, ``Premiums and discounts in ETFs: An analysis of the arbitrage mechanism in domestic and international funds,'' \emph{Global Finance Journal}, vol. 25, no. 2, pp. 90--107, 2014.
+\bibitem{rappoport} D. E. Rappoport and T. Tuzun, ``Arbitrage and Liquidity: Evidence from a Panel of Exchange Traded Funds,'' FEDS 2020-097, 2020, doi:10.17016/FEDS.2020.097.
+\bibitem{reddy} Y. V. Reddy and P. Dhabolkar, ``Pricing Efficiency of Exchange Traded Funds in India,'' \emph{Organizations and Markets in Emerging Economies}, vol. 11, no. 1, pp. 244--268, 2020.
+\bibitem{goel} G. Goel and E. Ahluwalia, ``Do pricing efficiencies in Indian equity ETF market impact its performance?'' \emph{Global Finance Journal}, vol. 49, 100654, 2021.
+\bibitem{shanmugham} R. Shanmugham and Zabiulla, ``Pricing Efficiency of Nifty BeES in Bullish and Bearish Markets,'' \emph{Global Business Review}, vol. 13, no. 1, pp. 109--121, 2012.
+\bibitem{tripathi} V. Tripathi and A. Sethi, ``An Evaluation of the Tracking Performance of Exchange Traded Funds (ETFs): The Case of Indian Index ETFs,'' \emph{Vision}, vol. 26, no. 3, pp. 339--350, 2022.
+\bibitem{lakshmi} V. D. M. V. Lakshmi, ``Do Exchange Traded Funds in India Have Tracking and Pricing Efficiency?'' \emph{Advances in Decision Sciences}, vol. 26, no. 2, pp. 1--25, 2022.
+\bibitem{dahiya} M. Dahiya and D. P. Warne, ``Arbitrage opportunities in exchange traded funds: evidence from Nippon Life India Asset Management Limited,'' \emph{International Journal of Diplomacy and Economy}, vol. 12, no. 2, pp. 219--233, 2026.
+\bibitem{bae} K. Bae and D. Kim, ``Liquidity risk and exchange-traded fund returns, variances, and tracking errors,'' \emph{Journal of Financial Economics}, vol. 138, no. 1, pp. 222--253, 2020.
+\bibitem{bendavid} I. Ben-David, F. Franzoni, and R. Moussawi, ``Do ETFs Increase Volatility?'' \emph{Journal of Finance}, vol. 73, no. 6, pp. 2471--2535, 2018.
+\bibitem{pan} K. Pan and Y. Zeng, ``ETF Arbitrage Under Liquidity Mismatch,'' SSRN Working Paper 2895478, 2019.
+\bibitem{saito} T. Saito and M. Rehmsmeier, ``The Precision--Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets,'' \emph{PLOS ONE}, vol. 10, no. 3, e0118432, 2015.
+\bibitem{rudin} C. Rudin, ``Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead,'' \emph{Nature Machine Intelligence}, vol. 1, pp. 206--215, 2019.
+\bibitem{nseprice} National Stock Exchange of India, ``Security-wise Price, Volume and Deliverable Position Data,'' \url{https://www.nseindia.com/report-detail/eq_security}.
+\bibitem{amfi} Association of Mutual Funds in India, ``Historical NAV,'' \url{https://www.amfiindia.com/net-asset-value/nav-history}.
+\bibitem{niftyhist} NSE Indices, ``Historical Index Reports,'' \url{https://www.niftyindices.com/reports/historical-data}.
+\bibitem{vix} National Stock Exchange of India, ``Historical India VIX Data,'' \url{https://www.nseindia.com/reports-indices-historical-vix}.
+\bibitem{sbischeme} AMFI, ``Scheme Summary Document: SBI ETF Nifty 50,'' scheme code 135106, ISIN INF200KA1FS1.
+\bibitem{sebi} Securities and Exchange Board of India, \emph{Master Circular for Mutual Funds}, NAV disclosure timelines, 20 March 2026.
+\bibitem{kunsch} H. R. Künsch, ``The Jackknife and the Bootstrap for General Stationary Observations,'' \emph{Annals of Statistics}, vol. 17, no. 3, pp. 1217--1241, 1989.
+\bibitem{gneiting} T. Gneiting and A. E. Raftery, ``Strictly proper scoring rules, prediction, and estimation,'' \emph{JASA}, vol. 102, no. 477, pp. 359--378, 2007.
+\bibitem{niculescu} A. Niculescu-Mizil and R. Caruana, ``Predicting good probabilities with supervised learning,'' in \emph{Proc. ICML}, pp. 625--632, 2005.
+\end{thebibliography}
+
+\end{document}

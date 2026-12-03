@@ -42,7 +42,7 @@ universal classifier inferiority.
 
 ## Past-only capacity policy
 
-The adaptive policy uses the empirical 90th percentile of each ETF's 252 most
+The adaptive policy uses the empirical 90th percentile of each ETF's up to 252 most
 recent scores observed before the prediction date. SBI ETF produces 102 alerts,
 21 true positives, 20.6% precision and 33.9% recall.
 
@@ -63,3 +63,5 @@ than a fixed-capacity guarantee.
 - `outputs/SBINIFTY50_Data_Preparation_Audit.json`: row and identity audit.
 - `outputs/SBINIFTY50_Walk_Forward_Metrics.csv`: fold-level results.
 - `outputs/Multi_ETF_One_Review_Per_Day_Queue.csv`: auditable selected dates.
+
+Supplementary SBI paired uncertainty uses 2,000 valid circular-block resamples per block length (5 and 10); only gap ratio versus decision tree excludes zero in both individual 95% intervals. Corrected delayed-NAV means are 0.1159 gap ratio, 0.1306 logistic, 0.0978 tree and 0.1225 forest. See scripts 28 and 31.

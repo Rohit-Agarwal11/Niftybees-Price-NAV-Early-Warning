@@ -1,0 +1,3 @@
+61075d5b2a92fdeb06d49aceb31db8b130f351552caa571c2325a3c1f514a291  paper/main.pdf
+2e9d34ff95be2edbb06a3f8e9c38422653f38f5c02176fc7b8d3c5c13746f616  ../ETF_Phase3_Overleaf.zip
+9604f43429188f96911791ec2fd1c35f42d835d918e2d49344abe61ed2d86481  ../ETF_Phase3_Complete_Repository.zip

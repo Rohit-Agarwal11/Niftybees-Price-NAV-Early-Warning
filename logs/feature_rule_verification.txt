@@ -1,0 +1,2 @@
+PASS ETF: 1185 labels, 29625 predictors, 2808 independently recalculated transparent-rule cutoffs, 7020 alert decisions.
+PASS SBINIFTY50: 1185 labels, 29625 predictors, 2808 independently recalculated transparent-rule cutoffs, 7020 alert decisions.

@@ -1,0 +1,11 @@
+PASS: candidate flags, queue selections and counts (1404, 210, 142, 68, 127, 31)
+Fold 1, Logistic Regression: 1/4 near-best; 1 tied
+Fold 1, Decision Tree: 1/24 near-best; 1 tied
+Fold 1, Random Forest: 3/36 near-best; 2 tied
+Fold 2, Logistic Regression: 1/4 near-best; 1 tied
+Fold 2, Decision Tree: 13/24 near-best; 1 tied
+Fold 2, Random Forest: 2/36 near-best; 2 tied
+Fold 3, Logistic Regression: 1/4 near-best; 1 tied
+Fold 3, Decision Tree: 4/24 near-best; 1 tied
+Fold 3, Random Forest: 4/36 near-best; 1 tied
+PASS: SBI tuning-grid sensitivity

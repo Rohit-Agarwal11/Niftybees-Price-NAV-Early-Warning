@@ -1,0 +1,612 @@
+
+=== Running 01_merge_and_audit_data.py  ===
+{'master_rows': 1456, 'complete_rows': 1446, 'first': '2021-01-01', 'last': '2026-11-16'}
+
+=== Running 02_build_leakage_safe_dataset.py  ===
+{
+  "input_rows": 1456,
+  "complete_rows": 1446,
+  "model_rows_after_purge": 1185,
+  "first_prediction_date": "2022-01-11",
+  "last_prediction_date": "2026-11-13",
+  "first_target_date": "2022-01-12",
+  "last_target_date": "2026-11-16",
+  "primary_events": 80,
+  "primary_event_rate_pct": 6.751054852320674,
+  "purged_boundary_rows": 2,
+  "all_checks_passed": true,
+  "split_summary": [
+    {
+      "Chronological_Split": "Train",
+      "Observations": "725",
+      "First_Prediction_Date": "2022-01-11",
+      "Last_Prediction_Date": "2024-12-27",
+      "First_Target_Date": "2022-01-12",
+      "Last_Target_Date": "2024-12-30",
+      "Abnormal_Events": "41",
+      "Above_0_50_Pct": "4",
+      "Above_1_00_Pct": "2",
+      "Abnormal_Event_Rate_Pct": "5.655172413793103"
+    },
+    {
+      "Chronological_Split": "Validation",
+      "Observations": "246",
+      "First_Prediction_Date": "2024-12-31",
+      "Last_Prediction_Date": "2025-12-29",
+      "First_Target_Date": "2025-01-01",
+      "Last_Target_Date": "2025-12-30",
+      "Abnormal_Events": "5",
+      "Above_0_50_Pct": "0",
+      "Above_1_00_Pct": "0",
+      "Abnormal_Event_Rate_Pct": "2.0325203252032518"
+    },
+    {
+      "Chronological_Split": "Test",
+      "Observations": "214",
+      "First_Prediction_Date": "2025-12-31",
+      "Last_Prediction_Date": "2026-11-13",
+      "First_Target_Date": "2026-01-01",
+      "Last_Target_Date": "2026-11-16",
+      "Abnormal_Events": "34",
+      "Above_0_50_Pct": "8",
+      "Above_1_00_Pct": "0",
+      "Abnormal_Event_Rate_Pct": "15.887850467289718"
+    },
+    {
+      "Chronological_Split": "Total",
+      "Observations": "1185",
+      "First_Prediction_Date": "2022-01-11",
+      "Last_Prediction_Date": "2026-11-13",
+      "First_Target_Date": "2022-01-12",
+      "Last_Target_Date": "2026-11-16",
+      "Abnormal_Events": "80",
+      "Above_0_50_Pct": "12",
+      "Above_1_00_Pct": "2",
+      "Abnormal_Event_Rate_Pct": "6.751054852320674"
+    }
+  ],
+  "model_csv": "data/processed/ETF_Modeling_Dataset_Leakage_Safe_2021_to_2026.csv",
+  "audit_xlsx": "outputs/ETF_Label_and_Leakage_Audit_2021_to_2026.xlsx"
+}
+
+=== Running 03_train_and_evaluate_models.py  ===
+{
+  "selected_model": "Random Forest",
+  "best_parameters": {
+    "Logistic Regression": "C=0.1",
+    "Decision Tree": "depth=5; leaf=25; weight=None",
+    "Random Forest": "depth=5; leaf=5; max_features=0.5; weight=balanced_subsample"
+  },
+  "validation_metrics": [
+    {
+      "Model": "Historical Prevalence",
+      "PR_AUC": 0.02032520325203252,
+      "Brier_Score": 0.021224450180292523,
+      "ECE_5_Bins": 0.036226520885898526
+    },
+    {
+      "Model": "Current Gap Rule",
+      "PR_AUC": 0.11593063408156237,
+      "Brier_Score": NaN,
+      "ECE_5_Bins": NaN
+    },
+    {
+      "Model": "Logistic Regression",
+      "PR_AUC": 0.13381120495270118,
+      "Brier_Score": 0.028286921016903662,
+      "ECE_5_Bins": 0.09242059719655717
+    },
+    {
+      "Model": "Decision Tree",
+      "PR_AUC": 0.1341540507551329,
+      "Brier_Score": 0.01911085985217658,
+      "ECE_5_Bins": 0.019374345576194302
+    },
+    {
+      "Model": "Random Forest",
+      "PR_AUC": 0.276138147566719,
+      "Brier_Score": 0.03731110407672777,
+      "ECE_5_Bins": 0.11140316225664973
+    }
+  ],
+  "test_metrics": [
+    {
+      "Model": "Historical Prevalence",
+      "PR_AUC": 0.1588785046728972,
+      "Brier_Score": 0.14410689544045246,
+      "ECE_5_Bins": 0.10232678053496615
+    },
+    {
+      "Model": "Current Gap Rule",
+      "PR_AUC": 0.29037586676660054,
+      "Brier_Score": NaN,
+      "ECE_5_Bins": NaN
+    },
+    {
+      "Model": "Logistic Regression",
+      "PR_AUC": 0.26747777246755206,
+      "Brier_Score": 0.13350751359220472,
+      "ECE_5_Bins": 0.07924695499442197
+    },
+    {
+      "Model": "Decision Tree",
+      "PR_AUC": 0.20616698663409375,
+      "Brier_Score": 0.1520701208270731,
+      "ECE_5_Bins": 0.09426384986293401
+    },
+    {
+      "Model": "Random Forest",
+      "PR_AUC": 0.20198635849779667,
+      "Brier_Score": 0.1618551920498899,
+      "ECE_5_Bins": 0.11820048163860618
+    }
+  ],
+  "test_budget": [
+    {
+      "Model": "Current Gap Rule",
+      "Split": "Test",
+      "Budget_Pct": 10.0,
+      "Alerts": 22,
+      "True_Positives": 8,
+      "Precision_at_Budget": 0.36363636363636365,
+      "Recall_at_Budget": 0.23529411764705882
+    },
+    {
+      "Model": "Logistic Regression",
+      "Split": "Test",
+      "Budget_Pct": 10.0,
+      "Alerts": 22,
+      "True_Positives": 7,
+      "Precision_at_Budget": 0.3181818181818182,
+      "Recall_at_Budget": 0.20588235294117646
+    },
+    {
+      "Model": "Decision Tree",
+      "Split": "Test",
+      "Budget_Pct": 10.0,
+      "Alerts": 22,
+      "True_Positives": 5,
+      "Precision_at_Budget": 0.22727272727272727,
+      "Recall_at_Budget": 0.14705882352941177
+    },
+    {
+      "Model": "Random Forest",
+      "Split": "Test",
+      "Budget_Pct": 10.0,
+      "Alerts": 22,
+      "True_Positives": 4,
+      "Precision_at_Budget": 0.18181818181818182,
+      "Recall_at_Budget": 0.11764705882352941
+    }
+  ]
+}
+
+=== Running 07_walk_forward_validation.py  ===
+{
+  "fold_audit": [
+    {
+      "Fold": "Fold 1",
+      "Train_Target_End": "2022-12-31",
+      "Validation_Year": 2023,
+      "Test_Year": 2024,
+      "Train_Rows": 238,
+      "Train_Events": 13,
+      "Validation_Rows": 243,
+      "Validation_Events": 2,
+      "Test_Rows": 242,
+      "Test_Events": 26,
+      "Purged_Train_Boundary_Rows": 1,
+      "Purged_Validation_Boundary_Rows": 1,
+      "Feasible": true,
+      "Reason": "",
+      "Selected_Classifier": "Random Forest",
+      "Best_Parameters": {
+        "Logistic Regression": "C=0.01",
+        "Decision Tree": "depth=3; leaf=10; weight=balanced",
+        "Random Forest": "depth=5; leaf=20; max_features=sqrt; weight=None"
+      }
+    },
+    {
+      "Fold": "Fold 2",
+      "Train_Target_End": "2023-12-31",
+      "Validation_Year": 2024,
+      "Test_Year": 2025,
+      "Train_Rows": 482,
+      "Train_Events": 15,
+      "Validation_Rows": 242,
+      "Validation_Events": 26,
+      "Test_Rows": 246,
+      "Test_Events": 5,
+      "Purged_Train_Boundary_Rows": 1,
+      "Purged_Validation_Boundary_Rows": 0,
+      "Feasible": true,
+      "Reason": "",
+      "Selected_Classifier": "Random Forest",
+      "Best_Parameters": {
+        "Logistic Regression": "C=10.0",
+        "Decision Tree": "depth=3; leaf=50; weight=balanced",
+        "Random Forest": "depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample"
+      }
+    },
+    {
+      "Fold": "Fold 3",
+      "Train_Target_End": "2024-12-31",
+      "Validation_Year": 2025,
+      "Test_Year": 2026,
+      "Train_Rows": 725,
+      "Train_Events": 41,
+      "Validation_Rows": 246,
+      "Validation_Events": 5,
+      "Test_Rows": 214,
+      "Test_Events": 34,
+      "Purged_Train_Boundary_Rows": 0,
+      "Purged_Validation_Boundary_Rows": 0,
+      "Feasible": true,
+      "Reason": "",
+      "Selected_Classifier": "Random Forest",
+      "Best_Parameters": {
+        "Logistic Regression": "C=0.1",
+        "Decision Tree": "depth=5; leaf=25; weight=None",
+        "Random Forest": "depth=5; leaf=5; max_features=0.5; weight=balanced_subsample"
+      }
+    }
+  ],
+  "test_stability_summary": [
+    {
+      "Model": "Current Absolute Gap",
+      "Folds": 3,
+      "Mean_PR_AUC": 0.21767409963880582,
+      "SD_PR_AUC": 0.0810681255353076,
+      "Minimum_PR_AUC": 0.12528140821853292,
+      "Maximum_PR_AUC": 0.27689864195849123,
+      "Mean_Precision_at_10Pct": 0.22424242424242424,
+      "Mean_Recall_at_10Pct": 0.2947209653092006,
+      "Mean_Lift_at_10Pct": 2.8770130261894966,
+      "Fold_Wins": 1
+    },
+    {
+      "Model": "Current Gap Ratio",
+      "Folds": 3,
+      "Mean_PR_AUC": 0.23326676949033884,
+      "SD_PR_AUC": 0.10162803202510524,
+      "Minimum_PR_AUC": 0.11593063408156237,
+      "Maximum_PR_AUC": 0.2934938076228536,
+      "Mean_Precision_at_10Pct": 0.2678787878787879,
+      "Mean_Recall_at_10Pct": 0.32714932126696833,
+      "Mean_Lift_at_10Pct": 3.1918464280817225,
+      "Fold_Wins": 2
+    },
+    {
+      "Model": "Decision Tree",
+      "Folds": 3,
+      "Mean_PR_AUC": 0.1555390365499434,
+      "SD_PR_AUC": 0.05303541242976258,
+      "Minimum_PR_AUC": 0.10038611088452022,
+      "Maximum_PR_AUC": 0.20616698663409375,
+      "Mean_Precision_at_10Pct": 0.20909090909090908,
+      "Mean_Recall_at_10Pct": 0.39260935143288084,
+      "Mean_Lift_at_10Pct": 3.845442479089538,
+      "Fold_Wins": 0
+    },
+    {
+      "Model": "Historical Prevalence",
+      "Folds": 3,
+      "Mean_PR_AUC": 0.09554724148461845,
+      "SD_PR_AUC": 0.0700378271509117,
+      "Minimum_PR_AUC": 0.02032520325203252,
+      "Maximum_PR_AUC": 0.1588785046728972,
+      "Mean_Precision_at_10Pct": 0.09554724148461845,
+      "Mean_Recall_at_10Pct": 0.10257851323396218,
+      "Mean_Lift_at_10Pct": 1.0,
+      "Fold_Wins": 0
+    },
+    {
+      "Model": "Logistic Regression",
+      "Folds": 3,
+      "Mean_PR_AUC": 0.16925680507706298,
+      "SD_PR_AUC": 0.12005771895065685,
+      "Minimum_PR_AUC": 0.035421253938397235,
+      "Maximum_PR_AUC": 0.26747777246755206,
+      "Mean_Precision_at_10Pct": 0.18606060606060604,
+      "Mean_Recall_at_10Pct": 0.1455505279034691,
+      "Mean_Lift_at_10Pct": 1.4121733168791994,
+      "Fold_Wins": 0
+    },
+    {
+      "Model": "Previous Event Persistence",
+      "Folds": 3,
+      "Mean_PR_AUC": 0.15385860616070396,
+      "SD_PR_AUC": 0.08528629969625323,
+      "Minimum_PR_AUC": 0.05626016260162603,
+      "Maximum_PR_AUC": 0.2140446965621791,
+      "Mean_Precision_at_10Pct": 0.27939393939393936,
+      "Mean_Recall_at_10Pct": 0.39683257918552034,
+      "Mean_Lift_at_10Pct": 3.8765835732894556,
+      "Fold_Wins": 0
+    },
+    {
+      "Model": "Random Forest",
+      "Folds": 3,
+      "Mean_PR_AUC": 0.1842833685680513,
+      "SD_PR_AUC": 0.09977410978550491,
+      "Minimum_PR_AUC": 0.07684269522060722,
+      "Maximum_PR_AUC": 0.27402105198575005,
+      "Mean_Precision_at_10Pct": 0.18060606060606063,
+      "Mean_Recall_at_10Pct": 0.2622926093514329,
+      "Mean_Lift_at_10Pct": 2.5621796242972716,
+      "Fold_Wins": 0
+    }
+  ]
+}
+
+=== Running 08_block_bootstrap_uncertainty.py  ===
+{
+  "primary_mean_intervals": [
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Historical Prevalence",
+      "Metric": "PR_AUC",
+      "Observed": 0.09554724148461845,
+      "CI_Lower_95Pct": 0.07021213806213909,
+      "CI_Upper_95Pct": 0.12219312454381977,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Historical Prevalence",
+      "Metric": "Precision_at_10Pct",
+      "Observed": 0.09554724148461845,
+      "CI_Lower_95Pct": 0.07021213806213909,
+      "CI_Upper_95Pct": 0.12219312454381977,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Historical Prevalence",
+      "Metric": "Recall_at_10Pct",
+      "Observed": 0.10257851323396218,
+      "CI_Lower_95Pct": 0.10257851323396218,
+      "CI_Upper_95Pct": 0.10257851323396218,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Current Absolute Gap",
+      "Metric": "PR_AUC",
+      "Observed": 0.21767409963880582,
+      "CI_Lower_95Pct": 0.1447406392747966,
+      "CI_Upper_95Pct": 0.33032708604412886,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Current Absolute Gap",
+      "Metric": "Precision_at_10Pct",
+      "Observed": 0.22424242424242424,
+      "CI_Lower_95Pct": 0.12,
+      "CI_Upper_95Pct": 0.31762121212121186,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Current Absolute Gap",
+      "Metric": "Recall_at_10Pct",
+      "Observed": 0.2947209653092006,
+      "CI_Lower_95Pct": 0.12697716513505986,
+      "CI_Upper_95Pct": 0.46176188973063953,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Current Gap Ratio",
+      "Metric": "PR_AUC",
+      "Observed": 0.23326676949033884,
+      "CI_Lower_95Pct": 0.15985034394457917,
+      "CI_Upper_95Pct": 0.3491891238935707,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Current Gap Ratio",
+      "Metric": "Precision_at_10Pct",
+      "Observed": 0.2678787878787879,
+      "CI_Lower_95Pct": 0.16363636363636366,
+      "CI_Upper_95Pct": 0.3721212121212121,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Current Gap Ratio",
+      "Metric": "Recall_at_10Pct",
+      "Observed": 0.32714932126696833,
+      "CI_Lower_95Pct": 0.16160955859616574,
+      "CI_Upper_95Pct": 0.5168903318903315,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Previous Event Persistence",
+      "Metric": "PR_AUC",
+      "Observed": 0.15385860616070393,
+      "CI_Lower_95Pct": 0.09920117438112176,
+      "CI_Upper_95Pct": 0.23502858820525158,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Previous Event Persistence",
+      "Metric": "Precision_at_10Pct",
+      "Observed": 0.27939393939393936,
+      "CI_Lower_95Pct": 0.12904545454545455,
+      "CI_Upper_95Pct": 0.33636363636363636,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Previous Event Persistence",
+      "Metric": "Recall_at_10Pct",
+      "Observed": 0.39683257918552034,
+      "CI_Lower_95Pct": 0.13006818468127992,
+      "CI_Upper_95Pct": 0.41350694444444425,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Logistic Regression",
+      "Metric": "PR_AUC",
+      "Observed": 0.16925680507706298,
+      "CI_Lower_95Pct": 0.11958231341098798,
+      "CI_Upper_95Pct": 0.24969776724497328,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Logistic Regression",
+      "Metric": "Precision_at_10Pct",
+      "Observed": 0.18606060606060604,
+      "CI_Lower_95Pct": 0.08363636363636363,
+      "CI_Upper_95Pct": 0.26610606060606035,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Logistic Regression",
+      "Metric": "Recall_at_10Pct",
+      "Observed": 0.1455505279034691,
+      "CI_Lower_95Pct": 0.06944078947368422,
+      "CI_Upper_95Pct": 0.2833567303863002,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Decision Tree",
+      "Metric": "PR_AUC",
+      "Observed": 0.1555390365499434,
+      "CI_Lower_95Pct": 0.10898548886669462,
+      "CI_Upper_95Pct": 0.2258095112708368,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Decision Tree",
+      "Metric": "Precision_at_10Pct",
+      "Observed": 0.2090909090909091,
+      "CI_Lower_95Pct": 0.0987878787878788,
+      "CI_Upper_95Pct": 0.2812121212121212,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Decision Tree",
+      "Metric": "Recall_at_10Pct",
+      "Observed": 0.39260935143288084,
+      "CI_Lower_95Pct": 0.11318391745492765,
+      "CI_Upper_95Pct": 0.4777777777777778,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Random Forest",
+      "Metric": "PR_AUC",
+      "Observed": 0.1842833685680513,
+      "CI_Lower_95Pct": 0.1393958493833987,
+      "CI_Upper_95Pct": 0.2813135306069581,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Random Forest",
+      "Metric": "Precision_at_10Pct",
+      "Observed": 0.18060606060606063,
+      "CI_Lower_95Pct": 0.1006060606060606,
+      "CI_Upper_95Pct": 0.27153030303030296,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Scope": "Mean across folds",
+      "Fold": "All folds",
+      "Model": "Random Forest",
+      "Metric": "Recall_at_10Pct",
+      "Observed": 0.2622926093514329,
+      "CI_Lower_95Pct": 0.10672607644590403,
+      "CI_Upper_95Pct": 0.4381664308621014,
+      "Valid_Resamples": 2000
+    }
+  ],
+  "paired_differences": [
+    {
+      "Block_Length": 5,
+      "Reference_Model": "Current Gap Ratio",
+      "Comparator": "Logistic Regression",
+      "Observed_PR_AUC_Difference": 0.06400996441327586,
+      "CI_Lower_95Pct": -0.012171480334190769,
+      "CI_Upper_95Pct": 0.16430311704881734,
+      "Bootstrap_Share_Difference_GT_0": 0.947,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Reference_Model": "Current Gap Ratio",
+      "Comparator": "Decision Tree",
+      "Observed_PR_AUC_Difference": 0.07772773294039545,
+      "CI_Lower_95Pct": 0.019493964553290583,
+      "CI_Upper_95Pct": 0.16757383252801297,
+      "Bootstrap_Share_Difference_GT_0": 0.995,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Block_Length": 5,
+      "Reference_Model": "Current Gap Ratio",
+      "Comparator": "Random Forest",
+      "Observed_PR_AUC_Difference": 0.048983400922287534,
+      "CI_Lower_95Pct": -0.023685911989829587,
+      "CI_Upper_95Pct": 0.12819577982436123,
+      "Bootstrap_Share_Difference_GT_0": 0.8995,
+      "Valid_Resamples": 2000
+    }
+  ],
+  "accepted_resamples": 2000
+}
+
+=== Running 09_label_sensitivity.py  ===

@@ -20,8 +20,6 @@ Page: https://www.amfiindia.com/net-asset-value/nav-download
 
 Fund house: Nippon India Mutual Fund. Scheme: Nippon India ETF Nifty 50 BeES. Scheme code: **140084**. ISIN: **INF204KB14I2**. Download the history in smaller date blocks if the site restricts the maximum range.
 
-## 3. NIFTY 50
-
 ## 3. SBI Nifty 50 ETF external-validation data
 
 Market publisher: National Stock Exchange of India. Download yearly EQ-series
