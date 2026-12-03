@@ -2,33 +2,37 @@
 
 ## Submit to the course portal
 
-- `paper/main.pdf` — verified Phase 3 manuscript.
+- `paper/main.pdf` — verified final two-ETF manuscript.
 - Public repository URL: https://github.com/Rohit-Agarwal11/Niftybees-Price-NAV-Early-Warning
+- Final PDF SHA-256: `61075d5b2a92fdeb06d49aceb31db8b130f351552caa571c2325a3c1f514a291`
 
 ## Reviewer entry points
 
 1. Read `README.md` for the research question, headline findings and commands.
-2. Run `python scripts/27_verify_two_etf_results.py` for a fast check of the
-   second-ETF and joint-capacity claims.
-3. Run `python run_all.py --verify-only`, then `python run_all.py` for full analytical reproduction with pinned dependencies.
-4. Open `notebooks/ETF_Project_Complete_Steps_1_to_8.ipynb` for notebook-based
-   inspection; the historical filename is retained, and its final section now
-   contains the two-ETF extension.
-5. Use `REPRODUCIBILITY.md` to map each paper table to exact output files.
-6. Use `MANIFEST_SHA256.txt` to confirm file integrity.
+2. Read `PHASE5_SUBMISSION_AUDIT.md` for the final paper/repository consistency check.
+3. Run `python scripts/27_verify_two_etf_results.py` for a fast check of the second-ETF and joint-capacity claims.
+4. Run `python run_all.py --verify-only`, then `python run_all.py` for full analytical reproduction with pinned dependencies.
+5. Open `notebooks/ETF_Project_Complete_Steps_1_to_8.ipynb` for notebook-based inspection; the historical filename is retained, and its final section contains the two-ETF extension.
+6. Use `REPRODUCIBILITY.md` to map each paper table to exact output files.
+7. Use `docs/source_register.csv` for the complete two-ETF source identity record.
+8. Use `MANIFEST_SHA256.txt` for the Phase 3 analytical-release snapshot and the PDF hash above for the exact submission manuscript.
 
 ## Identity checks
 
 - NIFTYBEES: AMFI scheme code 140084, ISIN INF204KB14I2.
 - SBI ETF Nifty 50: AMFI scheme code 135106, ISIN INF200KA1FS1.
 - SBI NSE source-symbol transition: SETFNIF50 to SBINIFTY50.
+- `CITATION.cff` uses the exact final two-ETF title and version 2.0.0 metadata.
 
-## Final manual checks before submission
+## Automated and manual verification
 
-- Confirm the GitHub repository is public while the evaluator needs access.
-- Confirm GitHub displays only `paper/main.pdf` in the `paper/` folder.
-- Open the PDF from GitHub once and test the repository URL visually.
-
-- Confirm revised paper uses script 31 and script 32 results and includes SBI uncertainty.
-- Public clone access, fast verification and the full clean-clone run passed in Phase 4. A separately installed environment remains optional strengthening evidence.
+- GitHub Actions workflow `.github/workflows/reproducibility.yml` installs pinned dependencies and runs `python run_all.py --verify-only` on pushes and pull requests to `main`.
+- Public clone access, fast verification and the complete clean-clone run passed in Phase 4.
 - Run `python scripts/35_build_phase3_evidence.py` and confirm `status: PASS` in `outputs/Phase3_Evidence_Audit.json`.
+- Confirm the Phase 5 workflow is green after merging.
+- Confirm the GitHub repository is public while the evaluator needs access.
+- Confirm GitHub displays only `paper/main.pdf` and `paper/phase3_main.tex` in the `paper/` folder.
+- Open the PDF from GitHub and test the repository hyperlink.
+- Verify the three author email addresses, title and AI-use declaration.
+- Do not describe the preceding-NAV stress test as observed historical release timing.
+- Do not describe basis-point gap differences as returns or executable profits.
