@@ -14,6 +14,13 @@
 
 # Changelog
 
+## Continuous-gap and assumed-friction robustness (2026-12-04)
+
+- Added a deployable-policy continuous outcome analysis using every untouched two-ETF test observation.
+- Added five-date moving-block and same-date clustered uncertainty for alert versus non-alert gap differences.
+- Added hypothetical 5, 10, 20 and 30 bps friction screens with an explicit prohibition on profit interpretation.
+- Added scripts 39–40, machine-readable outputs, a report figure and manuscript evidence.
+
 ## 17A-V2 format alignment (2026-12-04)
 
 - Rebuilt `paper/main.pdf` in the supplied 17A-V2 Overleaf style without changing the study data, results or interpretation.

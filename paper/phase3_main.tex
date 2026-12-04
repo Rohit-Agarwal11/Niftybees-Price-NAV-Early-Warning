@@ -271,6 +271,27 @@ Under a rolling 97.5th-percentile label, the forest exceeds the ratio by only 0.
 
 At a retrospective equal 10\% review budget, alerted NIFTYBEES dates have a mean next-session absolute gap of 18.49 basis points versus 12.49 for non-alerted dates. The 6.00-basis-point difference has a stratified 95\% bootstrap interval of 2.84--9.45. This is a difference in absolute dislocation magnitude, not a return, alpha, or executable profit.
 
+An expanded analysis instead uses the deployable adaptive past-only ratio alerts and all 1,404 untouched ETF test observations. Alerted dates have mean next-session absolute gaps 5.09 basis points larger than non-alerted dates for NIFTYBEES (five-date moving-block 95\% interval 2.12--8.13) and 6.35 basis points larger for SBI ETF (2.26--10.94). A date-clustered pooled analysis keeps same-date funds together and estimates a 5.69-basis-point difference (2.48--9.22). The score--gap Spearman correlation is 0.253 in the pooled sample.
+
+\begin{table}[t]
+\caption{Alerted outcomes above assumed friction screens}
+\label{tab:friction}
+\centering\scriptsize
+\begin{tabular}{rrrrr}
+\toprule
+Screen & NIFTYBEES & SBI ETF & Pooled alert & Pooled non-alert\\
+(bps) & (\%) & (\%) & (\%) & (\%)\\
+\midrule
+5  & 86.1 & 88.2 & 87.1 & 78.6\\
+10 & 67.6 & 74.5 & 71.0 & 57.0\\
+20 & 29.6 & 33.3 & 31.4 & 12.8\\
+30 & 12.0 & 11.8 & 11.9 & 3.7\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:friction} compares the absolute outcome with hypothetical 5--30-basis-point screens. Exceedance is a monitoring diagnostic, not an observed transaction cost, net return or executable profit: the data do not contain trade direction, bid--ask spread, order-book depth, latency, taxes or realized execution prices.
+
 \section{Discussion}
 The strongest reproducible result is modest but useful: a transparent, ETF-relative gap ratio has the highest observed mean rank on two broad-market ETFs, and tested complexity does not reliably improve it. Replication under a second issuer strengthens external validity beyond a single-fund status report. The paired intervals, however, show that the data do not distinguish the ratio reliably from logistic regression or random forest.
 
@@ -299,6 +320,7 @@ Tuning & \texttt{ETF\_Tuning\_Sensitivity.csv}\\
 Calibration & \texttt{ETF\_Temporal\_Shift\_Calibration.csv}\\
 Phase 3 audit & \texttt{Phase3\_Evidence\_Audit.json}\\
 Sparse events & \texttt{Sparse\_Event\_Quarterly\_Audit.csv}; \texttt{Sparse\_Event\_Leave\_One\_Year\_Out.csv}\\
+Continuous gap & \texttt{Continuous\_Gap\_Effects.csv}; \texttt{Assumed\_Friction\_Stress.csv}\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -311,7 +333,7 @@ Across two independently sourced NIFTY~50 ETFs, the current absolute gap divided
 \section*{Appendix: Operational and Reproduction Protocol}
 For each ETF-date, the audit record retains scheme, ISIN, source, retrieval time, applicable NAV date, current/fallback status, score, past-only cutoff, candidate flag, cross-ETF priority and final decision. Outcomes are appended only after the next session. To reproduce the evidence, install \texttt{requirements.txt}; run \texttt{python run\_all.py --verify-only} for archived assertions, \texttt{--supplement-only} for the review supplement, or the unqualified command for full retuning. Script~35 creates the paper-facing tables, charts and JSON audit. The post-current-NAV forecast remains the primary design; preceding-NAV results are a fallback stress test, retrospective budgets are ranking diagnostics, and current-only outputs describe feasible operation.
 
-Script~36 appends prospective NAV observations without editing prior rows; the repository template defines its fields. Script~37 reproduces the sparse-event decomposition, and script~38 verifies the committed Phase~6 evidence, paper metadata and operational schema. The licensing note identifies which official files may need to be re-downloaded rather than redistributed.
+Script~36 appends prospective NAV observations without editing prior rows; the repository template defines its fields. Script~37 reproduces the sparse-event decomposition, and script~38 verifies the committed Phase~6 evidence, paper metadata and operational schema. Scripts~39--40 reproduce and verify the continuous-gap and assumed-friction diagnostics. The licensing note identifies which official files may need to be re-downloaded rather than redistributed.
 
 The next external-validity test is pre-specified before data collection. BANKBEES is the preferred candidate because it changes the tracked benchmark from broad-market NIFTY~50 to NIFTY Bank. Its NSE symbol, AMFI scheme code, ISIN, benchmark history and date coverage must be reconciled before the existing pipeline is rerun unchanged. No third-fund performance claim is made in this paper because those official inputs have not yet been obtained and audited.
 

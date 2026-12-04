@@ -21,6 +21,9 @@ The complete rebuild also regenerates the sparse-event stability outputs with sc
 | Prospective NAV availability | `scripts/36_record_nav_availability.py`, `data/raw/NAV_Availability_Log_Template.csv` |
 | Third-ETF pre-specification | `docs/THIRD_ETF_EXTENSION_PROTOCOL.md` |
 | Phase 6 assertions | `scripts/38_verify_phase6_improvements.py` |
+| Continuous-gap effects | `outputs/Continuous_Gap_Effects.csv` |
+| Assumed-friction screens | `outputs/Assumed_Friction_Stress.csv` |
+| Continuous-gap assertions | `scripts/40_verify_cost_continuous_gap.py` |
 
 The workflow rebuilds the merged panel, constructs leakage-safe next-day
 labels, trains the baseline and classifier models, runs purged walk-forward

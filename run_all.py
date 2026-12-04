@@ -24,6 +24,7 @@ CHECKS = [
     ('29_verify_review_supplement.py','.'), ('33_verify_features_and_rules.py',),
     ('34_verify_final_evidence.py',),
     ('38_verify_phase6_improvements.py',),
+    ('40_verify_cost_continuous_gap.py',),
 ]
 SUPPLEMENT = [
     ('28_sbi_paired_bootstrap.py','outputs/SBINIFTY50_Walk_Forward_Predictions.csv','--output','outputs/SBI_Paired_Bootstrap_Results.csv'),
@@ -32,7 +33,7 @@ SUPPLEMENT = [
     ('31_corrected_nav_delay_stress.py','--fund','both'),
     ('32_current_only_workload_audit.py',),
 ]
-PHASE3 = [('35_build_phase3_evidence.py',)]
+PHASE3 = [('35_build_phase3_evidence.py',), ('39_cost_and_continuous_gap_analysis.py',)]
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--verify-only',action='store_true',help='Check committed outputs without full retraining')
