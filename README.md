@@ -125,6 +125,12 @@ Phase 6 adds evidence and operating controls without changing the frozen primary
 
 See `PHASE6_LIMITATION_REDUCTION.md` for the limitation-to-evidence map. Exact archived results require the pinned versions in `requirements.txt`; a complete retuning run can take tens of minutes on a typical laptop.
 
+### Continuous-gap and assumed-friction robustness
+
+Script 39 evaluates the deployable adaptive Current Gap Ratio policy on all 1,404 untouched 2024–2026 ETF test observations. Alerted dates have mean next-session absolute gaps 5.09 bps larger than non-alerted dates for NIFTYBEES (95% moving-block interval 2.12–8.13) and 6.35 bps larger for SBI ETF (2.26–10.94). The date-clustered pooled difference is 5.69 bps (2.48–9.22), with a pooled score–gap Spearman correlation of 0.253.
+
+At an assumed 20-bps friction screen, 31.4% of adaptive alerted outcomes exceed the threshold versus 12.8% of non-alerted outcomes. This is a screening diagnostic, not an observed transaction cost, return or executable profit; trade direction, spreads, depth, latency, taxes and realized execution prices are unavailable. See `docs/COST_AND_CONTINUOUS_GAP_RESULTS.md` and run `python scripts/40_verify_cost_continuous_gap.py`.
+
 ## Final sample
 
 | Stage | Observations |

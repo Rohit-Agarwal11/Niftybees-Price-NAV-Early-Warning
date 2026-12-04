@@ -4,7 +4,7 @@
 
 - `paper/main.pdf` — verified final two-ETF manuscript.
 - Public repository URL: https://github.com/Rohit-Agarwal11/Niftybees-Price-NAV-Early-Warning
-- Final PDF SHA-256: `6811d70c9d7014a7b68315a419ac30c6f22a199fa61190509b7cdabb7a41f939`
+- Final PDF SHA-256: `378df46fbb9165e2a23c709f67c6025440d5d3071315a569f8ffadec381ccb7b`
 - Format: five-page US Letter, two columns, with the abstract and index terms beginning in the left column below the full-width title/author block, matching the supplied 17A-V2 layout.
 
 ## Reviewer entry points
