@@ -12,6 +12,16 @@ python run_all.py --supplement-only  # rerun the new analyses
 python run_all.py  # complete analytical rebuild
 ```
 
+The complete rebuild also regenerates the sparse-event stability outputs with script 37. Script 36 is excluded by design: it records a real NAV retrieval observation at the time an operator runs it and must never be populated with invented historical timestamps. Script 38 runs in every mode and verifies the Phase 6 outputs, operational log schema and manuscript metadata.
+
+| Phase 6 claim or control | Reproduction evidence |
+|---|---|
+| Quarterly event sparsity | `outputs/Sparse_Event_Quarterly_Audit.csv` |
+| Leave-one-test-year-out rank stability | `outputs/Sparse_Event_Leave_One_Year_Out.csv` |
+| Prospective NAV availability | `scripts/36_record_nav_availability.py`, `data/raw/NAV_Availability_Log_Template.csv` |
+| Third-ETF pre-specification | `docs/THIRD_ETF_EXTENSION_PROTOCOL.md` |
+| Phase 6 assertions | `scripts/38_verify_phase6_improvements.py` |
+
 The workflow rebuilds the merged panel, constructs leakage-safe next-day
 labels, trains the baseline and classifier models, runs purged walk-forward
 validation, moving-block bootstrap uncertainty, label sensitivity,

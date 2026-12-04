@@ -50,35 +50,43 @@ work = pd.read_csv(OUT / "Current_Only_Workload_Summary.csv")
 work.to_csv(OUT / "Phase3_Operational_Workload.csv", index=False)
 
 plt.style.use("seaborn-v0_8-whitegrid")
+plt.rcParams.update({"font.size": 8, "axes.labelsize": 8, "axes.titlesize": 8,
+                     "xtick.labelsize": 7, "ytick.labelsize": 7, "legend.fontsize": 7})
 colors = {"NIFTYBEES":"#1f4e79", "SBI ETF":"#70ad47"}
 plot_models = ["Current Gap Ratio", "Logistic Regression", "Decision Tree", "Random Forest"]
-fig, ax = plt.subplots(figsize=(7.2, 3.8))
+# Figures are created at their final single-column physical width.  The previous
+# 7--8 inch canvases were later shrunk to one column, reducing chart text to
+# roughly 3--5 points in the PDF.
+fig, ax = plt.subplots(figsize=(3.35, 2.35))
 x = np.arange(len(plot_models)); width=.34
 for i, fund in enumerate(["NIFTYBEES","SBI ETF"]):
     vals = means[(means.Fund.eq(fund)) & means.Model.isin(plot_models)].set_index("Model").loc[plot_models,"Mean_PR_AUC"]
     bars=ax.bar(x+(i-.5)*width, vals, width, label=fund, color=colors[fund])
-    ax.bar_label(bars, fmt="%.3f", fontsize=8, padding=2)
+    ax.bar_label(bars, fmt="%.3f", fontsize=7, padding=2)
 ax.set_xticks(x, ["Gap ratio","Logistic","Tree","Forest"]); ax.set_ylabel("Mean test PR-AUC")
-ax.set_ylim(0,.27); ax.legend(frameon=False, ncol=2); fig.tight_layout()
+ax.set_ylim(0,.27); ax.legend(frameon=False, ncol=2); fig.tight_layout(pad=.6)
 for ext in ("png","pdf"): fig.savefig(FIG/f"Phase3_Two_ETF_PR_AUC.{ext}", dpi=220, bbox_inches="tight")
 plt.close(fig)
 
-fig, axes = plt.subplots(1,2,figsize=(8.0,3.6),sharey=True)
+# Stack the two funds vertically so neither panel is compressed inside one
+# manuscript column.
+fig, axes = plt.subplots(2,1,figsize=(3.35,4.15),sharex=True,sharey=True)
 for ax,(fund,title) in zip(axes,[("ETF","NIFTYBEES"),("SBINIFTY50","SBI ETF")]):
     d=delay[delay.Fund.eq(fund)].set_index("Model").loc[plot_models]
     xx=np.arange(len(plot_models)); b1=ax.bar(xx-.18,d.Normal_PR_AUC,.36,label="Current NAV",color="#1f4e79")
     b2=ax.bar(xx+.18,d.Delayed_PR_AUC,.36,label="Delayed NAV",color="#c55a11")
     ax.set_title(title); ax.set_xticks(xx,["Gap","LR","Tree","RF"]); ax.set_ylim(0,.27)
-    ax.bar_label(b1,fmt="%.3f",fontsize=7,rotation=90,padding=2); ax.bar_label(b2,fmt="%.3f",fontsize=7,rotation=90,padding=2)
-axes[0].set_ylabel("Mean test PR-AUC"); axes[1].legend(frameon=False,fontsize=8); fig.tight_layout()
+    ax.bar_label(b1,fmt="%.3f",fontsize=7,padding=2); ax.bar_label(b2,fmt="%.3f",fontsize=7,padding=2)
+axes[0].set_ylabel("Mean test PR-AUC"); axes[1].set_ylabel("Mean test PR-AUC")
+axes[0].legend(frameon=False,ncol=2,fontsize=7); fig.tight_layout(pad=.6)
 for ext in ("png","pdf"): fig.savefig(FIG/f"Phase3_NAV_Delay_Stress.{ext}",dpi=220,bbox_inches="tight")
 plt.close(fig)
 
 yr=work[work.Test_Year.astype(str).ne("All")].copy(); x=np.arange(len(yr))
-fig,ax=plt.subplots(figsize=(6.6,3.5)); b1=ax.bar(x-.18,yr.Candidates,.36,label="ETF candidates",color="#5b9bd5")
+fig,ax=plt.subplots(figsize=(3.35,2.25)); b1=ax.bar(x-.18,yr.Candidates,.36,label="ETF candidates",color="#5b9bd5")
 b2=ax.bar(x+.18,yr.Review_Dates,.36,label="Review dates",color="#70ad47")
 ax.set_xticks(x,yr.Test_Year.astype(str)); ax.set_ylabel("Count"); ax.set_xlabel("Test year")
-ax.bar_label(b1,fontsize=8); ax.bar_label(b2,fontsize=8); ax.legend(frameon=False); fig.tight_layout()
+ax.bar_label(b1,fontsize=7); ax.bar_label(b2,fontsize=7); ax.legend(frameon=False); fig.tight_layout(pad=.6)
 for ext in ("png","pdf"): fig.savefig(FIG/f"Phase3_Current_Only_Workload.{ext}",dpi=220,bbox_inches="tight")
 plt.close(fig)
 
