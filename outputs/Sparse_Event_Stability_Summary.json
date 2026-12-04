@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "interpretation": "descriptive decomposition; no quarterly retuning",
+  "NIFTYBEES": {
+    "quarters": 12,
+    "quarters_zero_events": 3,
+    "quarters_one_event": 0,
+    "quarters_two_or_more_events": 9,
+    "quarters_flagged_unstable": 3,
+    "leave_one_year_out_leaders": {
+      "Gap ratio": 3
+    }
+  },
+  "SBI ETF": {
+    "quarters": 12,
+    "quarters_zero_events": 1,
+    "quarters_one_event": 2,
+    "quarters_two_or_more_events": 9,
+    "quarters_flagged_unstable": 3,
+    "leave_one_year_out_leaders": {
+      "Gap ratio": 3
+    }
+  }
+}

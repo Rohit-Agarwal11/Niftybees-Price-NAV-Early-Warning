@@ -113,6 +113,18 @@ model reaches only **0.145 mean PR-AUC**, below the original gap ratio's
 
 The Phase 3 release is published on `main`. A public single-branch clone of the merged commit completed both `python run_all.py --verify-only` and the unqualified full retuning workflow with exit code 0. The full run rebuilt the datasets, all primary and robustness analyses, both ETF pipelines, corrected delayed-NAV evidence and final assertions. See `PHASE4_RELEASE_STATUS.md` and `logs/phase4_full_clean_run.txt`. This verifies a clean checkout in the available runtime; it does not claim an independently installed operating system or package environment.
 
+## Phase 6 limitation reduction
+
+Phase 6 adds evidence and operating controls without changing the frozen primary models or labels:
+
+- `scripts/36_record_nav_availability.py` prospectively records actual NAV retrieval time, current/fallback/missing status, scheme identity and source-file hash. It is intentionally not run by `run_all.py` because it requires a real contemporaneous observation.
+- `scripts/37_sparse_event_stability.py` decomposes the untouched annual predictions by quarter and tests leave-one-test-year-out ranking stability. Three of twelve quarters per fund have at most one event; the gap ratio remains the mean PR-AUC leader in all six leave-one-year-out comparisons.
+- `scripts/38_verify_phase6_improvements.py` checks those outputs, the NAV log contract, manuscript metadata, required protocols and placeholders.
+- The manuscript figures are generated at the actual IEEE single-column width, and the paper includes the sparse-event interpretation and prospective NAV-logging boundary.
+- `docs/THIRD_ETF_EXTENSION_PROTOCOL.md` pre-specifies BANKBEES as the preferred next benchmark extension. No third-fund result is claimed without reconciled official data.
+
+See `PHASE6_LIMITATION_REDUCTION.md` for the limitation-to-evidence map. Exact archived results require the pinned versions in `requirements.txt`; a complete retuning run can take tens of minutes on a typical laptop.
+
 ## Final sample
 
 | Stage | Observations |

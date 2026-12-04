@@ -11,6 +11,7 @@ CORE = [
     '08_block_bootstrap_uncertainty.py','09_label_sensitivity.py',
     '10_alert_budget_sensitivity.py','11_feature_group_ablation.py',
     '12_temporal_shift_diagnostics.py','15_dislocation_size_analysis.py',
+    '37_sparse_event_stability.py',
     '16_nav_timing_stress_test.py',  # legacy output, retained for script 05 only
     '17_operational_timeline_figure.py','18_gradient_boosting_comparison.py',
     '20_online_alert_policy.py','21_tuning_sensitivity.py',
@@ -22,6 +23,7 @@ CHECKS = [
     ('05_verify_reported_results.py',), ('27_verify_two_etf_results.py',),
     ('29_verify_review_supplement.py','.'), ('33_verify_features_and_rules.py',),
     ('34_verify_final_evidence.py',),
+    ('38_verify_phase6_improvements.py',),
 ]
 SUPPLEMENT = [
     ('28_sbi_paired_bootstrap.py','outputs/SBINIFTY50_Walk_Forward_Predictions.csv','--output','outputs/SBI_Paired_Bootstrap_Results.csv'),

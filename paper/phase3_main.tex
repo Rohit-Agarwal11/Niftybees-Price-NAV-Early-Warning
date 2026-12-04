@@ -11,6 +11,12 @@
 \usepackage{amsmath}
 \usepackage{url}
 \usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={An Explainable Early-Warning System for ETF Price-NAV Dislocations: A Leakage-Controlled Two-ETF Study},
+  pdfauthor={Ansh Kotwal, Anish Mayya, Rohit Agarwal},
+  pdfsubject={Leakage-controlled early-warning evaluation of ETF price-NAV dislocations},
+  pdfkeywords={ETF, price-NAV dislocation, early warning, walk-forward validation, external validation}
+}
 \usepackage{caption}
 \usepackage{enumitem}
 \usepackage{xcolor}
@@ -94,6 +100,8 @@ SBI ETF Nifty~50 is linked by AMFI scheme code 135106 and ISIN INF200KA1FS1 \cit
 SEBI's mutual-fund disclosure framework generally specifies an 11 p.m. same-business-day NAV deadline for domestic schemes, subject to exceptions \cite{sebi}. The study did not obtain observation-level historical publication timestamps, so it treats this as a monitored operating assumption rather than proof that every NAV was on time.
 
 At deployment, the system records retrieval time in IST, applicable date, scheme code, ISIN and source. A valid current NAV invokes the primary score. If unavailable, the system uses the last verified complete NAV, labels the decision as fallback, flags NAV older than the preceding market session and requires manual review. Inconsistent or missing fallback inputs suppress the alert. Later NAV arrival creates an audit recomputation and never overwrites the original decision.
+
+Repository script~36 implements this prospective record with explicit current, fallback, missing and inconsistent states plus a source-file hash. It cannot manufacture historical publication times; evidence begins only when the logger is operated contemporaneously.
 
 \section{Prospective Methodology}
 \subsection{Leakage-controlled target}
@@ -247,6 +255,8 @@ Figure~\ref{fig:delay} shows material degradation for the gap ratio on both fund
 \subsection{Sparse tuning, calibration, and explanation}
 Tuning is fragile when validation positives are few. With two NIFTYBEES validation events before the 2024 test, 12 of 36 forest configurations are within 0.01 \pr{} of the selected configuration and three tie exactly. With five events before 2026, three of four logistic settings are within 0.01. Selected hyperparameters are therefore frozen procedural choices, not precisely identified optima.
 
+A descriptive quarterly decomposition of the already untouched annual test predictions flags three of twelve quarters per fund as unstable because they contain at most one event. Quarterly retuning would therefore intensify rather than solve the sparsity problem. In a leave-one-test-year-out ranking check, the gap ratio remains the highest mean-\pr{} model in all six fund-by-omitted-year comparisons. These are sensitivity diagnostics, not additional independent tests.
+
 In the 2026 NIFTYBEES holdout, logistic regression has Brier score 0.134, versus 0.152 for the tree and 0.162 for the forest, but its calibration slope is 0.355. The probabilities are not sufficiently stable for an automated trading decision.
 
 The 2026 logistic model ($C=0.1$) gives its largest standardized coefficients to turnover (+0.389), one-day VIX change (-0.245), VIX level (+0.216), delivery (+0.174) and lagged dislocation (+0.136). This does not contradict ablation: a coefficient's rank in one regularized fit is not out-of-sample incremental value, and weights shift across folds. The gap ratio ranks first in the 2024 and 2025 logistic fits; selected $C$ changes from 0.01 to 10 to 0.1. For logistic regression, mean \pr{} is 0.153 with gap history, 0.195 after adding market-stress variables, 0.150 after adding liquidity variables instead, and 0.169 with all 25 predictors.
@@ -283,6 +293,7 @@ NAV delay & \texttt{Corrected\_NAV\_Delay\_*}\\
 Tuning & \texttt{ETF\_Tuning\_Sensitivity.csv}\\
 Calibration & \texttt{ETF\_Temporal\_Shift\_Calibration.csv}\\
 Phase 3 audit & \texttt{Phase3\_Evidence\_Audit.json}\\
+Sparse events & \texttt{Sparse\_Event\_Quarterly\_Audit.csv}; \texttt{Sparse\_Event\_Leave\_One\_Year\_Out.csv}\\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -294,6 +305,10 @@ Across two independently sourced NIFTY~50 ETFs, the current absolute gap divided
 
 \section*{Appendix: Operational and Reproduction Protocol}
 For each ETF-date, the audit record retains scheme, ISIN, source, retrieval time, applicable NAV date, current/fallback status, score, past-only cutoff, candidate flag, cross-ETF priority and final decision. Outcomes are appended only after the next session. To reproduce the evidence, install \texttt{requirements.txt}; run \texttt{python run\_all.py --verify-only} for archived assertions, \texttt{--supplement-only} for the review supplement, or the unqualified command for full retuning. Script~35 creates the paper-facing tables, charts and JSON audit. The post-current-NAV forecast remains the primary design; preceding-NAV results are a fallback stress test, retrospective budgets are ranking diagnostics, and current-only outputs describe feasible operation.
+
+Script~36 appends prospective NAV observations without editing prior rows; the repository template defines its fields. Script~37 reproduces the sparse-event decomposition, and script~38 verifies the committed Phase~6 evidence, paper metadata and operational schema. The licensing note identifies which official files may need to be re-downloaded rather than redistributed.
+
+The next external-validity test is pre-specified before data collection. BANKBEES is the preferred candidate because it changes the tracked benchmark from broad-market NIFTY~50 to NIFTY Bank. Its NSE symbol, AMFI scheme code, ISIN, benchmark history and date coverage must be reconciled before the existing pipeline is rerun unchanged. No third-fund performance claim is made in this paper because those official inputs have not yet been obtained and audited.
 
 \balance
 \begin{thebibliography}{99}\footnotesize

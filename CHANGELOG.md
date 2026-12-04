@@ -1,3 +1,11 @@
+## Phase 6 — limitation reduction (2026-12-03)
+
+- Added prospective NAV availability logging with explicit fallback and suppression states; historical release times are not inferred.
+- Added quarterly sparse-event auditing and leave-one-test-year-out ranking stability using the frozen held-out predictions.
+- Regenerated manuscript figures at the final column width and expanded the paper with the new diagnostics and operating boundary.
+- Added data licensing/redistribution guidance and a pre-specified BANKBEES extension protocol without claiming uncollected results.
+- Added a single Phase 6 verifier and integrated it, plus the sparse-event analysis, into `run_all.py`.
+
 ## Phase 2 integration (2026-12-03)
 
 - Added scripts 28–34, corrected two-ETF delay evidence, paired SBI uncertainty and current-only workload sensitivity.

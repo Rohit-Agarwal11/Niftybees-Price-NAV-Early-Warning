@@ -1,5 +1,7 @@
 # Original download instructions
 
+Official-source redistribution and local reproduction rules are documented in `docs/DATA_LICENSING_AND_REDISTRIBUTION.md`. The NAV availability CSV in this directory is a schema template only. Real prospective observations should be appended with `scripts/36_record_nav_availability.py`; do not backfill timestamps that were not recorded contemporaneously.
+
 The repository contains the cleaned official extracts in `data/processed/` so the analysis can be reproduced without repeatedly querying public websites. If the raw source files are downloaded again, retain them unchanged in this directory and record the download date.
 
 ## 1. NIFTYBEES market data

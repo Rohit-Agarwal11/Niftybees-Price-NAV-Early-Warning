@@ -4,18 +4,18 @@
 
 - `paper/main.pdf` — verified final two-ETF manuscript.
 - Public repository URL: https://github.com/Rohit-Agarwal11/Niftybees-Price-NAV-Early-Warning
-- Final PDF SHA-256: `61075d5b2a92fdeb06d49aceb31db8b130f351552caa571c2325a3c1f514a291`
+- Final PDF SHA-256: `73db7b872eefd1f6fd3510300be2b23ef082f01efd92e9cb079cd46d81b4cd73`
 
 ## Reviewer entry points
 
 1. Read `README.md` for the research question, headline findings and commands.
-2. Read `PHASE5_SUBMISSION_AUDIT.md` for the final paper/repository consistency check.
+2. Read `PHASE6_LIMITATION_REDUCTION.md` for the limitation-to-evidence map and `PHASE5_SUBMISSION_AUDIT.md` for the prior paper/repository consistency check.
 3. Run `python scripts/27_verify_two_etf_results.py` for a fast check of the second-ETF and joint-capacity claims.
 4. Run `python run_all.py --verify-only`, then `python run_all.py` for full analytical reproduction with pinned dependencies.
 5. Open `notebooks/ETF_Project_Complete_Steps_1_to_8.ipynb` for notebook-based inspection; the historical filename is retained, and its final section contains the two-ETF extension.
 6. Use `REPRODUCIBILITY.md` to map each paper table to exact output files.
 7. Use `docs/source_register.csv` for the complete two-ETF source identity record.
-8. Use `MANIFEST_SHA256.txt` for the Phase 3 analytical-release snapshot and the PDF hash above for the exact submission manuscript.
+8. Use `MANIFEST_SHA256.txt` for the complete committed-file snapshot and the PDF hash above for the exact submission manuscript.
 
 ## Identity checks
 
@@ -29,7 +29,7 @@
 - GitHub Actions workflow `.github/workflows/reproducibility.yml` installs pinned dependencies and runs `python run_all.py --verify-only` on pushes and pull requests to `main`.
 - Public clone access, fast verification and the complete clean-clone run passed in Phase 4.
 - Run `python scripts/35_build_phase3_evidence.py` and confirm `status: PASS` in `outputs/Phase3_Evidence_Audit.json`.
-- Confirm the Phase 5 workflow is green after merging.
+- Confirm the Phase 6 pull request and post-merge workflow are green.
 - Confirm the GitHub repository is public while the evaluator needs access.
 - Confirm GitHub displays only `paper/main.pdf` and `paper/phase3_main.tex` in the `paper/` folder.
 - Open the PDF from GitHub and test the repository hyperlink.

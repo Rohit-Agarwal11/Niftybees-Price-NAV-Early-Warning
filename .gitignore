@@ -4,3 +4,8 @@ __pycache__/
 .ipynb_checkpoints/
 tmp/
 .DS_Store
+data/operational/NAV_Availability_Log.csv
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.xdv
