@@ -14,6 +14,13 @@
 
 # Changelog
 
+## 17A-V2 format alignment (2026-12-04)
+
+- Rebuilt `paper/main.pdf` in the supplied 17A-V2 Overleaf style without changing the study data, results or interpretation.
+- Moved the abstract and index terms into the left column below the full-width title and author block.
+- Matched the reference layout's US Letter page, Times typography, centered Roman-numeral sections, italic lettered subsections, Roman table numbering and `Fig.` captions.
+- Added automated checks for the Letter page size and column-wise abstract placement.
+
 ## 2026-12-02 — Two-ETF external validation and capacity policy
 
 - Added SBI ETF Nifty 50 as an independently sourced external-validation fund,

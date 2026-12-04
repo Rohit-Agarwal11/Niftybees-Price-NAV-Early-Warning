@@ -40,6 +40,12 @@ paper = ROOT / "paper" / "main.pdf"
 require(paper.is_file(), "paper/main.pdf is missing")
 document = fitz.open(paper)
 require(len(document) >= 5, "expected the readable expanded manuscript")
+first_page = document[0]
+require(round(first_page.rect.width) == 612 and round(first_page.rect.height) == 792,
+        "paper must use the 17A-V2 US Letter page format")
+abstract_hits = first_page.search_for("Abstract")
+require(abstract_hits and abstract_hits[0].x0 < first_page.rect.width / 2 and abstract_hits[0].y0 > 180,
+        "abstract must begin in the left column below the full-width author block")
 metadata = document.metadata
 require(metadata.get("title") == "An Explainable Early-Warning System for ETF Price-NAV Dislocations: A Leakage-Controlled Two-ETF Study",
         "paper PDF title metadata is stale")
@@ -62,6 +68,7 @@ for required in [
 print(json.dumps({
     "status": "PASS",
     "paper_pages": len(document),
+    "paper_format": "US Letter, two columns, column-wise abstract",
     "sparse_event_checks": "6/6 gap-ratio leave-one-year-out leaders",
     "nav_log_schema_fields": len(EXPECTED_FIELDS),
 }, indent=2))
