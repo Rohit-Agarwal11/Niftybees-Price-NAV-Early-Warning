@@ -1,5 +1,5 @@
-\documentclass[10pt,twocolumn]{article}
-\usepackage[a4paper,top=15mm,bottom=17mm,left=15mm,right=15mm,columnsep=6mm]{geometry}
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[letterpaper,top=0.55in,bottom=0.58in,left=0.64in,right=0.64in,columnsep=0.30in]{geometry}
 \usepackage{mathptmx}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
@@ -27,33 +27,38 @@
 \setlength{\textfloatsep}{6pt plus 2pt minus 2pt}
 \setlength{\floatsep}{5pt plus 2pt minus 2pt}
 \setlength{\intextsep}{5pt plus 2pt minus 2pt}
-\captionsetup{font=footnotesize,labelfont=bf,skip=3pt}
-\titleformat{\section}{\bfseries\small\scshape}{\thesection.}{0.45em}{}
-\titleformat{\subsection}{\bfseries\small}{\thesubsection}{0.45em}{}
-\titlespacing*{\section}{0pt}{7pt}{3pt}
-\titlespacing*{\subsection}{0pt}{5pt}{2pt}
+\captionsetup{font=footnotesize,skip=3pt}
+\captionsetup[table]{name=TABLE,labelsep=newline,labelfont=normalfont,textfont=sc,justification=centering}
+\captionsetup[figure]{name=Fig.,labelsep=period,labelfont=normalfont,textfont=normalfont,justification=justified,singlelinecheck=false}
+\renewcommand{\thesection}{\Roman{section}}
+\renewcommand{\thesubsection}{\Alph{subsection}}
+\renewcommand{\thetable}{\Roman{table}}
+\titleformat{\section}{\centering\normalsize\scshape}{\thesection.}{0.50em}{}
+\titleformat{\subsection}{\normalsize\itshape}{\thesubsection.}{0.50em}{}
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\titlespacing*{\subsection}{0pt}{6pt}{2pt}
 \newcommand{\pr}{PR--AUC}
 \newcommand{\repo}{\url{https://github.com/Rohit-Agarwal11/Niftybees-Price-NAV-Early-Warning}}
 
 \begin{document}
+\pagestyle{empty}
 \twocolumn[
 \begin{center}
-{\LARGE\bfseries An Explainable Early-Warning System for ETF Price--NAV Dislocations:\\[2pt]
+{\fontsize{20}{23}\selectfont An Explainable Early-Warning System for ETF Price--NAV Dislocations:\\[2pt]
 A Leakage-Controlled Two-ETF Study\par}
-\vspace{6pt}
-{\normalsize Ansh Kotwal (B2026006), Anish Mayya (B2026005), Rohit Agarwal (B2026037)\par}
-{\small PGDM Big Data Analytics, Goa Institute of Management\par}
-{\small ansh.kotwal2026b@gim.ac.in; anish.mayya2026b@gim.ac.in; rohit.agarwal2026b@gim.ac.in\par}
-\vspace{5pt}
-\begin{minipage}{0.96\textwidth}
-\small
-\textbf{Abstract---}This study asks whether complex machine-learning classifiers improve next-trading-day warnings of abnormal exchange-traded-fund (ETF) price--net asset value (NAV) dislocations over a transparent rule. Official NSE market data, AMFI NAV, NIFTY~50 and India VIX are reconciled for NIFTYBEES and, as an external validation, SBI ETF Nifty~50 from January 2021 to 16 November 2026. An event occurs when the next session's absolute premium or discount exceeds a rolling 95th percentile computed from 252 complete observations and frozen at the prediction date. Each ETF provides 1,185 leakage-controlled forecasts; NIFTYBEES has 80 events and SBI has 75. Three purged expanding-window tests compare a current-gap-to-threshold ratio with logistic regression, a decision tree and a random forest. The ratio has the highest observed mean test \pr{} on both ETFs (0.233 and 0.189), but paired moving-block intervals establish superiority only over the tree. A current-information-only replay produces 213 ETF candidates on 145 review dates, with 31 captured events among 127 known events. Corrected delayed-NAV tests materially change the ranking: SBI logistic regression records the highest observed delayed mean, while no delayed-regime superiority is established. The result supports an explainable manual screening workflow, subject to workload drift, sparse validation, NAV-timing and execution-data limitations; it does not establish arbitrage profit or universal model superiority.
-
-\textbf{Index terms---}ETF, price--NAV dislocation, early warning, walk-forward validation, interpretable model, external validation.
-\end{minipage}
+\vspace{14pt}
+{\normalsize Ansh Kotwal\qquad Anish Mayya\qquad Rohit Agarwal\par}
+{\small PGDM, Big Data Analytics, Goa Institute of Management\par}
+{\small Student IDs: B2026006, B2026005, B2026037\par}
+{\small\itshape Institutional emails: ansh.kotwal2026b@gim.ac.in;\par
+anish.mayya2026b@gim.ac.in; rohit.agarwal2026b@gim.ac.in\par}
 \end{center}
-\vspace{7pt}
+\vspace{12pt}
 ]
+
+\noindent\textbf{\textit{Abstract---}This study asks whether complex machine-learning classifiers improve next-trading-day warnings of abnormal exchange-traded-fund (ETF) price--net asset value (NAV) dislocations over a transparent rule. Official NSE market data, AMFI NAV, NIFTY~50 and India VIX are reconciled for NIFTYBEES and, as an external validation, SBI ETF Nifty~50 from January 2021 to 16 November 2026. An event occurs when the next session's absolute premium or discount exceeds a rolling 95th percentile computed from 252 complete observations and frozen at the prediction date. Each ETF provides 1,185 leakage-controlled forecasts; NIFTYBEES has 80 events and SBI has 75. Three purged expanding-window tests compare a current-gap-to-threshold ratio with logistic regression, a decision tree and a random forest. The ratio has the highest observed mean test \pr{} on both ETFs (0.233 and 0.189), but paired moving-block intervals establish superiority only over the tree. A current-information-only replay produces 213 ETF candidates on 145 review dates, with 31 captured events among 127 known events. Corrected delayed-NAV tests materially change the ranking: SBI logistic regression records the highest observed delayed mean, while no delayed-regime superiority is established. The result supports an explainable manual screening workflow, subject to workload drift, sparse validation, NAV-timing and execution-data limitations; it does not establish arbitrage profit or universal model superiority.}
+
+\noindent\textbf{\textit{Index Terms---}ETF, price--NAV dislocation, early warning, walk-forward validation, interpretable model, external validation.}
 
 \section{Introduction and Objective}
 An ETF trades continuously while its official NAV is reported for an applicable date. Creation/redemption and arbitrage normally constrain premiums and discounts, but liquidity mismatch, inventory, price discovery and transaction costs can delay convergence \cite{petajisto,hilliard,rappoport}. Indian studies likewise document pricing and tracking inefficiency \cite{reddy,goel,shanmugham,tripathi,lakshmi,dahiya}. A monitoring desk therefore needs a short list of dates whose next-session price--NAV gap may be unusually large.
