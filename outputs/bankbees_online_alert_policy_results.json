@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "policy": "Strict exceedance of past-only rolling-252 90th-percentile score cutoff",
+  "yearly": [
+    {
+      "Test_Year": 2024,
+      "Observations": 243,
+      "Events": 20,
+      "Alerts": 50,
+      "Realized_Alert_Rate": 0.205761316872428,
+      "True_Positives": 8,
+      "Precision": 0.16,
+      "Recall": 0.4,
+      "Mean_Alerted_Next_Gap_bps": 14.091619643304204
+    },
+    {
+      "Test_Year": 2025,
+      "Observations": 247,
+      "Events": 3,
+      "Alerts": 14,
+      "Realized_Alert_Rate": 0.05668016194331984,
+      "True_Positives": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "Mean_Alerted_Next_Gap_bps": 12.260082189688084
+    },
+    {
+      "Test_Year": 2026,
+      "Observations": 214,
+      "Events": 33,
+      "Alerts": 40,
+      "Realized_Alert_Rate": 0.18691588785046728,
+      "True_Positives": 14,
+      "Precision": 0.35,
+      "Recall": 0.42424242424242425,
+      "Mean_Alerted_Next_Gap_bps": 19.11204521848931
+    }
+  ],
+  "overall": {
+    "observations": 704,
+    "events": 56,
+    "alerts": 104,
+    "true_positives": 22
+  }
+}

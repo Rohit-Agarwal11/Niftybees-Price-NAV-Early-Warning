@@ -17,6 +17,9 @@ CORE = [
     '20_online_alert_policy.py','21_tuning_sensitivity.py',
     '22_prepare_second_etf_data.py','23_second_etf_external_validation.py',
     '24_second_etf_online_policy.py','25_multi_etf_capacity_policy.py',
+    '41_prepare_third_etf_data.py','42_third_etf_rule_validation.py',
+    '43_third_etf_online_policy.py','44_three_etf_capacity_policy.py',
+    '45_bankbees_block_bootstrap.py','46_three_etf_continuous_gap.py',
     '04_make_report_figures.py',
 ]
 CHECKS = [
@@ -25,6 +28,7 @@ CHECKS = [
     ('34_verify_final_evidence.py',),
     ('38_verify_phase6_improvements.py',),
     ('40_verify_cost_continuous_gap.py',),
+    ('47_verify_three_etf_extension.py',),
 ]
 SUPPLEMENT = [
     ('28_sbi_paired_bootstrap.py','outputs/SBINIFTY50_Walk_Forward_Predictions.csv','--output','outputs/SBI_Paired_Bootstrap_Results.csv'),

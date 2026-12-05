@@ -1,12 +1,13 @@
 # An Explainable Early-Warning System for ETF Price–NAV Dislocations
 
-## A Leakage-Controlled Two-ETF Study
+## A Leakage-Controlled Three-ETF Study
 
 This repository reproduces the final paper on next-trading-day warnings of
 unusually large differences between an ETF closing price and its official net
-asset value (NAV). NIFTYBEES is the development fund and SBI ETF Nifty 50 is
-an external validation fund. Both track the NIFTY 50 TRI, but their NSE and
-AMFI records are sourced and reconciled independently.
+asset value (NAV). NIFTYBEES is the development fund, SBI ETF Nifty 50 is the
+same-benchmark external validation fund, and BANKBEES is the prespecified
+sector-index rule validation. Every NSE and AMFI identity is reconciled before
+analysis.
 
 The project is an **early-warning and risk-monitoring study**. It does not claim a risk-free arbitrage opportunity and is not an investment recommendation.
 
@@ -28,6 +29,28 @@ NIFTYBEES means are **0.233**, **0.169**, **0.156** and **0.184**.
 The SBI ETF NSE symbol changed from `SETFNIF50` to `SBINIFTY50` on the supplied
 history. Script 22 retains both source symbols and maps them to the verified
 AMFI identity: scheme code `135106`, ISIN `INF200KA1FS1`.
+
+### Third-ETF external-validation finding
+
+BANKBEES is reconciled as NSE symbol `BANKBEES`, AMFI scheme `140087`, ISIN
+`INF204KB15I9`, and NIFTY BANK benchmark. The leakage-safe rule panel contains
+1,187 forecasts and 68 events; the untouched 2024–2026 tests contain 704
+forecasts and 56 events. The current gap ratio records mean PR-AUC **0.226**,
+versus **0.083** prevalence, **0.221** absolute gap and **0.125** persistence.
+Paired moving-block intervals separate the ratio from prevalence and
+persistence but include zero against the absolute-gap rule. The NSE quote
+exports omit delivery fields, so BANKBEES is used for frozen-rule validation;
+classifier delivery inputs are neither imputed nor silently removed. Complete
+results are in `docs/THIRD_ETF_RESULTS.md`.
+
+### Three-ETF capacity and magnitude finding
+
+The past-only three-ETF replay produces **314 candidates on 198 review dates**
+under a one-review-per-date cap and captures 37 of 183 ETF events. Across all
+**2,108** held-out ETF dates, adaptive alerted outcomes have next-session
+absolute gaps **5.05 basis points** larger than non-alerted outcomes (95%
+moving-block interval **2.01–8.14**). Assumed-friction exceedance remains a
+screening sensitivity, not cost, return, or executable profit.
 
 ### Contemporaneous capacity-policy finding
 
@@ -145,6 +168,11 @@ At an assumed 20-bps friction screen, 31.4% of adaptive alerted outcomes exceed 
 | SBI ETF complete merged observations | 1,446 |
 | SBI ETF leakage-safe modelling observations | 1,185 |
 | SBI ETF abnormal next-day events | 75 |
+| BANKBEES market rows | 1,456 |
+| BANKBEES official AMFI NAV rows | 1,451 |
+| BANKBEES complete merged observations | 1,446 |
+| BANKBEES rule-validation observations | 1,187 |
+| BANKBEES abnormal next-day events | 68 |
 
 Study period: **1 January 2021 to 16 November 2026**.
 
@@ -218,9 +246,13 @@ The final command executes these steps:
 9. Quantify tuning sensitivity under sparse validation events.
 10. Rebuild the SBI ETF panel and repeat the frozen walk-forward evaluation.
 11. Run both past-only alert policies and the one-review-per-day two-ETF queue.
-12. Reproduce SBI paired uncertainty, both classifier cutoff audits, corrected delayed-NAV stress and current-information-only workload replay.
-13. Build and verify the Phase 3 paper-facing tables, charts and JSON assertions.
-14. Verify the original and supplemental evidence. The manuscript is compiled separately; legacy paper builders are not executed.
+12. Reconcile BANKBEES, validate the frozen explainable rule, run its past-only
+    policy, and build the one-review-per-day three-ETF queue.
+13. Reproduce BANKBEES paired uncertainty and the three-ETF continuous-gap and
+    assumed-friction diagnostics.
+14. Reproduce SBI paired uncertainty, both classifier cutoff audits, corrected delayed-NAV stress and current-information-only workload replay.
+15. Build and verify the Phase 3 paper-facing tables, charts and JSON assertions.
+16. Verify the original and supplemental evidence. The manuscript is compiled separately; legacy paper builders are not executed.
 
 The same workflow is available as
 `notebooks/ETF_Project_Complete_Steps_1_to_8.ipynb`. The historical filename is

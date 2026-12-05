@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "policy": "Per-ETF past-only cutoff; at most one review per date by current score/cutoff",
+  "overall": {
+    "ETF_Date_Observations": 2108,
+    "Candidate_ETF_Alerts": 314,
+    "Distinct_Review_Dates": 198,
+    "ETF_Events": 183,
+    "Captured_ETF_Events": 37,
+    "Queue_Precision": 0.18686868686868688,
+    "ETF_Event_Recall": 0.20218579234972678
+  },
+  "yearly": [
+    {
+      "Test_Year": 2024,
+      "ETF_Date_Observations": 727,
+      "Candidate_ETF_Alerts": 147,
+      "Distinct_Review_Dates": 96,
+      "Dates_With_Multiple_Candidates": 35,
+      "ETF_Events": 69,
+      "Captured_ETF_Events": 16,
+      "Queue_Precision": 0.16666666666666666,
+      "ETF_Event_Recall": 0.2318840579710145
+    },
+    {
+      "Test_Year": 2025,
+      "ETF_Date_Observations": 739,
+      "Candidate_ETF_Alerts": 31,
+      "Distinct_Review_Dates": 26,
+      "Dates_With_Multiple_Candidates": 4,
+      "ETF_Events": 15,
+      "Captured_ETF_Events": 1,
+      "Queue_Precision": 0.038461538461538464,
+      "ETF_Event_Recall": 0.06666666666666667
+    },
+    {
+      "Test_Year": 2026,
+      "ETF_Date_Observations": 642,
+      "Candidate_ETF_Alerts": 136,
+      "Distinct_Review_Dates": 76,
+      "Dates_With_Multiple_Candidates": 44,
+      "ETF_Events": 99,
+      "Captured_ETF_Events": 20,
+      "Queue_Precision": 0.2631578947368421,
+      "ETF_Event_Recall": 0.20202020202020202
+    }
+  ]
+}

@@ -57,3 +57,22 @@ Choose **India VIX** and download annual ranges from 2021 through 2026. Required
 - Confirm dates are unique within each source.
 - Confirm scheme code, ISIN, symbol and series before merging.
 - Keep source-zero VIX values flagged; do not silently impute them.
+
+## 6. BANKBEES prespecified third-ETF validation
+
+Market publisher: National Stock Exchange of India. Download six annual EQ
+security files for symbol **BANKBEES** covering 01-Jan-2021 through 16-Nov-2026.
+The NSE quote export contains price, volume, value and trade count but no
+delivery fields; the third-ETF analysis therefore validates the frozen
+transparent rule rather than changing classifier inputs.
+
+NAV publisher: Association of Mutual Funds in India. Fund house: Nippon India
+Mutual Fund. Scheme: **Nippon India ETF Nifty Bank BeES**; scheme code
+**140087**; ISIN **INF204KB15I9**. Download successive periods of at most 90
+days. Script 41 uses only exact scheme-code rows. The original AMFI reports are
+large; their hashes are recorded in `bankbees_nav/source_audit.json`, while the
+committed filtered CSV retains all 1,451 exact scheme rows.
+
+Benchmark publisher: NSE Indices. Download six annual NIFTY BANK price-return
+index files over the same period. Confirm the `Index Name` field is exactly
+`NIFTY BANK` before merging.

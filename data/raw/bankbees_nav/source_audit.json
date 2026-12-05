@@ -1,0 +1,232 @@
+{
+  "files": {
+    "market": 6,
+    "index": 6,
+    "nav_txt": 24
+  },
+  "market": {
+    "rows": 1456,
+    "unique_dates": 1456,
+    "first": "2021-01-01",
+    "last": "2026-11-16",
+    "duplicate_dates": 0,
+    "series": [
+      "EQ"
+    ]
+  },
+  "index": {
+    "rows": 1456,
+    "unique_dates": 1456,
+    "first": "2021-01-01",
+    "last": "2026-11-16",
+    "duplicate_dates": 0,
+    "names": [
+      "NIFTY BANK"
+    ]
+  },
+  "nav": {
+    "rows": 1451,
+    "unique_dates": 1451,
+    "first": "2021-01-01",
+    "last": "2026-11-16",
+    "duplicate_dates": 0,
+    "names": [
+      "Nippon India ETF Nifty Bank BeES"
+    ],
+    "isins": [
+      "INF204KB15I9"
+    ],
+    "codes": [
+      "140087"
+    ]
+  },
+  "alignment": {
+    "market_dates_with_nav": 1448,
+    "market_dates_missing_nav": 8,
+    "market_dates_with_index": 1456,
+    "market_dates_missing_index": 0,
+    "complete_market_nav_index": 1448
+  },
+  "file_hashes": [
+    {
+      "file": "Quote-Equity-BANKBEES-EQ-01-01-2021-31-12-2021(1).csv",
+      "sha256": "d8ee2ba6e2cec04f1b2a4caa80f26d42781856ccb2c64d2e1e5f3b4d8d369b79",
+      "bytes": 33241
+    },
+    {
+      "file": "Quote-Equity-BANKBEES-EQ-01-01-2022-31-12-2022(1).csv",
+      "sha256": "963c678f63879f75158ca84edff865b1dc8b84f48e05e16ef715065c8fa687ba",
+      "bytes": 33257
+    },
+    {
+      "file": "Quote-Equity-BANKBEES-EQ-01-01-2023-31-12-2023(1).csv",
+      "sha256": "d337c64ee4dea9aadb148f4c7f5a5f58c961feb944bf4206d8b3c99457ead17d",
+      "bytes": 32903
+    },
+    {
+      "file": "Quote-Equity-BANKBEES-EQ-01-01-2024-31-12-2024(1).csv",
+      "sha256": "98b2e3ab84e0ecdb4c82c651f5915e24abea9ea20b3ca9b82885e22802a368e2",
+      "bytes": 33459
+    },
+    {
+      "file": "Quote-Equity-BANKBEES-EQ-01-01-2025-31-12-2025(1).csv",
+      "sha256": "a6ec720ef00fddd638ce5de3c1f9db511f3cc290d7ed37021ff557c6f3fc578c",
+      "bytes": 33385
+    },
+    {
+      "file": "Quote-Equity-BANKBEES-EQ-01-01-2026-16-11-2026(1).csv",
+      "sha256": "33ea10abec352d91d91f2e1b58b2a851f12e46e99780d762c444b1208ca66f54",
+      "bytes": 29045
+    },
+    {
+      "file": "NIFTY BANK_Historical_PR_01012021to31122021.csv",
+      "sha256": "155141e6bac404b9114d6b770e74f3859570c4d6cc248d5b8523b204b10dd232",
+      "bytes": 17903
+    },
+    {
+      "file": "NIFTY BANK_Historical_PR_01012022to31122022.csv",
+      "sha256": "62b275f8d6d79e0c54031e4d9a3dcf3d7555486692a06220d466f428d7ad37f8",
+      "bytes": 17903
+    },
+    {
+      "file": "NIFTY BANK_Historical_PR_01012023to31122023.csv",
+      "sha256": "51b81eccc3509b9dd39f0da96262fd9d5e3cc9d633346574b21014ac1d2f377a",
+      "bytes": 17759
+    },
+    {
+      "file": "NIFTY BANK_Historical_PR_01012024to31122024.csv",
+      "sha256": "491f34fb6d48558a2ce92060362606612cec8e7f9129420640983e5c34e2997f",
+      "bytes": 17636
+    },
+    {
+      "file": "NIFTY BANK_Historical_PR_01012025to31122025.csv",
+      "sha256": "f7c37da33d75b2a00013d98808bc7c1fd7c3ff84579f42b45169cebd97b9c480",
+      "bytes": 17519
+    },
+    {
+      "file": "NIFTY BANK_Historical_PR_01012026to16112026.csv",
+      "sha256": "c2607171b7ccfa56d0661af7ce719e9ed765de24175777d60cb4ed401a9fb7ca",
+      "bytes": 15233
+    },
+    {
+      "file": "01-01-2021 - 31-03-2021.txt",
+      "sha256": "1123ba4a92cca9bf856dcee21d44a6b3e85139041a8b9eb181b95956f1ed2444",
+      "bytes": 6211622
+    },
+    {
+      "file": "01-04-2021 - 29-06-2021.txt",
+      "sha256": "645ba876067bf9812946862efe987bf91d8d1e820b8738f131b84066d5512e25",
+      "bytes": 5693098
+    },
+    {
+      "file": "02-09-2026 - 16-11-2026.txt",
+      "sha256": "ba0a782c93da486e7e4312a8f582713a239dec8ae435e40a9cadc9ebb4879f89",
+      "bytes": 4026283
+    },
+    {
+      "file": "04-06-2026 - 01-09-2026.txt",
+      "sha256": "896240c368ed56ac60955641490ad4b7f390fbccae54c63658f7fc6ba79416be",
+      "bytes": 5037010
+    },
+    {
+      "file": "06-03-2026 - 03-06-2026.txt",
+      "sha256": "7baf1e034ea44fa394dd6ec752e32ad1f7af41b667cd787b66fdbc4814160bb2",
+      "bytes": 4767382
+    },
+    {
+      "file": "06-12-2025 - 05-03-2026.txt",
+      "sha256": "7cd1927ef2013a5a035681c17333a47d1a6404269802f1884b06b656f19a00e4",
+      "bytes": 4851512
+    },
+    {
+      "file": "07-09-2025 - 05-12-2025.txt",
+      "sha256": "880b76543a957faeed2e620d9e7fec5a3a03daecd09d68f09c2895e9bf9a0d91",
+      "bytes": 4929609
+    },
+    {
+      "file": "09-06-2025 - 06-09-2025.txt",
+      "sha256": "59e96a7f3890f5487a3edec34d918f3b064b196d3be4ea87977c9035b2ce6018",
+      "bytes": 5055303
+    },
+    {
+      "file": "11-03-2025 - 08-06-2025.txt",
+      "sha256": "5cada88140ed93f84ca0a9333b37b1c43e622a5584525df6b5b019d74b22ab22",
+      "bytes": 4618483
+    },
+    {
+      "file": "11-12-2024 - 10-03-2025.txt",
+      "sha256": "a4a0d444fc4fbaf36e1741e83989026eee16940a4906dfe81f3c723484c30b64",
+      "bytes": 5042823
+    },
+    {
+      "file": "12-09-2024 - 10-12-2024.txt",
+      "sha256": "f3a128b98172d9e3fb397dab6aa5430febc3bfa630cd07866c4f95d7450b9d6d",
+      "bytes": 4779521
+    },
+    {
+      "file": "14-06-2024 - 11-09-2024.txt",
+      "sha256": "c8df29f4c16fa053bd2e741f62a244fc50aad8a09773b6ff2e3dd5e2ce14fdee",
+      "bytes": 4792544
+    },
+    {
+      "file": "16-03-2024 - 13-06-2024.txt",
+      "sha256": "a3f3ae2cfdf635fc388144e76b85f31ab24f4fa61544f6e3e46ada0b2db4b5cf",
+      "bytes": 4531534
+    },
+    {
+      "file": "17-12-2023 - 15-03-2024.txt",
+      "sha256": "5a7132eb730b5725848093b766fee43194d1db2abbc8442eb9b08a57b0e63a86",
+      "bytes": 4722684
+    },
+    {
+      "file": "18-09-2023 - 16-12-2023.txt",
+      "sha256": "c1f15ef47edd0c3d0d9364fbc7962e6f4a72e88ebb337257cfdef6cfbbf7b59b",
+      "bytes": 4580603
+    },
+    {
+      "file": "20-06-2023 - 17-09-2023.txt",
+      "sha256": "1c0294d10d63998caaa2ab9dbfcb345d66fe84915c1daa63276af376e73a594c",
+      "bytes": 4744777
+    },
+    {
+      "file": "22-03-2023 - 19-06-2023.txt",
+      "sha256": "00ec1256efc7af559ebb2820eff9cd07b31ed206848cb1ea738a27ad5b26670e",
+      "bytes": 4509030
+    },
+    {
+      "file": "22-12-2022 - 21-03-2023.txt",
+      "sha256": "573a42de61740cb3fa24c36032cee2d3a5dd88bb7517f03526a6f6cac651f097",
+      "bytes": 4728759
+    },
+    {
+      "file": "23-09-2022 - 21-12-2022.txt",
+      "sha256": "529e587072df7caf4fa63b2d14c7f597b6356df539687ccdeb095669ee4bc3a8",
+      "bytes": 4451242
+    },
+    {
+      "file": "25-06-2022 - 22-09-2022.txt",
+      "sha256": "c83a71f27ca02d524354503978591a11f19538eb7c8228a7c806a1979e288364",
+      "bytes": 4388689
+    },
+    {
+      "file": "27-03-2022 - 24-06-2022.txt",
+      "sha256": "5c46df6057e9e604a86ab2a9f5fbfab32f0154d0372938711a35cb01e25eaf26",
+      "bytes": 4850706
+    },
+    {
+      "file": "27-12-2021 - 26-03-2022.txt",
+      "sha256": "75c438a788e277206e5e2fbc26477ff4fbff7f53b6524dc1bc350fadca2e0fc0",
+      "bytes": 5344755
+    },
+    {
+      "file": "28-09-2021 - 26-12-2021.txt",
+      "sha256": "c4abe7c77e7346b60a4976ac2a559a6bbd1e72f04d9658ff8bac4de9e2edd826",
+      "bytes": 5320580
+    },
+    {
+      "file": "30-06-2021 - 27-09-2021.txt",
+      "sha256": "61cc27683adba06ec80455142bfbfa702c0ed3278438cfcc7c91fadeaf56a6e4",
+      "bytes": 5605605
+    }
+  ]
+}

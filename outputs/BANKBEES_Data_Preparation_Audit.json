@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "market_rows": 1456,
+  "index_rows": 1456,
+  "nav_rows": 1451,
+  "same_date_nav_missing": 8,
+  "complete_cases": 1446,
+  "rule_dataset_rows": 1187,
+  "events": 68,
+  "scheme_code": 140087,
+  "isin": "INF204KB15I9",
+  "delivery_fields_available": false,
+  "scope": "Prespecified external validation of explainable gap rule; classifier feature set unchanged"
+}

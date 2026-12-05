@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "resamples": 5000,
+  "seed_rule": "4200 + block length",
+  "comparisons": [
+    {
+      "Block_Length": 5,
+      "Comparison": "Gap ratio minus Absolute gap",
+      "Observed_Difference": 0.005112577478791236,
+      "CI_Low": -0.023425554858412467,
+      "CI_High": 0.02980141239308947,
+      "Valid_Resamples": 5000,
+      "Attempts": 5255
+    },
+    {
+      "Block_Length": 5,
+      "Comparison": "Gap ratio minus Persistence",
+      "Observed_Difference": 0.10110228932115313,
+      "CI_Low": 0.052788636952661325,
+      "CI_High": 0.1755209353837988,
+      "Valid_Resamples": 5000,
+      "Attempts": 5255
+    },
+    {
+      "Block_Length": 5,
+      "Comparison": "Gap ratio minus Prevalence",
+      "Observed_Difference": 0.14278178956300402,
+      "CI_Low": 0.07226857535079212,
+      "CI_High": 0.25431460789466953,
+      "Valid_Resamples": 5000,
+      "Attempts": 5255
+    },
+    {
+      "Block_Length": 10,
+      "Comparison": "Gap ratio minus Absolute gap",
+      "Observed_Difference": 0.005112577478791236,
+      "CI_Low": -0.022719953415472376,
+      "CI_High": 0.02743371461655092,
+      "Valid_Resamples": 5000,
+      "Attempts": 5202
+    },
+    {
+      "Block_Length": 10,
+      "Comparison": "Gap ratio minus Persistence",
+      "Observed_Difference": 0.10110228932115313,
+      "CI_Low": 0.05032766408374286,
+      "CI_High": 0.17347688228533048,
+      "Valid_Resamples": 5000,
+      "Attempts": 5202
+    },
+    {
+      "Block_Length": 10,
+      "Comparison": "Gap ratio minus Prevalence",
+      "Observed_Difference": 0.14278178956300402,
+      "CI_Low": 0.07163503964314297,
+      "CI_High": 0.2559010259312835,
+      "Valid_Resamples": 5000,
+      "Attempts": 5202
+    }
+  ]
+}

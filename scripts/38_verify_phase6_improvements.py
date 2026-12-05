@@ -47,14 +47,14 @@ abstract_hits = first_page.search_for("Abstract")
 require(abstract_hits and abstract_hits[0].x0 < first_page.rect.width / 2 and abstract_hits[0].y0 > 180,
         "abstract must begin in the left column below the full-width author block")
 metadata = document.metadata
-require(metadata.get("title") == "An Explainable Early-Warning System for ETF Price-NAV Dislocations: A Leakage-Controlled Two-ETF Study",
+require(metadata.get("title") == "An Explainable Early-Warning System for ETF Price-NAV Dislocations: A Leakage-Controlled Three-ETF Study",
         "paper PDF title metadata is stale")
 require("Rohit Agarwal" in metadata.get("author", ""), "paper PDF author metadata is stale")
 text = "\n".join(page.get_text() for page in document)
 for forbidden in ("INSERT VERIFIED", "ADD VERIFIED", "[PLACEHOLDER]"):
     require(forbidden not in text, f"paper contains placeholder: {forbidden}")
 require("all six fund-by-omitted-year comparisons" in text, "paper omits sparse-event finding")
-require("BANKBEES is the preferred candidate" in text, "paper omits third-ETF protocol")
+require("BANKBEES changes both fund and tracked benchmark" in text, "paper omits executed third-ETF extension")
 
 for required in [
     ROOT / "docs" / "NAV_RELEASE_LOGGING_PROTOCOL.md",

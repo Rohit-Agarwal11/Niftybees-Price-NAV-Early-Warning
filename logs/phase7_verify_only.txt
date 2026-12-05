@@ -1,0 +1,322 @@
+
+=== Running 35_build_phase3_evidence.py  ===
+{
+  "status": "PASS",
+  "expected": {
+    "NIFTYBEES_gap_ratio_mean": 0.233267,
+    "SBI_gap_ratio_mean": 0.189016,
+    "current_only_scores": 1418,
+    "current_only_candidates": 213,
+    "current_only_reviews": 145,
+    "current_only_captured": 31,
+    "NIFTYBEES_market_rows": 1456,
+    "NIFTYBEES_nav_rows": 1451,
+    "NIFTYBEES_complete_rows": 1446,
+    "NIFTYBEES_model_rows": 1185,
+    "SBI_market_rows": 1456,
+    "SBI_nav_rows": 1461,
+    "SBI_complete_rows": 1446,
+    "SBI_model_rows": 1185
+  },
+  "actual": {
+    "NIFTYBEES_gap_ratio_mean": 0.23326676949033878,
+    "SBI_gap_ratio_mean": 0.189016359634832,
+    "current_only_scores": 1418,
+    "current_only_candidates": 213,
+    "current_only_reviews": 145,
+    "current_only_captured": 31,
+    "NIFTYBEES_market_rows": 1456,
+    "NIFTYBEES_nav_rows": 1451,
+    "NIFTYBEES_complete_rows": 1446,
+    "NIFTYBEES_model_rows": 1185,
+    "SBI_market_rows": 1456,
+    "SBI_nav_rows": 1461,
+    "SBI_complete_rows": 1446,
+    "SBI_model_rows": 1185
+  },
+  "source_files": [
+    "outputs/ETF_Walk_Forward_Metrics.csv",
+    "outputs/SBINIFTY50_Walk_Forward_Metrics.csv",
+    "outputs/Corrected_NAV_Delay_Summary.csv",
+    "outputs/Current_Only_Workload_Summary.csv",
+    "outputs/SBI_Paired_Bootstrap_Results.csv"
+  ]
+}
+
+=== Running 39_cost_and_continuous_gap_analysis.py  ===
+{
+  "status": "PASS",
+  "design": "adaptive past-only Current Gap Ratio alerts; untouched 2024-2026 tests",
+  "warning": "friction exceedance is a screening diagnostic, not a return or executable profit",
+  "block_bootstrap": {
+    "resamples": 5000,
+    "block_length_dates": 5,
+    "seed": 42
+  },
+  "effects": [
+    {
+      "Scope": "NIFTYBEES",
+      "Observations": 702,
+      "Dates": 702,
+      "Alerts": 108,
+      "Mean_Difference_bps": 5.094304882154882,
+      "Median_Difference_bps": 3.9778000000000002,
+      "Spearman_Score_Gap": 0.2540908018045941,
+      "Valid_Block_Resamples": 5000,
+      "Mean_Difference_bps_CI_Low": 2.1247059456792035,
+      "Mean_Difference_bps_CI_High": 8.128481499470258,
+      "Median_Difference_bps_CI_Low": 0.7552275000000003,
+      "Median_Difference_bps_CI_High": 7.214953750000005
+    },
+    {
+      "Scope": "SBI ETF",
+      "Observations": 702,
+      "Dates": 702,
+      "Alerts": 102,
+      "Mean_Difference_bps": 6.352894749803923,
+      "Median_Difference_bps": 3.0239770000000075,
+      "Spearman_Score_Gap": 0.2530326303132069,
+      "Valid_Block_Resamples": 5000,
+      "Mean_Difference_bps_CI_Low": 2.2574858625261234,
+      "Mean_Difference_bps_CI_High": 10.937147853382642,
+      "Median_Difference_bps_CI_Low": 0.7875320499999948,
+      "Median_Difference_bps_CI_High": 5.9717459999999996
+    },
+    {
+      "Scope": "Pooled two-ETF",
+      "Observations": 1404,
+      "Dates": 702,
+      "Alerts": 210,
+      "Mean_Difference_bps": 5.691715819693709,
+      "Median_Difference_bps": 3.6353189999999955,
+      "Spearman_Score_Gap": 0.2530583560648774,
+      "Valid_Block_Resamples": 5000,
+      "Mean_Difference_bps_CI_Low": 2.4810291084980816,
+      "Mean_Difference_bps_CI_High": 9.22104118152331,
+      "Median_Difference_bps_CI_Low": 1.6525160125000098,
+      "Median_Difference_bps_CI_High": 6.020299999999999
+    }
+  ],
+  "friction_stress": [
+    {
+      "Scope": "NIFTYBEES",
+      "Assumed_Friction_bps": 5,
+      "Alerted_N": 108,
+      "Alerted_Exceeds_N": 93,
+      "Alerted_Exceeds_Rate": 0.8611111111111112,
+      "Not_Alerted_N": 594,
+      "Not_Alerted_Exceeds_N": 457,
+      "Not_Alerted_Exceeds_Rate": 0.7693602693602694,
+      "Rate_Difference": 0.0917508417508418,
+      "Rate_Difference_CI_Low": 0.009301248923342026,
+      "Rate_Difference_CI_High": 0.16716644980856654
+    },
+    {
+      "Scope": "NIFTYBEES",
+      "Assumed_Friction_bps": 10,
+      "Alerted_N": 108,
+      "Alerted_Exceeds_N": 73,
+      "Alerted_Exceeds_Rate": 0.6759259259259259,
+      "Not_Alerted_N": 594,
+      "Not_Alerted_Exceeds_N": 324,
+      "Not_Alerted_Exceeds_Rate": 0.5454545454545454,
+      "Rate_Difference": 0.13047138047138052,
+      "Rate_Difference_CI_Low": 0.012936403261819867,
+      "Rate_Difference_CI_High": 0.24090731062718335
+    },
+    {
+      "Scope": "NIFTYBEES",
+      "Assumed_Friction_bps": 20,
+      "Alerted_N": 108,
+      "Alerted_Exceeds_N": 32,
+      "Alerted_Exceeds_Rate": 0.2962962962962963,
+      "Not_Alerted_N": 594,
+      "Not_Alerted_Exceeds_N": 68,
+      "Not_Alerted_Exceeds_Rate": 0.11447811447811448,
+      "Rate_Difference": 0.1818181818181818,
+      "Rate_Difference_CI_Low": 0.08931575308946094,
+      "Rate_Difference_CI_High": 0.2724237277453914
+    },
+    {
+      "Scope": "NIFTYBEES",
+      "Assumed_Friction_bps": 30,
+      "Alerted_N": 108,
+      "Alerted_Exceeds_N": 13,
+      "Alerted_Exceeds_Rate": 0.12037037037037036,
+      "Not_Alerted_N": 594,
+      "Not_Alerted_Exceeds_N": 21,
+      "Not_Alerted_Exceeds_Rate": 0.03535353535353535,
+      "Rate_Difference": 0.08501683501683502,
+      "Rate_Difference_CI_Low": 0.019099289067506495,
+      "Rate_Difference_CI_High": 0.15761234911358518
+    },
+    {
+      "Scope": "SBI ETF",
+      "Assumed_Friction_bps": 5,
+      "Alerted_N": 102,
+      "Alerted_Exceeds_N": 90,
+      "Alerted_Exceeds_Rate": 0.8823529411764706,
+      "Not_Alerted_N": 600,
+      "Not_Alerted_Exceeds_N": 482,
+      "Not_Alerted_Exceeds_Rate": 0.8033333333333333,
+      "Rate_Difference": 0.07901960784313722,
+      "Rate_Difference_CI_Low": 0.0005507701995944596,
+      "Rate_Difference_CI_High": 0.14936926155240107
+    },
+    {
+      "Scope": "SBI ETF",
+      "Assumed_Friction_bps": 10,
+      "Alerted_N": 102,
+      "Alerted_Exceeds_N": 76,
+      "Alerted_Exceeds_Rate": 0.7450980392156863,
+      "Not_Alerted_N": 600,
+      "Not_Alerted_Exceeds_N": 356,
+      "Not_Alerted_Exceeds_Rate": 0.5933333333333334,
+      "Rate_Difference": 0.1517647058823529,
+      "Rate_Difference_CI_Low": 0.04967461340206179,
+      "Rate_Difference_CI_High": 0.2516775948868753
+    },
+    {
+      "Scope": "SBI ETF",
+      "Assumed_Friction_bps": 20,
+      "Alerted_N": 102,
+      "Alerted_Exceeds_N": 34,
+      "Alerted_Exceeds_Rate": 0.3333333333333333,
+      "Not_Alerted_N": 600,
+      "Not_Alerted_Exceeds_N": 85,
+      "Not_Alerted_Exceeds_Rate": 0.14166666666666666,
+      "Rate_Difference": 0.19166666666666665,
+      "Rate_Difference_CI_Low": 0.09165605487356697,
+      "Rate_Difference_CI_High": 0.29090192387889047
+    },
+    {
+      "Scope": "SBI ETF",
+      "Assumed_Friction_bps": 30,
+      "Alerted_N": 102,
+      "Alerted_Exceeds_N": 12,
+      "Alerted_Exceeds_Rate": 0.11764705882352941,
+      "Not_Alerted_N": 600,
+      "Not_Alerted_Exceeds_N": 23,
+      "Not_Alerted_Exceeds_Rate": 0.03833333333333333,
+      "Rate_Difference": 0.07931372549019608,
+      "Rate_Difference_CI_Low": 0.016834576998130502,
+      "Rate_Difference_CI_High": 0.1427042135350245
+    },
+    {
+      "Scope": "Pooled two-ETF",
+      "Assumed_Friction_bps": 5,
+      "Alerted_N": 210,
+      "Alerted_Exceeds_N": 183,
+      "Alerted_Exceeds_Rate": 0.8714285714285714,
+      "Not_Alerted_N": 1194,
+      "Not_Alerted_Exceeds_N": 939,
+      "Not_Alerted_Exceeds_Rate": 0.7864321608040201,
+      "Rate_Difference": 0.08499641062455132,
+      "Rate_Difference_CI_Low": 0.02304035101296423,
+      "Rate_Difference_CI_High": 0.14288202111922027
+    },
+    {
+      "Scope": "Pooled two-ETF",
+      "Assumed_Friction_bps": 10,
+      "Alerted_N": 210,
+      "Alerted_Exceeds_N": 149,
+      "Alerted_Exceeds_Rate": 0.7095238095238096,
+      "Not_Alerted_N": 1194,
+      "Not_Alerted_Exceeds_N": 680,
+      "Not_Alerted_Exceeds_Rate": 0.5695142378559463,
+      "Rate_Difference": 0.1400095716678632,
+      "Rate_Difference_CI_Low": 0.0501217714578745,
+      "Rate_Difference_CI_High": 0.2233665222467352
+    },
+    {
+      "Scope": "Pooled two-ETF",
+      "Assumed_Friction_bps": 20,
+      "Alerted_N": 210,
+      "Alerted_Exceeds_N": 66,
+      "Alerted_Exceeds_Rate": 0.3142857142857143,
+      "Not_Alerted_N": 1194,
+      "Not_Alerted_Exceeds_N": 153,
+      "Not_Alerted_Exceeds_Rate": 0.12814070351758794,
+      "Rate_Difference": 0.18614501076812634,
+      "Rate_Difference_CI_Low": 0.10365671119276554,
+      "Rate_Difference_CI_High": 0.26411679029073476
+    },
+    {
+      "Scope": "Pooled two-ETF",
+      "Assumed_Friction_bps": 30,
+      "Alerted_N": 210,
+      "Alerted_Exceeds_N": 25,
+      "Alerted_Exceeds_Rate": 0.11904761904761904,
+      "Not_Alerted_N": 1194,
+      "Not_Alerted_Exceeds_N": 44,
+      "Not_Alerted_Exceeds_Rate": 0.03685092127303183,
+      "Rate_Difference": 0.08219669777458721,
+      "Rate_Difference_CI_Low": 0.02509742412988116,
+      "Rate_Difference_CI_High": 0.14292985665655464
+    }
+  ]
+}
+
+=== Running 05_verify_reported_results.py  ===
+PASS: all data counts, split counts, reported metrics, ex-ante alert policies and robustness results match the final paper.
+
+=== Running 27_verify_two_etf_results.py  ===
+PASS: second-ETF identity, sample, walk-forward metrics and two-ETF queue match the final paper.
+
+=== Running 29_verify_review_supplement.py . ===
+PASS: candidate flags, queue selections and counts (1404, 210, 142, 68, 127, 31)
+Fold 1, Logistic Regression: 1/4 near-best; 1 tied
+Fold 1, Decision Tree: 1/24 near-best; 1 tied
+Fold 1, Random Forest: 3/36 near-best; 2 tied
+Fold 2, Logistic Regression: 1/4 near-best; 1 tied
+Fold 2, Decision Tree: 13/24 near-best; 1 tied
+Fold 2, Random Forest: 2/36 near-best; 2 tied
+Fold 3, Logistic Regression: 1/4 near-best; 1 tied
+Fold 3, Decision Tree: 4/24 near-best; 1 tied
+Fold 3, Random Forest: 4/36 near-best; 1 tied
+PASS: SBI tuning-grid sensitivity
+
+=== Running 33_verify_features_and_rules.py  ===
+PASS ETF: 1185 labels, 29625 predictors, 2808 independently recalculated transparent-rule cutoffs, 7020 alert decisions.
+PASS SBINIFTY50: 1185 labels, 29625 predictors, 2808 independently recalculated transparent-rule cutoffs, 7020 alert decisions.
+
+=== Running 34_verify_final_evidence.py  ===
+ block_length                          comparison  observed  lower_95  upper_95  valid_resamples  attempts
+            5                   Gap ratio mean AP  0.189016  0.129478  0.277720             2000      2004
+            5 Gap ratio minus Logistic Regression  0.060552 -0.063959  0.143080             2000      2004
+            5       Gap ratio minus Decision Tree  0.083240  0.025665  0.170932             2000      2004
+            5       Gap ratio minus Random Forest  0.060932 -0.008002  0.130095             2000      2004
+           10                   Gap ratio mean AP  0.189016  0.128490  0.270993             2000      2001
+           10 Gap ratio minus Logistic Regression  0.060552 -0.079796  0.136950             2000      2001
+           10       Gap ratio minus Decision Tree  0.083240  0.026382  0.162606             2000      2001
+           10       Gap ratio minus Random Forest  0.060932 -0.006440  0.126667             2000      2001
+PASS: corrected delay predictions and PR-AUC, current-only queue counts and rates; SBI bootstrap table loaded.
+
+=== Running 38_verify_phase6_improvements.py  ===
+{
+  "status": "PASS",
+  "paper_pages": 6,
+  "paper_format": "US Letter, two columns, column-wise abstract",
+  "sparse_event_checks": "6/6 gap-ratio leave-one-year-out leaders",
+  "nav_log_schema_fields": 15
+}
+
+=== Running 40_verify_cost_continuous_gap.py  ===
+{
+  "status": "PASS",
+  "observations": 1404,
+  "adaptive_alerts": 210,
+  "pooled_mean_gap_difference_bps": 5.691715819693709,
+  "pooled_20bps_alerted_exceedance_rate": 0.3142857142857143
+}
+
+=== Running 47_verify_three_etf_extension.py  ===
+{
+  "status": "PASS",
+  "bankbees_mean_pr_auc": 0.22566708396749094,
+  "three_etf_observations": 2108,
+  "three_etf_queue_reviews": 198,
+  "pooled_mean_difference_bps": 5.046252854281889
+}
+
+Requested reproduction checks completed successfully.
