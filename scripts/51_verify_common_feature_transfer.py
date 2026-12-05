@@ -18,7 +18,7 @@ for name in ["Current Gap Ratio","Transferred Logistic","Transferred Tree","Tran
     req(name in summary.index and np.isfinite(summary.loc[name,"Mean_PR_AUC"]),f"missing {name}")
 req((OUT/"BANKBEES_Common_Feature_Paired_Intervals.csv").is_file(),"paired intervals")
 paper=(ROOT/"paper"/"phase3_main.tex").read_text()
-for phrase in ["Common-feature classifier transfer", "0.213 for the locked forest", "source validation periods contain 7, 49 and 12 events"]:
+for phrase in ["Common-feature classifier transfer", "0.213 for the locked forest", "source validation periods contain 7, 49 and 12 events", "reduces the BANKBEES test set from 704 to 702 forecasts", "model minus ratio", "0.170 for the locked tree", "including zero for logistic and forest models"]:
     req(phrase in paper,f"paper missing {phrase}")
 for phrase in ["The authors used ChatGPT (OpenAI)", "reviewed and validated the AI-assisted work", "take full responsibility for its accuracy, integrity and originality"]:
     req(phrase in paper,f"AI-use declaration missing required phrase: {phrase}")

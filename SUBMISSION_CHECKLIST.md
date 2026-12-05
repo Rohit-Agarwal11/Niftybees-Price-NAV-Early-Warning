@@ -4,7 +4,7 @@
 
 - `paper/main.pdf` — verified final three-ETF manuscript with the common-feature classifier-transfer robustness extension.
 - Public repository URL: https://github.com/Rohit-Agarwal11/Niftybees-Price-NAV-Early-Warning
-- Final PDF SHA-256: `7a115350ee411f6e168afae3a3f5fae2ae8e939b49c996b8e8cda8c97e5b8d0d`
+- Final PDF SHA-256: `b3b67b8069cf43f1c9deea6fffaf12c000c6b45d721345b238366c8c5e53542e`
 - Format: six-page US Letter, two columns, with the abstract and index terms beginning in the left column below the full-width title/author block, matching the supplied 17A-V2 layout.
 
 ## Reviewer entry points

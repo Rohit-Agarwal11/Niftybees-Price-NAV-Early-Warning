@@ -14,6 +14,12 @@
 
 # Changelog
 
+## 2026-12-05 — BANKBEES reporting reconciliation
+
+- Explained why the prespecified 704-forecast BANKBEES panel reports 0.226 while the 702-forecast common-feature panel reports 0.227.
+- Standardized the classifier-transfer interval direction as model minus gap ratio and reported all six paired intervals and model means.
+- Scoped the abstract's interval statement to the logistic and forest comparisons for which zero is included.
+
 ## 2026-12-05 — Course AI-use declaration
 
 - Replaced the generic generative-AI note with the course-required disclosure naming ChatGPT (OpenAI), describing its actual uses and recording the authors' independent validation and responsibility.

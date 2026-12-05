@@ -55,7 +55,9 @@ A separate post-hoc robustness extension removes only the unavailable delivery
 percentage and constructs the same 24 benchmark-generic predictors for all
 three funds. Classifiers are trained and tuned only on earlier NIFTYBEES and
 SBI ETF observations, then frozen and tested on BANKBEES. Source validation
-contains 7, 49 and 12 events across the three folds. Mean BANKBEES PR-AUC is
+contains 7, 49 and 12 events across the three folds. Common-schema filtering
+reduces the BANKBEES test set from 704 to 702 forecasts, explaining why the
+ratio's rounded mean changes from **0.226** to **0.227**. Mean BANKBEES PR-AUC is
 **0.227** for the gap ratio, **0.213** for the tuning-free locked forest and
 **0.201** for transferred logistic regression. Paired intervals for logistic
 and forest comparisons against the ratio include zero. See

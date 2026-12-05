@@ -28,7 +28,7 @@ dependency=json.loads((OUT/'Same_Benchmark_Dependency_Audit.json').read_text())
 req(dependency['shared_test_dates']==702 and dependency['overlapping_events']==40,'same-benchmark overlap')
 req(np.isclose(dependency['absolute_next_gap_pearson'],0.7995002557751352),'same-benchmark Pearson correlation')
 req(np.isclose(dependency['absolute_next_gap_spearman'],0.641884499156066),'same-benchmark Spearman correlation')
-text='\n'.join(page.get_text() for page in __import__('fitz').open(ROOT/'paper'/'main.pdf'))
+text=' '.join(' '.join(page.get_text().split()) for page in __import__('fitz').open(ROOT/'paper'/'main.pdf')).replace('- ', '-')
 for phrase in ['Leakage-Controlled Three-ETF Study','BANKBEES','2,108 held-out ETF dates','5.05 basis points']:
     req(phrase in text,f'paper missing {phrase}')
 source=(ROOT/'paper'/'phase3_main.tex').read_text()

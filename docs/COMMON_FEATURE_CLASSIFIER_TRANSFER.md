@@ -24,6 +24,11 @@ classifiers without imputing that field and is explicitly post hoc.
 The source validation periods contain 7, 49 and 12 events. The BANKBEES test
 periods contain 20, 3 and 33 events.
 
+The common-schema filter removes two BANKBEES test forecasts that do not have
+the shared predictor schema, reducing the test set from 704 to 702 forecasts.
+This changes the gap ratio's rounded mean PR-AUC from 0.226 in the prespecified
+rule panel to 0.227 in this common-feature panel.
+
 ## Results
 
 | Model | Mean BANKBEES PR-AUC |
@@ -37,9 +42,12 @@ periods contain 20, 3 and 33 events.
 | Locked decision tree | 0.170 |
 | Historical prevalence | 0.083 |
 
-Five-date paired moving-block intervals for transferred logistic regression,
-transferred random forest and the locked forest relative to the gap ratio all
-include zero. Only the locked tree is reliably worse. The result therefore
+Five-date paired moving-block intervals are reported as model minus gap ratio,
+so negative differences favour the ratio: transferred logistic regression
+[-0.131, 0.164], transferred tree [-0.134, 0.007], transferred random forest
+[-0.117, 0.168], locked logistic regression [-0.150, 0.136], locked tree
+[-0.137, -0.003], and locked forest [-0.079, 0.072]. All include zero except
+the locked-tree interval. The result therefore
 supports classifier transfer as a completed external test while preserving the
 paper's restrained conclusion: the transparent ratio has the highest observed
 mean ranking, but universal superiority over logistic or forest models is not
