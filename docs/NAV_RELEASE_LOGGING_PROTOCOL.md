@@ -29,6 +29,17 @@ The command appends to `data/operational/NAV_Availability_Log.csv`. The empty
 template in `data/raw/NAV_Availability_Log_Template.csv` documents the schema
 without pretending that retrospective timestamps were observed.
 
+## Activation status
+
+The operational log was initialized on 5 December 2026. It contained zero
+completed trading-day observations at the manuscript freeze. This zero is an
+explicit evidence boundary, not an estimate of NAV timeliness. Each subsequent
+row must be recorded at the stated retrieval time using the command above.
+The public count and evidence boundary are maintained in
+`docs/NAV_RELEASE_LOGGING_STATUS.md`; the row-level operational log is
+git-ignored so that local source paths and operating timestamps are not
+published automatically.
+
 ## Evidence boundary
 
 Only rows recorded contemporaneously may be used to estimate real late-NAV

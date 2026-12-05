@@ -147,6 +147,7 @@ The manuscript release is published on `main`. A public single-branch clone of t
 Phase 6 adds evidence and operating controls without changing the frozen primary models or labels:
 
 - `scripts/36_record_nav_availability.py` prospectively records actual NAV retrieval time, current/fallback/missing status, scheme identity and source-file hash. It is intentionally not run by `run_all.py` because it requires a real contemporaneous observation.
+- The git-ignored `data/operational/NAV_Availability_Log.csv` was initialized on 5 December 2026 with zero completed trading-day observations. Only contemporaneously observed retrievals may be appended; the empty file is not presented as availability evidence. The public activation boundary is recorded in `docs/NAV_RELEASE_LOGGING_STATUS.md`.
 - `scripts/37_sparse_event_stability.py` decomposes the untouched annual predictions by quarter and tests leave-one-test-year-out ranking stability. Three of twelve quarters per fund have at most one event; the gap ratio remains the mean PR-AUC leader in all six leave-one-year-out comparisons.
 - `scripts/38_verify_phase6_improvements.py` checks those outputs, the NAV log contract, manuscript metadata, required protocols and placeholders.
 - The manuscript figures are generated at the actual IEEE single-column width, and the paper includes the sparse-event interpretation and prospective NAV-logging boundary.

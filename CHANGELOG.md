@@ -21,6 +21,8 @@
 - Added non-alerted comparators to the illustrative 5/10/20/30-bps friction screens.
 - Cited the pre-results BANKBEES protocol commit, restored verified DOI/official reference records, and replaced wildcard reproduction paths with exact filenames.
 - Archived intermediate status documents so the repository root emphasizes the README, executable workflow, data documentation and final paper.
+- Defined the Table VII alert abbreviations, added pooled alerted-minus-non-alerted rate differences with dependent-data intervals, and restored the official SEBI circular URL.
+- Initialized the prospective NAV-availability log with an explicit zero-observation evidence boundary; no historical release time was imputed.
 
 ## Continuous-gap and assumed-friction robustness (2026-12-04)
 

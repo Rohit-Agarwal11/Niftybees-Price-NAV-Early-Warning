@@ -31,5 +31,9 @@ req(np.isclose(dependency['absolute_next_gap_spearman'],0.641884499156066),'same
 text='\n'.join(page.get_text() for page in __import__('fitz').open(ROOT/'paper'/'main.pdf'))
 for phrase in ['Leakage-Controlled Three-ETF Study','BANKBEES','2,108 held-out ETF dates','5.05 basis points']:
     req(phrase in text,f'paper missing {phrase}')
+source=(ROOT/'paper'/'phase3_main.tex').read_text()
+for phrase in ['A = alerted, N = non-alerted','+17.1 [9.9, 24.3]','1774024028162.pdf',
+               'zero completed trading-day observations']:
+    req(phrase in source,f'paper source missing {phrase}')
 print(json.dumps({'status':'PASS','bankbees_mean_pr_auc':float(mean['Current Gap Ratio']),
  'three_etf_observations':2108,'three_etf_queue_reviews':198,'pooled_mean_difference_bps':float(e.Mean_Difference_bps)},indent=2))
