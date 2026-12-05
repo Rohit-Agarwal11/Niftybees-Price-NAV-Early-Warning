@@ -23,6 +23,7 @@
 - Archived intermediate status documents so the repository root emphasizes the README, executable workflow, data documentation and final paper.
 - Defined the Table VII alert abbreviations, added pooled alerted-minus-non-alerted rate differences with dependent-data intervals, and restored the official SEBI circular URL.
 - Initialized the prospective NAV-availability log with an explicit zero-observation evidence boundary; no historical release time was imputed.
+- Archived the remaining Phase 1 verification note and legacy Phase 3 deliverable checksum so the repository root opens on the README, reproduction instructions and submission files.
 
 ## Continuous-gap and assumed-friction robustness (2026-12-04)
 

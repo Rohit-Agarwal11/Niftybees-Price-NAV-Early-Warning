@@ -135,7 +135,7 @@ model reaches only **0.145 mean PR-AUC**, below the original gap ratio's
 - SBI paired block bootstrap (2,000 valid draws at each of five and ten observations): individual 95% intervals exclude zero only for gap-ratio versus decision tree. See `outputs/SBI_Paired_Bootstrap_Results.csv`.
 - Current-information-only continuous-history replay: 1,418 ETF-date scores, 213 candidates, 145 review dates, two reviewed unknown outcomes, 31/143 known-outcome precision (21.68%), 31/127 known-event recall (24.41%). This differs from the original labelled-sample queue (142 reviews) in both eligibility and history policy. Neither is a live deployment.
 - Actual historical NAV publication timestamps are unavailable; the 11 p.m. IST cutoff remains a regulatory-based operating assumption. Script 31 is a scenario test, not a measured delay frequency.
-- `python run_all.py --verify-only` checks saved evidence; `python run_all.py --supplement-only` regenerates the supplement. The full command performs analytical reproduction, not PDF generation. See `PHASE1_VERIFICATION.md` and `REPRODUCIBILITY.md`.
+- `python run_all.py --verify-only` checks saved evidence; `python run_all.py --supplement-only` regenerates the supplement. The full command performs analytical reproduction, not PDF generation. See `docs/archive/PHASE1_VERIFICATION.md` and `REPRODUCIBILITY.md`.
 - `paper/main.pdf` is the Phase 3 manuscript; `paper/phase3_main.tex` is its Overleaf-ready source.
 
 ## Phase 4 release verification
