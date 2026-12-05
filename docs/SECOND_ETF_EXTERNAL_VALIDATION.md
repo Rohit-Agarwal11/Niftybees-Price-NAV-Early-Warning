@@ -1,11 +1,14 @@
-# Second-ETF external validation
+# Separately sourced same-benchmark replication
 
 ## Purpose
 
 SBI ETF Nifty 50 tests whether the NIFTYBEES result transfers to a separately
 sourced fund without changing the feature set, label, folds, purge rule, tuning
-grids or random seed. It is external validation across issuers for two ETFs
-tracking the NIFTY 50 TRI, not evidence for every ETF category.
+grids or random seed. It is replication across issuers using separately sourced
+files, but it is not independent external evidence because both ETFs track the
+same benchmark and their held-out outcomes are highly correlated. It supports
+transfer across issuers tracking the NIFTY 50 TRI, not across ETF categories.
+BANKBEES provides the benchmark-transfer external validation.
 
 ## Identity and source audit
 

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "shared_test_dates": 702,
+  "absolute_next_gap_pearson": 0.7995002557751352,
+  "absolute_next_gap_spearman": 0.641884499156066,
+  "niftybees_events": 65,
+  "sbi_events": 62,
+  "overlapping_events": 40,
+  "expected_overlap_under_independence": 5.7407407407407405,
+  "interpretation": "Separately sourced same-benchmark replication; outcomes are highly correlated and are not independent evidence."
+}

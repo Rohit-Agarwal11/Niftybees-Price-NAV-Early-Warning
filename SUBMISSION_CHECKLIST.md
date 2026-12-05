@@ -10,10 +10,10 @@
 ## Reviewer entry points
 
 1. Read `README.md` for the research question, headline findings and commands.
-2. Read `PHASE6_LIMITATION_REDUCTION.md` for the limitation-to-evidence map and `PHASE5_SUBMISSION_AUDIT.md` for the prior paper/repository consistency check.
+2. Read `docs/archive/PHASE6_LIMITATION_REDUCTION.md` for the limitation-to-evidence map and `docs/archive/PHASE5_SUBMISSION_AUDIT.md` for the prior paper/repository consistency check.
 3. Run `python scripts/27_verify_two_etf_results.py` for a fast check of the second-ETF and joint-capacity claims.
 4. Run `python run_all.py --verify-only`, then `python run_all.py` for full analytical reproduction with pinned dependencies.
-5. Open `notebooks/ETF_Project_Complete_Steps_1_to_8.ipynb` for notebook-based inspection; the historical filename is retained, and its final section contains the two-ETF extension.
+5. Open `notebooks/ETF_Project_Complete_Steps_1_to_8.ipynb` for notebook-based inspection of the original modeling workflow. The prespecified BANKBEES extension and dependence audit are executable in scripts 41–48 and are included in `run_all.py`.
 6. Use `REPRODUCIBILITY.md` to map each paper table to exact output files.
 7. Use `docs/source_register.csv` for the complete two-ETF source identity record.
 8. Use `MANIFEST_SHA256.txt` for the complete committed-file snapshot and the PDF hash above for the exact submission manuscript.

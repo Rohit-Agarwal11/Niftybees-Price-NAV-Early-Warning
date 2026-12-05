@@ -20,6 +20,7 @@ CORE = [
     '41_prepare_third_etf_data.py','42_third_etf_rule_validation.py',
     '43_third_etf_online_policy.py','44_three_etf_capacity_policy.py',
     '45_bankbees_block_bootstrap.py','46_three_etf_continuous_gap.py',
+    '48_same_benchmark_dependency_audit.py',
     '04_make_report_figures.py',
 ]
 CHECKS = [

@@ -4,10 +4,10 @@
 
 This repository reproduces the final paper on next-trading-day warnings of
 unusually large differences between an ETF closing price and its official net
-asset value (NAV). NIFTYBEES is the development fund, SBI ETF Nifty 50 is the
-same-benchmark external validation fund, and BANKBEES is the prespecified
-sector-index rule validation. Every NSE and AMFI identity is reconciled before
-analysis.
+asset value (NAV). NIFTYBEES is the development fund, SBI ETF Nifty 50 is a
+separately sourced same-benchmark replication, and BANKBEES is the
+prespecified sector-index external validation. Every NSE and AMFI identity is
+reconciled before analysis.
 
 The project is an **early-warning and risk-monitoring study**. It does not claim a risk-free arbitrage opportunity and is not an investment recommendation.
 
@@ -15,11 +15,16 @@ The project is an **early-warning and risk-monitoring study**. It does not claim
 
 Do complex machine-learning models provide more reliable next-trading-day
 warnings of abnormal ETF price–NAV dislocations than a transparent current-gap
-rule, and does the result transfer to a second fund under a frozen design?
+rule, and does the transparent result transfer across issuers and to a
+different benchmark under a frozen design?
 
-### Two-ETF external-validation finding
+### Correlated two-ETF replication finding
 
-The complete NIFTYBEES design was frozen and applied to SBI ETF Nifty 50. The
+The complete NIFTYBEES design was frozen and applied to separately sourced SBI
+ETF Nifty 50 files. This is not independent evidence: across 702 shared test
+dates, absolute next-day gaps have Pearson correlation **0.800** and Spearman
+correlation **0.642**; **40 of 65** NIFTYBEES events coincide with SBI events,
+versus **5.74** expected under independence. The
 second panel contains **1,185** leakage-safe observations and **75** events.
 Across the same 2024–2026 folds, the current gap-to-threshold ratio again has
 the highest mean PR-AUC: **0.189**, versus **0.129** logistic regression,
@@ -30,7 +35,7 @@ The SBI ETF NSE symbol changed from `SETFNIF50` to `SBINIFTY50` on the supplied
 history. Script 22 retains both source symbols and maps them to the verified
 AMFI identity: scheme code `135106`, ISIN `INF200KA1FS1`.
 
-### Third-ETF external-validation finding
+### Prespecified third-ETF external-validation finding
 
 BANKBEES is reconciled as NSE symbol `BANKBEES`, AMFI scheme `140087`, ISIN
 `INF204KB15I9`, and NIFTY BANK benchmark. The leakage-safe rule panel contains
@@ -41,7 +46,8 @@ Paired moving-block intervals separate the ratio from prevalence and
 persistence but include zero against the absolute-gap rule. The NSE quote
 exports omit delivery fields, so BANKBEES is used for frozen-rule validation;
 classifier delivery inputs are neither imputed nor silently removed. Complete
-results are in `docs/THIRD_ETF_RESULTS.md`.
+results are in `docs/THIRD_ETF_RESULTS.md`. The protocol was committed on
+4 December 2026, before results, in commit [`d4ba691`](https://github.com/Rohit-Agarwal11/Niftybees-Price-NAV-Early-Warning/commit/d4ba691).
 
 ### Three-ETF capacity and magnitude finding
 
@@ -134,7 +140,7 @@ model reaches only **0.145 mean PR-AUC**, below the original gap ratio's
 
 ## Phase 4 release verification
 
-The Phase 3 release is published on `main`. A public single-branch clone of the merged commit completed both `python run_all.py --verify-only` and the unqualified full retuning workflow with exit code 0. The full run rebuilt the datasets, all primary and robustness analyses, both ETF pipelines, corrected delayed-NAV evidence and final assertions. See `PHASE4_RELEASE_STATUS.md` and `logs/phase4_full_clean_run.txt`. This verifies a clean checkout in the available runtime; it does not claim an independently installed operating system or package environment.
+The manuscript release is published on `main`. A public single-branch clone of the merged commit completed both `python run_all.py --verify-only` and the unqualified full retuning workflow with exit code 0. The full run rebuilt the datasets, all primary and robustness analyses, the ETF pipelines, corrected delayed-NAV evidence and final assertions. See `docs/archive/PHASE4_RELEASE_STATUS.md` and `logs/phase4_full_clean_run.txt`. This verifies a clean checkout in the available runtime; it does not claim an independently installed operating system or package environment.
 
 ## Phase 6 limitation reduction
 
@@ -144,13 +150,13 @@ Phase 6 adds evidence and operating controls without changing the frozen primary
 - `scripts/37_sparse_event_stability.py` decomposes the untouched annual predictions by quarter and tests leave-one-test-year-out ranking stability. Three of twelve quarters per fund have at most one event; the gap ratio remains the mean PR-AUC leader in all six leave-one-year-out comparisons.
 - `scripts/38_verify_phase6_improvements.py` checks those outputs, the NAV log contract, manuscript metadata, required protocols and placeholders.
 - The manuscript figures are generated at the actual IEEE single-column width, and the paper includes the sparse-event interpretation and prospective NAV-logging boundary.
-- `docs/THIRD_ETF_EXTENSION_PROTOCOL.md` pre-specifies BANKBEES as the preferred next benchmark extension. No third-fund result is claimed without reconciled official data.
+- `docs/THIRD_ETF_EXTENSION_PROTOCOL.md` pre-specified BANKBEES as the preferred next benchmark extension. The subsequently obtained official files were identity-reconciled before the frozen rule and operating policy were evaluated; results are documented in `docs/THIRD_ETF_RESULTS.md`.
 
-See `PHASE6_LIMITATION_REDUCTION.md` for the limitation-to-evidence map. Exact archived results require the pinned versions in `requirements.txt`; a complete retuning run can take tens of minutes on a typical laptop.
+See `docs/archive/PHASE6_LIMITATION_REDUCTION.md` for the limitation-to-evidence map. Exact archived results require the pinned versions in `requirements.txt`; a complete retuning run can take tens of minutes on a typical laptop.
 
 ### Continuous-gap and assumed-friction robustness
 
-Script 39 evaluates the deployable adaptive Current Gap Ratio policy on all 1,404 untouched 2024–2026 ETF test observations. Alerted dates have mean next-session absolute gaps 5.09 bps larger than non-alerted dates for NIFTYBEES (95% moving-block interval 2.12–8.13) and 6.35 bps larger for SBI ETF (2.26–10.94). The date-clustered pooled difference is 5.69 bps (2.48–9.22), with a pooled score–gap Spearman correlation of 0.253.
+Script 39 evaluates the deployable adaptive Current Gap Ratio policy on all 1,404 untouched 2024–2026 ETF test observations. Alerted dates have mean next-session absolute gaps 5.09 bps larger than non-alerted dates for NIFTYBEES (95% moving-block interval 2.12–8.13) and 6.35 bps larger for SBI ETF (2.26–10.94). The date-clustered moving-block pooled difference is 5.69 bps (2.48–9.22), with a pooled score–gap Spearman correlation of 0.253.
 
 At an assumed 20-bps friction screen, 31.4% of adaptive alerted outcomes exceed the threshold versus 12.8% of non-alerted outcomes. This is a screening diagnostic, not an observed transaction cost, return or executable profit; trade direction, spreads, depth, latency, taxes and realized execution prices are unavailable. See `docs/COST_AND_CONTINUOUS_GAP_RESULTS.md` and run `python scripts/40_verify_cost_continuous_gap.py`.
 

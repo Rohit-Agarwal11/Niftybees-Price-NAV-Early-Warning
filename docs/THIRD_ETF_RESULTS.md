@@ -1,5 +1,8 @@
 # Prespecified BANKBEES external validation
 
+The design was committed on 4 December 2026 before BANKBEES results were
+generated (commit [`d4ba691`](https://github.com/Rohit-Agarwal11/Niftybees-Price-NAV-Early-Warning/commit/d4ba691)).
+
 ## Source identity and coverage
 
 - NSE symbol: `BANKBEES`

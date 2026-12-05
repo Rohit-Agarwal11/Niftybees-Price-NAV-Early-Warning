@@ -24,6 +24,10 @@ req(q['ETF_Events']==183 and q['Captured_ETF_Events']==37,'queue outcomes')
 e=pd.read_csv(OUT/'Three_ETF_Continuous_Gap_Effects.csv').set_index('Scope').loc['Pooled three-ETF']
 req(int(e.Observations)==2108 and int(e.Alerts)==314,'continuous counts')
 req(np.isclose(e.Mean_Difference_bps,5.046252854281889) and e.CI_Low>0,'continuous effect')
+dependency=json.loads((OUT/'Same_Benchmark_Dependency_Audit.json').read_text())
+req(dependency['shared_test_dates']==702 and dependency['overlapping_events']==40,'same-benchmark overlap')
+req(np.isclose(dependency['absolute_next_gap_pearson'],0.7995002557751352),'same-benchmark Pearson correlation')
+req(np.isclose(dependency['absolute_next_gap_spearman'],0.641884499156066),'same-benchmark Spearman correlation')
 text='\n'.join(page.get_text() for page in __import__('fitz').open(ROOT/'paper'/'main.pdf'))
 for phrase in ['Leakage-Controlled Three-ETF Study','BANKBEES','2,108 held-out ETF dates','5.05 basis points']:
     req(phrase in text,f'paper missing {phrase}')

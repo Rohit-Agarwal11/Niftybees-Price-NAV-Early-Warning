@@ -27,6 +27,6 @@ Phase 3 converts the verified Phase 2 evidence into the definitive two-column ma
 - `paper/main.pdf` — definitive Phase 3 manuscript.
 - `paper/phase3_main.tex` — LaTeX source.
 - `outputs/Phase3_Evidence_Audit.json` — central numerical assertions.
-- `docs/PHASE3_REVIEW_RESPONSE.md` — point-by-point response.
-- `docs/PHASE3_RUBRIC_AUDIT.md` — criterion-level readiness assessment.
+- `docs/archive/PHASE3_REVIEW_RESPONSE.md` — point-by-point response.
+- `docs/archive/PHASE3_RUBRIC_AUDIT.md` — criterion-level readiness assessment.
 

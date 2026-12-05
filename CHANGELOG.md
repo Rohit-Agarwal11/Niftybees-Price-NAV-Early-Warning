@@ -14,6 +14,14 @@
 
 # Changelog
 
+## 2026-12-05 — Reviewer consistency correction
+
+- Reclassified SBI ETF as a separately sourced but highly correlated same-benchmark replication; BANKBEES now carries the benchmark-transfer external-validation claim.
+- Added a reproducible shared-date dependence audit: 0.800 Pearson and 0.642 Spearman absolute-gap correlation, with 40 shared events versus 5.74 expected under independence.
+- Added non-alerted comparators to the illustrative 5/10/20/30-bps friction screens.
+- Cited the pre-results BANKBEES protocol commit, restored verified DOI/official reference records, and replaced wildcard reproduction paths with exact filenames.
+- Archived intermediate status documents so the repository root emphasizes the README, executable workflow, data documentation and final paper.
+
 ## Continuous-gap and assumed-friction robustness (2026-12-04)
 
 - Added a deployable-policy continuous outcome analysis using every untouched two-ETF test observation.
@@ -28,9 +36,9 @@
 - Matched the reference layout's US Letter page, Times typography, centered Roman-numeral sections, italic lettered subsections, Roman table numbering and `Fig.` captions.
 - Added automated checks for the Letter page size and column-wise abstract placement.
 
-## 2026-12-02 — Two-ETF external validation and capacity policy
+## 2026-12-02 — Two-ETF same-benchmark replication and capacity policy
 
-- Added SBI ETF Nifty 50 as an independently sourced external-validation fund,
+- Added SBI ETF Nifty 50 as a separately sourced same-benchmark replication fund,
   reconciling the NSE rename from `SETFNIF50` to `SBINIFTY50` against AMFI
   scheme code 135106 and ISIN INF200KA1FS1.
 - Applied the frozen NIFTYBEES features, rolling label, purge boundaries,

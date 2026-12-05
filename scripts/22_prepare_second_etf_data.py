@@ -1,4 +1,4 @@
-"""Prepare an independently sourced SBI Nifty 50 ETF extension panel.
+"""Prepare a separately sourced, same-benchmark SBI Nifty 50 ETF panel.
 
 The market files are the six user-downloaded NSE security archives.  The NAV
 files are the two official AMFI Excel exports for scheme 135106 / ISIN
