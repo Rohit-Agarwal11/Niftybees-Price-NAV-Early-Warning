@@ -49,6 +49,18 @@ classifier delivery inputs are neither imputed nor silently removed. Complete
 results are in `docs/THIRD_ETF_RESULTS.md`. The protocol was committed on
 4 December 2026, before results, in commit [`d4ba691`](https://github.com/Rohit-Agarwal11/Niftybees-Price-NAV-Early-Warning/commit/d4ba691).
 
+### Common-feature classifier transfer
+
+A separate post-hoc robustness extension removes only the unavailable delivery
+percentage and constructs the same 24 benchmark-generic predictors for all
+three funds. Classifiers are trained and tuned only on earlier NIFTYBEES and
+SBI ETF observations, then frozen and tested on BANKBEES. Source validation
+contains 7, 49 and 12 events across the three folds. Mean BANKBEES PR-AUC is
+**0.227** for the gap ratio, **0.213** for the tuning-free locked forest and
+**0.201** for transferred logistic regression. Paired intervals for logistic
+and forest comparisons against the ratio include zero. See
+`docs/COMMON_FEATURE_CLASSIFIER_TRANSFER.md` and scripts 49–51.
+
 ### Three-ETF capacity and magnitude finding
 
 The past-only three-ETF replay produces **314 candidates on 198 review dates**
@@ -257,9 +269,11 @@ The final command executes these steps:
     policy, and build the one-review-per-day three-ETF queue.
 13. Reproduce BANKBEES paired uncertainty and the three-ETF continuous-gap and
     assumed-friction diagnostics.
-14. Reproduce SBI paired uncertainty, both classifier cutoff audits, corrected delayed-NAV stress and current-information-only workload replay.
-15. Build and verify the Phase 3 paper-facing tables, charts and JSON assertions.
-16. Verify the original and supplemental evidence. The manuscript is compiled separately; legacy paper builders are not executed.
+14. Build the common 24-feature panels, run source-only classifier transfer to
+    BANKBEES and evaluate locked tuning-free models.
+15. Reproduce SBI paired uncertainty, both classifier cutoff audits, corrected delayed-NAV stress and current-information-only workload replay.
+16. Build and verify the paper-facing tables, charts and JSON assertions.
+17. Verify the original and supplemental evidence. The manuscript is compiled separately; legacy paper builders are not executed.
 
 The same workflow is available as
 `notebooks/ETF_Project_Complete_Steps_1_to_8.ipynb`. The historical filename is

@@ -24,6 +24,8 @@ The complete rebuild also regenerates the sparse-event stability outputs with sc
 | Continuous-gap effects | `outputs/Continuous_Gap_Effects.csv` |
 | Assumed-friction screens | `outputs/Assumed_Friction_Stress.csv` |
 | Continuous-gap assertions | `scripts/40_verify_cost_continuous_gap.py` |
+| Common-feature classifier transfer | `scripts/49_build_common_feature_panels.py`, `scripts/50_bankbees_classifier_transfer.py` |
+| Transfer assertions | `scripts/51_verify_common_feature_transfer.py` |
 
 The workflow rebuilds the merged panel, constructs leakage-safe next-day
 labels, trains the baseline and classifier models, runs purged walk-forward
@@ -32,9 +34,12 @@ alert-budget evaluation, feature ablation, temporal-shift diagnostics,
 dislocation-size analysis, delayed-NAV timing stress and supplementary gradient
 boosting, validation-locked and rolling-252 online alert policies, sparse-event
 tuning sensitivity, and regenerates report figures.
-It then normalizes the independently downloaded SBI ETF market and AMFI NAV
+It then normalizes the separately downloaded SBI ETF market and AMFI NAV
 records, applies the frozen design, evaluates its past-only alert policy, builds
-the contemporaneous one-review-per-day queue, reproduces supplementary evidence and runs all checks. The old PDF generators are intentionally excluded; `paper/main.pdf` is a pre-supplement snapshot pending the final Overleaf manuscript.
+the contemporaneous one-review-per-day queue, reproduces BANKBEES rule and
+common-feature classifier transfer evidence, and runs all checks. The old PDF
+generators are intentionally excluded; `paper/main.pdf` is the final compiled
+manuscript and `paper/phase3_main.tex` is its Overleaf source.
 
 ## Notebook route
 
@@ -59,6 +64,9 @@ Open `notebooks/ETF_Project_Complete_Steps_1_to_8.ipynb` from the repository roo
 - SBI ETF complete/model rows: 1,446/1,185; primary events: 75
 - SBI ETF mean PR-AUC: gap ratio 0.189; logistic 0.129; tree 0.106; forest 0.128
 - Two-ETF queue: 142 review dates, 31 captured events, 21.8% precision and 24.4% event recall
+- Common-feature panels: 1,185 observations for each ETF and 24 shared predictors
+- BANKBEES external-transfer mean PR-AUC: gap ratio 0.227; locked forest 0.213; transferred logistic regression 0.201
+- Source-only transfer validation events: 7, 49 and 12
 
 All dates are chronological. Features use information available at date *t* or earlier; the outcome is defined for the next market date. Fixed seeds and tuning grids are stored in `config/project_config.json` and the numbered scripts.
 
@@ -82,6 +90,7 @@ timestamps.
 | Table 3 | the same two walk-forward metric files |
 | Table 4 | `outputs/ETF_Online_Alert_Model_Summary.csv`; `outputs/SBINIFTY50_Online_Alert_Model_Summary.csv` |
 | Two-ETF queue paragraph | `outputs/multi_etf_capacity_policy_results.json`; `outputs/Multi_ETF_Capacity_Policy_Yearly.csv` |
+| BANKBEES common-feature transfer | `outputs/BANKBEES_Common_Feature_Transfer_Summary.csv`; `outputs/BANKBEES_Common_Feature_Paired_Intervals.csv` |
 
 Exact numerical reproduction requires the versions pinned in
 `requirements.txt`. A full clean run retunes all original robustness grids and

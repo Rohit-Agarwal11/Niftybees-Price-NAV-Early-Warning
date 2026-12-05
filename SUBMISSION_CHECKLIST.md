@@ -2,20 +2,20 @@
 
 ## Submit to the course portal
 
-- `paper/main.pdf` — verified final two-ETF manuscript.
+- `paper/main.pdf` — verified final three-ETF manuscript with the common-feature classifier-transfer robustness extension.
 - Public repository URL: https://github.com/Rohit-Agarwal11/Niftybees-Price-NAV-Early-Warning
-- Final PDF SHA-256: `378df46fbb9165e2a23c709f67c6025440d5d3071315a569f8ffadec381ccb7b`
-- Format: five-page US Letter, two columns, with the abstract and index terms beginning in the left column below the full-width title/author block, matching the supplied 17A-V2 layout.
+- Final PDF SHA-256: `daa982089697ace14cac00816d4bab1b890578c258acce86168549e6dbd2cc71`
+- Format: six-page US Letter, two columns, with the abstract and index terms beginning in the left column below the full-width title/author block, matching the supplied 17A-V2 layout.
 
 ## Reviewer entry points
 
 1. Read `README.md` for the research question, headline findings and commands.
 2. Read `docs/archive/PHASE6_LIMITATION_REDUCTION.md` for the limitation-to-evidence map and `docs/archive/PHASE5_SUBMISSION_AUDIT.md` for the prior paper/repository consistency check.
-3. Run `python scripts/27_verify_two_etf_results.py` for a fast check of the second-ETF and joint-capacity claims.
+3. Run `python scripts/51_verify_common_feature_transfer.py` for a fast check of the BANKBEES classifier-transfer and tuning-free claims.
 4. Run `python run_all.py --verify-only`, then `python run_all.py` for full analytical reproduction with pinned dependencies.
-5. Open `notebooks/ETF_Project_Complete_Steps_1_to_8.ipynb` for notebook-based inspection of the original modeling workflow. The prespecified BANKBEES extension and dependence audit are executable in scripts 41–48 and are included in `run_all.py`.
+5. Open `notebooks/ETF_Project_Complete_Steps_1_to_8.ipynb` for notebook-based inspection of the original modeling workflow. The BANKBEES rule, dependence and common-feature classifier extensions are executable in scripts 41–51 and are included in `run_all.py`.
 6. Use `REPRODUCIBILITY.md` to map each paper table to exact output files.
-7. Use `docs/source_register.csv` for the complete two-ETF source identity record.
+7. Use `docs/source_register.csv` and `docs/THIRD_ETF_RESULTS.md` for the three-ETF source identity record.
 8. Use `MANIFEST_SHA256.txt` for the complete committed-file snapshot and the PDF hash above for the exact submission manuscript.
 
 ## Identity checks
@@ -23,7 +23,7 @@
 - NIFTYBEES: AMFI scheme code 140084, ISIN INF204KB14I2.
 - SBI ETF Nifty 50: AMFI scheme code 135106, ISIN INF200KA1FS1.
 - SBI NSE source-symbol transition: SETFNIF50 to SBINIFTY50.
-- `CITATION.cff` uses the exact final two-ETF title and version 2.0.0 metadata.
+- `CITATION.cff` uses the exact final three-ETF title and version 3.0.0 metadata.
 
 ## Automated and manual verification
 

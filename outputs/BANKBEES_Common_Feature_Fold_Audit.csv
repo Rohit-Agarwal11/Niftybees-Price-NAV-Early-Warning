@@ -1,0 +1,4 @@
+Fold,Validation_Year,BANKBEES_Test_Year,Source_Train_Rows,Source_Train_Events,Source_Validation_Rows,Source_Validation_Events,BANKBEES_Test_Rows,BANKBEES_Test_Events
+Fold 1,2023,2024,476,21,488,7,242,20
+Fold 2,2024,2025,964,28,484,49,246,3
+Fold 3,2025,2026,1450,77,492,12,214,33

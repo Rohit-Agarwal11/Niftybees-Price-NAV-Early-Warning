@@ -1,0 +1,193 @@
+Fold,Model,Parameters,Mean_Source_Fund_Validation_PR_AUC,Pooled_Source_Validation_Brier
+Fold 1,Transferred Logistic,C=0.01,0.0840226839,0.05852052911
+Fold 1,Transferred Logistic,C=0.1,0.04600478413,0.01612929007
+Fold 1,Transferred Logistic,C=1.0,0.02890091155,0.01494247255
+Fold 1,Transferred Logistic,C=10.0,0.01932261441,0.01743838693
+Fold 1,Transferred Tree,depth=2; leaf=10; weight=None,0.03024590164,0.01412312269
+Fold 1,Transferred Tree,depth=2; leaf=10; weight=balanced,0.04330835664,0.1204312526
+Fold 1,Transferred Tree,depth=2; leaf=25; weight=None,0.03024590164,0.01575885807
+Fold 1,Transferred Tree,depth=2; leaf=25; weight=balanced,0.04330835664,0.1204312526
+Fold 1,Transferred Tree,depth=2; leaf=50; weight=None,0.02723936569,0.01466756028
+Fold 1,Transferred Tree,depth=2; leaf=50; weight=balanced,0.04191029144,0.1103858954
+Fold 1,Transferred Tree,depth=3; leaf=10; weight=None,0.05819672131,0.01533061714
+Fold 1,Transferred Tree,depth=3; leaf=10; weight=balanced,0.0392679526,0.07572199109
+Fold 1,Transferred Tree,depth=3; leaf=25; weight=None,0.02453161593,0.01678302757
+Fold 1,Transferred Tree,depth=3; leaf=25; weight=balanced,0.03871433954,0.1109370263
+Fold 1,Transferred Tree,depth=3; leaf=50; weight=None,0.02723936569,0.01492679092
+Fold 1,Transferred Tree,depth=3; leaf=50; weight=balanced,0.0252031666,0.1073690012
+Fold 1,Transferred Tree,depth=4; leaf=10; weight=None,0.03580541696,0.02047651845
+Fold 1,Transferred Tree,depth=4; leaf=10; weight=balanced,0.02842771982,0.06846416319
+Fold 1,Transferred Tree,depth=4; leaf=25; weight=None,0.06738875878,0.01580121229
+Fold 1,Transferred Tree,depth=4; leaf=25; weight=balanced,0.02787410677,0.1134429437
+Fold 1,Transferred Tree,depth=4; leaf=50; weight=None,0.02723936569,0.01492679092
+Fold 1,Transferred Tree,depth=4; leaf=50; weight=balanced,0.0252031666,0.1073690012
+Fold 1,Transferred Tree,depth=5; leaf=10; weight=None,0.03729508197,0.02054349455
+Fold 1,Transferred Tree,depth=5; leaf=10; weight=balanced,0.01755823986,0.07367086046
+Fold 1,Transferred Tree,depth=5; leaf=25; weight=None,0.06738875878,0.01580121229
+Fold 1,Transferred Tree,depth=5; leaf=25; weight=balanced,0.02787410677,0.1134429437
+Fold 1,Transferred Tree,depth=5; leaf=50; weight=None,0.02723936569,0.01492679092
+Fold 1,Transferred Tree,depth=5; leaf=50; weight=balanced,0.0252031666,0.1073690012
+Fold 1,Transferred Forest,depth=3; leaf=5; max_features=sqrt; weight=None,0.1985984191,0.01373921305
+Fold 1,Transferred Forest,depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample,0.162651117,0.03799303498
+Fold 1,Transferred Forest,depth=3; leaf=5; max_features=0.5; weight=None,0.1611330264,0.0138216028
+Fold 1,Transferred Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.1565216146,0.0266983691
+Fold 1,Transferred Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.1811331327,0.01367074084
+Fold 1,Transferred Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.1607088463,0.04012023594
+Fold 1,Transferred Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.1780459437,0.01375658242
+Fold 1,Transferred Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.1546272309,0.02778147162
+Fold 1,Transferred Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.1750369064,0.01373394129
+Fold 1,Transferred Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.1587403567,0.04543963563
+Fold 1,Transferred Forest,depth=3; leaf=20; max_features=0.5; weight=None,0.1644757619,0.01374021875
+Fold 1,Transferred Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.1523758718,0.03235633772
+Fold 1,Transferred Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.1240426849,0.0139696364
+Fold 1,Transferred Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.1686503935,0.02052036045
+Fold 1,Transferred Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.16181008,0.01412938695
+Fold 1,Transferred Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.1539638797,0.01910379037
+Fold 1,Transferred Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.1851067958,0.01372344381
+Fold 1,Transferred Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.1539785289,0.02555390434
+Fold 1,Transferred Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.1800977083,0.013846785
+Fold 1,Transferred Forest,depth=5; leaf=10; max_features=0.5; weight=balanced_subsample,0.1500666731,0.02189056357
+Fold 1,Transferred Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.1712811235,0.01372469372
+Fold 1,Transferred Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.1547909033,0.0362419535
+Fold 1,Transferred Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.1646528614,0.01376075496
+Fold 1,Transferred Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.1501982768,0.02946089422
+Fold 1,Transferred Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.09801879674,0.01407642146
+Fold 1,Transferred Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.1584478273,0.01796675625
+Fold 1,Transferred Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.1347103415,0.0141856229
+Fold 1,Transferred Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.1523860846,0.01730241583
+Fold 1,Transferred Forest,depth=None; leaf=10; max_features=sqrt; weight=None,0.1838025528,0.01375752676
+Fold 1,Transferred Forest,depth=None; leaf=10; max_features=sqrt; weight=balanced_subsample,0.1507436237,0.02385447663
+Fold 1,Transferred Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.1746017375,0.01388101231
+Fold 1,Transferred Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.1485534889,0.02135087442
+Fold 1,Transferred Forest,depth=None; leaf=20; max_features=sqrt; weight=None,0.1705133456,0.01372511334
+Fold 1,Transferred Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.1548677525,0.03614330642
+Fold 1,Transferred Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.1646528614,0.01376056501
+Fold 1,Transferred Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.1498900367,0.02942501887
+Fold 2,Transferred Logistic,C=0.01,0.169803372,0.0996411494
+Fold 2,Transferred Logistic,C=0.1,0.1774538021,0.09606321972
+Fold 2,Transferred Logistic,C=1.0,0.1985415266,0.1001020237
+Fold 2,Transferred Logistic,C=10.0,0.2213795129,0.1043926804
+Fold 2,Transferred Tree,depth=2; leaf=10; weight=None,0.1372655671,0.09520775443
+Fold 2,Transferred Tree,depth=2; leaf=10; weight=balanced,0.1322513542,0.1842578997
+Fold 2,Transferred Tree,depth=2; leaf=25; weight=None,0.1564494735,0.09248986256
+Fold 2,Transferred Tree,depth=2; leaf=25; weight=balanced,0.1322513542,0.1842578997
+Fold 2,Transferred Tree,depth=2; leaf=50; weight=None,0.1542755605,0.09296707673
+Fold 2,Transferred Tree,depth=2; leaf=50; weight=balanced,0.1348586075,0.1744529617
+Fold 2,Transferred Tree,depth=3; leaf=10; weight=None,0.1331795263,0.09705014189
+Fold 2,Transferred Tree,depth=3; leaf=10; weight=balanced,0.1466558586,0.1720055691
+Fold 2,Transferred Tree,depth=3; leaf=25; weight=None,0.1685779253,0.09323774932
+Fold 2,Transferred Tree,depth=3; leaf=25; weight=balanced,0.1497762068,0.1735681659
+Fold 2,Transferred Tree,depth=3; leaf=50; weight=None,0.1325093094,0.0945801898
+Fold 2,Transferred Tree,depth=3; leaf=50; weight=balanced,0.1694986358,0.1722230156
+Fold 2,Transferred Tree,depth=4; leaf=10; weight=None,0.1518139406,0.09750580035
+Fold 2,Transferred Tree,depth=4; leaf=10; weight=balanced,0.1480695051,0.1736043998
+Fold 2,Transferred Tree,depth=4; leaf=25; weight=None,0.1398748134,0.09488106606
+Fold 2,Transferred Tree,depth=4; leaf=25; weight=balanced,0.1403556849,0.1716535362
+Fold 2,Transferred Tree,depth=4; leaf=50; weight=None,0.1325093094,0.09477901095
+Fold 2,Transferred Tree,depth=4; leaf=50; weight=balanced,0.1860786164,0.1651816208
+Fold 2,Transferred Tree,depth=5; leaf=10; weight=None,0.1651151023,0.0982035472
+Fold 2,Transferred Tree,depth=5; leaf=10; weight=balanced,0.1410946929,0.1750215646
+Fold 2,Transferred Tree,depth=5; leaf=25; weight=None,0.1484158141,0.09472483529
+Fold 2,Transferred Tree,depth=5; leaf=25; weight=balanced,0.1590183642,0.1560704757
+Fold 2,Transferred Tree,depth=5; leaf=50; weight=None,0.139363057,0.09466522153
+Fold 2,Transferred Tree,depth=5; leaf=50; weight=balanced,0.1860786164,0.1651816208
+Fold 2,Transferred Forest,depth=3; leaf=5; max_features=sqrt; weight=None,0.1883379519,0.09296581077
+Fold 2,Transferred Forest,depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample,0.2307247449,0.1058540259
+Fold 2,Transferred Forest,depth=3; leaf=5; max_features=0.5; weight=None,0.1829722136,0.09346153723
+Fold 2,Transferred Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.2095031429,0.106478915
+Fold 2,Transferred Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.1846422284,0.09323010367
+Fold 2,Transferred Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.2247351935,0.1075830918
+Fold 2,Transferred Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.1730432026,0.09354692915
+Fold 2,Transferred Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.2071200313,0.107527279
+Fold 2,Transferred Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.1856281203,0.09343543139
+Fold 2,Transferred Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.2245390451,0.1111237879
+Fold 2,Transferred Forest,depth=3; leaf=20; max_features=0.5; weight=None,0.1685100263,0.09392718748
+Fold 2,Transferred Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.2097302604,0.110464514
+Fold 2,Transferred Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.1905061527,0.09225715422
+Fold 2,Transferred Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.202034804,0.09334039068
+Fold 2,Transferred Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.1869486,0.09272467782
+Fold 2,Transferred Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.210687896,0.0951539736
+Fold 2,Transferred Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.1865119903,0.09265536109
+Fold 2,Transferred Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.2052342181,0.0967203013
+Fold 2,Transferred Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.1779071172,0.09286917017
+Fold 2,Transferred Forest,depth=5; leaf=10; max_features=0.5; weight=balanced_subsample,0.2057783785,0.0968675615
+Fold 2,Transferred Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.1910459448,0.09296111308
+Fold 2,Transferred Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.2195648436,0.1019997297
+Fold 2,Transferred Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.1712796442,0.09360335012
+Fold 2,Transferred Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.2111532185,0.1028215144
+Fold 2,Transferred Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.1956174966,0.0918847831
+Fold 2,Transferred Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.1970338887,0.09039811705
+Fold 2,Transferred Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.1809351918,0.09231553815
+Fold 2,Transferred Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.192399111,0.09189707368
+Fold 2,Transferred Forest,depth=None; leaf=10; max_features=sqrt; weight=None,0.1900442205,0.09242296813
+Fold 2,Transferred Forest,depth=None; leaf=10; max_features=sqrt; weight=balanced_subsample,0.19793495,0.09326389968
+Fold 2,Transferred Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.1747212396,0.09268181309
+Fold 2,Transferred Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.1953654231,0.09295632784
+Fold 2,Transferred Forest,depth=None; leaf=20; max_features=sqrt; weight=None,0.1912287935,0.09295093781
+Fold 2,Transferred Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.2194809043,0.1013683192
+Fold 2,Transferred Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.1722975281,0.09352306282
+Fold 2,Transferred Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.1982741554,0.1019368807
+Fold 3,Transferred Logistic,C=0.01,0.0902386315,0.04311936762
+Fold 3,Transferred Logistic,C=0.1,0.1020024181,0.02607544315
+Fold 3,Transferred Logistic,C=1.0,0.08578409307,0.02557442975
+Fold 3,Transferred Logistic,C=10.0,0.07300133847,0.02831450182
+Fold 3,Transferred Tree,depth=2; leaf=10; weight=None,0.04235772358,0.02678033824
+Fold 3,Transferred Tree,depth=2; leaf=10; weight=balanced,0.05031059159,0.1670298134
+Fold 3,Transferred Tree,depth=2; leaf=25; weight=None,0.082526047,0.02424474993
+Fold 3,Transferred Tree,depth=2; leaf=25; weight=balanced,0.05031059159,0.1670298134
+Fold 3,Transferred Tree,depth=2; leaf=50; weight=None,0.112526047,0.02349901228
+Fold 3,Transferred Tree,depth=2; leaf=50; weight=balanced,0.05031059159,0.1670298134
+Fold 3,Transferred Tree,depth=3; leaf=10; weight=None,0.09527082673,0.02697216592
+Fold 3,Transferred Tree,depth=3; leaf=10; weight=balanced,0.0586783898,0.1201391075
+Fold 3,Transferred Tree,depth=3; leaf=25; weight=None,0.09019687021,0.02498975904
+Fold 3,Transferred Tree,depth=3; leaf=25; weight=balanced,0.0586783898,0.1201391075
+Fold 3,Transferred Tree,depth=3; leaf=50; weight=None,0.09967085502,0.02449160977
+Fold 3,Transferred Tree,depth=3; leaf=50; weight=balanced,0.06048078882,0.1213425422
+Fold 3,Transferred Tree,depth=4; leaf=10; weight=None,0.1017498263,0.02804268445
+Fold 3,Transferred Tree,depth=4; leaf=10; weight=balanced,0.061431067,0.1294549891
+Fold 3,Transferred Tree,depth=4; leaf=25; weight=None,0.07879363161,0.02657806019
+Fold 3,Transferred Tree,depth=4; leaf=25; weight=balanced,0.05505905068,0.1249805687
+Fold 3,Transferred Tree,depth=4; leaf=50; weight=None,0.1019412253,0.02561276945
+Fold 3,Transferred Tree,depth=4; leaf=50; weight=balanced,0.05420942242,0.1428378081
+Fold 3,Transferred Tree,depth=5; leaf=10; weight=None,0.09056788179,0.02890862625
+Fold 3,Transferred Tree,depth=5; leaf=10; weight=balanced,0.06255086335,0.1504003546
+Fold 3,Transferred Tree,depth=5; leaf=25; weight=None,0.07055601025,0.02755852415
+Fold 3,Transferred Tree,depth=5; leaf=25; weight=balanced,0.05821522095,0.1421879714
+Fold 3,Transferred Tree,depth=5; leaf=50; weight=None,0.09914631906,0.02577264667
+Fold 3,Transferred Tree,depth=5; leaf=50; weight=balanced,0.05573798535,0.1692460558
+Fold 3,Transferred Forest,depth=3; leaf=5; max_features=sqrt; weight=None,0.1069280296,0.02446212555
+Fold 3,Transferred Forest,depth=3; leaf=5; max_features=sqrt; weight=balanced_subsample,0.1308374299,0.1100927992
+Fold 3,Transferred Forest,depth=3; leaf=5; max_features=0.5; weight=None,0.09494798165,0.02494935831
+Fold 3,Transferred Forest,depth=3; leaf=5; max_features=0.5; weight=balanced_subsample,0.1288286452,0.09568436832
+Fold 3,Transferred Forest,depth=3; leaf=10; max_features=sqrt; weight=None,0.1297457736,0.02436520588
+Fold 3,Transferred Forest,depth=3; leaf=10; max_features=sqrt; weight=balanced_subsample,0.1384003371,0.1109276423
+Fold 3,Transferred Forest,depth=3; leaf=10; max_features=0.5; weight=None,0.1154845614,0.02460458309
+Fold 3,Transferred Forest,depth=3; leaf=10; max_features=0.5; weight=balanced_subsample,0.1191155242,0.09663134546
+Fold 3,Transferred Forest,depth=3; leaf=20; max_features=sqrt; weight=None,0.1267276694,0.02449836065
+Fold 3,Transferred Forest,depth=3; leaf=20; max_features=sqrt; weight=balanced_subsample,0.1294875198,0.1145824878
+Fold 3,Transferred Forest,depth=3; leaf=20; max_features=0.5; weight=None,0.12301284,0.02477087662
+Fold 3,Transferred Forest,depth=3; leaf=20; max_features=0.5; weight=balanced_subsample,0.1221888212,0.09822802965
+Fold 3,Transferred Forest,depth=5; leaf=5; max_features=sqrt; weight=None,0.1193854623,0.02472096764
+Fold 3,Transferred Forest,depth=5; leaf=5; max_features=sqrt; weight=balanced_subsample,0.1510641704,0.0637376422
+Fold 3,Transferred Forest,depth=5; leaf=5; max_features=0.5; weight=None,0.1020773449,0.02518470472
+Fold 3,Transferred Forest,depth=5; leaf=5; max_features=0.5; weight=balanced_subsample,0.1576862289,0.05596155588
+Fold 3,Transferred Forest,depth=5; leaf=10; max_features=sqrt; weight=None,0.1319818937,0.02455618599
+Fold 3,Transferred Forest,depth=5; leaf=10; max_features=sqrt; weight=balanced_subsample,0.1612551579,0.06857842863
+Fold 3,Transferred Forest,depth=5; leaf=10; max_features=0.5; weight=None,0.1207840292,0.02479168743
+Fold 3,Transferred Forest,depth=5; leaf=10; max_features=0.5; weight=balanced_subsample,0.2055676328,0.05971949753
+Fold 3,Transferred Forest,depth=5; leaf=20; max_features=sqrt; weight=None,0.1329284146,0.02454542356
+Fold 3,Transferred Forest,depth=5; leaf=20; max_features=sqrt; weight=balanced_subsample,0.137932861,0.07860321928
+Fold 3,Transferred Forest,depth=5; leaf=20; max_features=0.5; weight=None,0.118964169,0.02494212306
+Fold 3,Transferred Forest,depth=5; leaf=20; max_features=0.5; weight=balanced_subsample,0.1341459118,0.06792399774
+Fold 3,Transferred Forest,depth=None; leaf=5; max_features=sqrt; weight=None,0.1232204474,0.02549566949
+Fold 3,Transferred Forest,depth=None; leaf=5; max_features=sqrt; weight=balanced_subsample,0.2469274109,0.0330456868
+Fold 3,Transferred Forest,depth=None; leaf=5; max_features=0.5; weight=None,0.1013905095,0.02591656057
+Fold 3,Transferred Forest,depth=None; leaf=5; max_features=0.5; weight=balanced_subsample,0.2531802915,0.03076981306
+Fold 3,Transferred Forest,depth=None; leaf=10; max_features=sqrt; weight=None,0.1308800341,0.02493036348
+Fold 3,Transferred Forest,depth=None; leaf=10; max_features=sqrt; weight=balanced_subsample,0.2155396936,0.04616992381
+Fold 3,Transferred Forest,depth=None; leaf=10; max_features=0.5; weight=None,0.1123150617,0.02508592826
+Fold 3,Transferred Forest,depth=None; leaf=10; max_features=0.5; weight=balanced_subsample,0.2031331235,0.0419746565
+Fold 3,Transferred Forest,depth=None; leaf=20; max_features=sqrt; weight=None,0.1357563054,0.02487264078
+Fold 3,Transferred Forest,depth=None; leaf=20; max_features=sqrt; weight=balanced_subsample,0.1369818925,0.06767719153
+Fold 3,Transferred Forest,depth=None; leaf=20; max_features=0.5; weight=None,0.1242101458,0.02497930975
+Fold 3,Transferred Forest,depth=None; leaf=20; max_features=0.5; weight=balanced_subsample,0.1465413103,0.05813970155

@@ -24,6 +24,7 @@
 - Defined the Table VII alert abbreviations, added pooled alerted-minus-non-alerted rate differences with dependent-data intervals, and restored the official SEBI circular URL.
 - Initialized the prospective NAV-availability log with an explicit zero-observation evidence boundary; no historical release time was imputed.
 - Archived the remaining Phase 1 verification note and legacy Phase 3 deliverable checksum so the repository root opens on the README, reproduction instructions and submission files.
+- Added a post-hoc 24-feature classifier transfer to BANKBEES, using source-only training/tuning and locked tuning-free models; the gap ratio remains the highest observed mean ranker while paired logistic and forest differences include zero.
 
 ## Continuous-gap and assumed-friction robustness (2026-12-04)
 

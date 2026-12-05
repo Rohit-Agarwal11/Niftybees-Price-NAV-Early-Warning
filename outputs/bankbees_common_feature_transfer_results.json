@@ -1,0 +1,141 @@
+{
+  "status": "PASS",
+  "design": "24 common features; source-only training/tuning; BANKBEES external tests; locked tuning-free variants",
+  "features": 24,
+  "source_validation_events": [
+    7,
+    49,
+    12
+  ],
+  "bankbees_test_events": [
+    20,
+    3,
+    33
+  ],
+  "summary": [
+    {
+      "Model": "Current Absolute Gap",
+      "Mean_PR_AUC": 0.2219829179,
+      "Min_PR_AUC": 0.05767029905,
+      "Max_PR_AUC": 0.3705763758,
+      "Mean_Brier": null,
+      "Total_Events": 56
+    },
+    {
+      "Model": "Current Gap Ratio",
+      "Mean_PR_AUC": 0.2267815835,
+      "Min_PR_AUC": 0.0510361552,
+      "Max_PR_AUC": 0.3938153376,
+      "Mean_Brier": null,
+      "Total_Events": 56
+    },
+    {
+      "Model": "Historical Prevalence",
+      "Mean_PR_AUC": 0.08301511918,
+      "Min_PR_AUC": 0.01219512195,
+      "Max_PR_AUC": 0.1542056075,
+      "Mean_Brier": 0.07675901584,
+      "Total_Events": 56
+    },
+    {
+      "Model": "Locked Forest",
+      "Mean_PR_AUC": 0.2132168489,
+      "Min_PR_AUC": 0.0592523224,
+      "Max_PR_AUC": 0.361701284,
+      "Mean_Brier": 0.07261511057,
+      "Total_Events": 56
+    },
+    {
+      "Model": "Locked Logistic",
+      "Mean_PR_AUC": 0.1899894989,
+      "Min_PR_AUC": 0.07810745528,
+      "Max_PR_AUC": 0.3502631299,
+      "Mean_Brier": 0.07684105589,
+      "Total_Events": 56
+    },
+    {
+      "Model": "Locked Tree",
+      "Mean_PR_AUC": 0.1701489896,
+      "Min_PR_AUC": 0.04615384615,
+      "Max_PR_AUC": 0.2557925322,
+      "Mean_Brier": 0.07370269795,
+      "Total_Events": 56
+    },
+    {
+      "Model": "Previous Event Persistence",
+      "Mean_PR_AUC": 0.1256523382,
+      "Min_PR_AUC": 0.01219512195,
+      "Max_PR_AUC": 0.24864619,
+      "Mean_Brier": null,
+      "Total_Events": 56
+    },
+    {
+      "Model": "Transferred Forest",
+      "Mean_PR_AUC": 0.1852079001,
+      "Min_PR_AUC": 0.09505108557,
+      "Max_PR_AUC": 0.2386666662,
+      "Mean_Brier": 0.08034820305,
+      "Total_Events": 56
+    },
+    {
+      "Model": "Transferred Logistic",
+      "Mean_PR_AUC": 0.2007067398,
+      "Min_PR_AUC": 0.09689655172,
+      "Max_PR_AUC": 0.3455004471,
+      "Mean_Brier": 0.08277536788,
+      "Total_Events": 56
+    },
+    {
+      "Model": "Transferred Tree",
+      "Mean_PR_AUC": 0.1767940171,
+      "Min_PR_AUC": 0.02032520325,
+      "Max_PR_AUC": 0.3074245381,
+      "Mean_Brier": 0.09421305679,
+      "Total_Events": 56
+    }
+  ],
+  "paired_intervals": [
+    {
+      "Model_Minus_Gap_Ratio": "Transferred Logistic",
+      "Observed_Mean_PR_AUC_Difference": -0.02607484362,
+      "CI_Low": -0.1306442436,
+      "CI_High": 0.1644754965,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Model_Minus_Gap_Ratio": "Transferred Tree",
+      "Observed_Mean_PR_AUC_Difference": -0.04998756636,
+      "CI_Low": -0.1339175791,
+      "CI_High": 0.0072115682,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Model_Minus_Gap_Ratio": "Transferred Forest",
+      "Observed_Mean_PR_AUC_Difference": -0.04157368335,
+      "CI_Low": -0.1174376087,
+      "CI_High": 0.1681571978,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Model_Minus_Gap_Ratio": "Locked Logistic",
+      "Observed_Mean_PR_AUC_Difference": -0.03679208459,
+      "CI_Low": -0.1497217412,
+      "CI_High": 0.1359895372,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Model_Minus_Gap_Ratio": "Locked Tree",
+      "Observed_Mean_PR_AUC_Difference": -0.05663259388,
+      "CI_Low": -0.13683944,
+      "CI_High": -0.002703539588,
+      "Valid_Resamples": 2000
+    },
+    {
+      "Model_Minus_Gap_Ratio": "Locked Forest",
+      "Observed_Mean_PR_AUC_Difference": -0.01356473453,
+      "CI_Low": -0.0794697606,
+      "CI_High": 0.07169658963,
+      "Valid_Resamples": 2000
+    }
+  ]
+}
