@@ -376,7 +376,7 @@ The paragraph below Table 4 maps to
 
 ## AI-use disclosure
 
-Generative AI assisted literature discovery, code drafting, language editing and formatting. The student authors selected the research design, reviewed the cited sources, verified the official data, executed the analysis and remain responsible for all interpretations and errors. No confidential personal data were supplied to the tools.
+The authors used ChatGPT (OpenAI) to assist with research design, methodological development, literature discovery, mathematical verification, code drafting, data-analysis checks, interpretation of results, language editing and manuscript formatting. The authors independently reviewed the cited sources, verified fund identities, executed the code, reconciled reported values with saved outputs and approved the final interpretation. The authors reviewed and validated the AI-assisted work and take full responsibility for its accuracy, integrity and originality. No confidential personal data were supplied to the tool.
 
 ## Authors
 

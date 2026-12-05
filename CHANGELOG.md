@@ -14,6 +14,11 @@
 
 # Changelog
 
+## 2026-12-05 — Course AI-use declaration
+
+- Replaced the generic generative-AI note with the course-required disclosure naming ChatGPT (OpenAI), describing its actual uses and recording the authors' independent validation and responsibility.
+- Added automated checks for the required responsibility wording and for the absence of similarity or AI-detection scores from the manuscript.
+
 ## 2026-12-05 — Reviewer consistency correction
 
 - Reclassified SBI ETF as a separately sourced but highly correlated same-benchmark replication; BANKBEES now carries the benchmark-transfer external-validation claim.

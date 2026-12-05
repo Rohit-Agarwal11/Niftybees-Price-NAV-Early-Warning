@@ -20,4 +20,8 @@ req((OUT/"BANKBEES_Common_Feature_Paired_Intervals.csv").is_file(),"paired inter
 paper=(ROOT/"paper"/"phase3_main.tex").read_text()
 for phrase in ["Common-feature classifier transfer", "0.213 for the locked forest", "source validation periods contain 7, 49 and 12 events"]:
     req(phrase in paper,f"paper missing {phrase}")
+for phrase in ["The authors used ChatGPT (OpenAI)", "reviewed and validated the AI-assisted work", "take full responsibility for its accuracy, integrity and originality"]:
+    req(phrase in paper,f"AI-use declaration missing required phrase: {phrase}")
+for prohibited in ["AI detection score", "similarity score", "AI percentage", "similarity percentage"]:
+    req(prohibited.lower() not in paper.lower(),f"paper contains prohibited score language: {prohibited}")
 print(json.dumps({"status":"PASS","features":24,"source_validation_events":[7,49,12],"BANKBEES_test_events":[20,3,33],"mean_pr_auc":summary.Mean_PR_AUC.to_dict()},indent=2))
